@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Effect Size is Unit Price — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Effect Size is Unit Price">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 10. The logic of testing</p>
+<h1>Effect Size is Unit Price</h1>
+<p class="ep">EP-038</p>
+<section><h2>The image</h2><p>In a grocery store, one bag of potatoes costs $4 and another $6; one carton of milk costs $4.60 and a smaller one $1.45. Which is the better deal? The total price cannot tell you, because the packages are different sizes. That is why many stores print a <strong>unit price</strong> on the shelf label: the price per pound, per can, per liter. With the unit price, two very different packages can be compared at a glance. The same goes for land: a large plot and a small plot are compared by their price per square foot, not by their total price.</p></section>
+<section><h2>In Korea</h2><p>Korean land and apartments are priced per <em>pyeong</em> (평), a unit of about 3.3 square meters, and the "price per pyeong" (평당 가격) is a number every Korean adult knows. The Korean recording tells a short parable invented for the analogy: a landowner sends two servants to sell land, and both come back with one million won. One sold ten pyeong at 100,000 won each; the other sold five pyeong at 200,000 won each. The owner praises the second, because he got the better unit price. The English recording uses grocery shelves instead; both make the same point.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the total price on the package = the test statistic (or its p-value)</li>
+<li>the package size = the sample size</li>
+<li>the unit price, price per pound = the effect size: the effect per unit of spread</li>
+<li>comparing two packages of different sizes = comparing two studies with different sample sizes</li>
+<li>the shelf label that every store must print = the effect size that research reports are expected to include</li>
+<li>a large package with a high total but a poor unit price = a large study with a significant result but a small effect</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A test statistic mixes two things: how big an effect is and how many observations were collected. For a one-sample t-test, the test statistic is the mean difference over the <strong>standard error</strong>, s / √n. Because √n sits inside, the same effect gives a bigger t in a bigger study. Like a total price, t depends on the size of the package.</p>
+<p><strong>Cohen's d</strong> removes the package size. It divides the mean difference by the <strong>standard deviation</strong>, not the standard error:</p>
+<p>d = (mean difference) / s</p>
+<p>That is the difference per standard deviation, a unit price. In fact, for one sample, t = d × √n: the total price is the unit price times (the square root of) the quantity.</p>
+<p>An example. Two studies find that a tutoring program raises scores by 2 points, with a standard deviation of 10. In both, d = 2 / 10 = 0.2, a small effect. But the first study has 25 students, so t = 0.2 × 5 = 1.0, not significant; the second has 400, so t = 0.2 × 20 = 4.0, highly significant. Same unit price, very different totals.</p>
+<p>This is why effect sizes matter. They let results be compared <strong>across studies</strong>, whatever their sample sizes, and they are the raw material of <strong>meta-analysis</strong>, which pools effect sizes from many studies of the same question, such as teacher quality and student achievement. They also guard against a trap of large samples: with enough data almost any difference becomes statistically significant, and only the effect size shows whether it is big enough to care about. For this reason many journals and style guides now expect an effect size alongside every significance test. The same idea extends beyond t-tests to ANOVA and regression, with effect sizes suited to each.</p></section>
+<section><h2>Where it breaks</h2><p>A unit price in a store is exact. An effect size from a study is an estimate, and from a small study it can be far off. A d of 0.8 from 15 people is a much shakier unit price than a d of 0.3 from 1,500. Effect sizes need confidence intervals too.</p>
+<p>The "unit" is also not fixed the way a pound is. It is the standard deviation of the scores in that study. A study of a narrow, selected group has a smaller standard deviation, so the same raw difference yields a larger d. Two d values are comparable only if the populations spread out similarly.</p>
+<p>Finally, there is no universal price list. Rough benchmarks of 0.2, 0.5 and 0.8 for small, medium and large effects are widely quoted, but whether 0.2 is a bargain depends on the field, the cost of the program and the stakes.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What does the test statistic have in common with a total price?</li>
+<li>Write Cohen's d for one mean, and say how it differs from t.</li>
+<li>A mean difference of 6 points with s = 12. What is d?</li>
+<li>With d = 0.2, what is the one-sample t for n = 100?</li>
+<li>Why are effect sizes needed in meta-analysis?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Both depend on the "quantity", here the sample size, as well as on the "unit price".</li>
+<li>d = mean difference / s; t divides by s / √n instead, so t = d × √n.</li>
+<li>0.5.</li>
+<li>0.2 × 10 = 2.0.</li>
+<li>They put studies of different sizes on a common scale so their results can be compared and pooled.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=H5SqyYeVvZs">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=9Dqg2C8F6ko">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../37/">← Effect Size is Department of Transportation</a> <a class="next" href="../34/">Degrees of Freedom is Final Wage Statement with Advance →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

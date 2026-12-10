@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Statistics is House made of Averages — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Statistics is House made of Averages">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/1/">Part I. Foundations: Why Statistics, and What We Measure</a> · Chapter 1. The big picture</p>
+<h1>Statistics is House made of Averages</h1>
+<p class="ep">EP-001</p>
+<section><h2>The image</h2><p>In the old story, two children lost in the woods find a house made entirely of sweets. From a distance it looks like a real house, with walls, a roof, windows and a door. Up close, every part of it is a cookie or a candy. Some pieces are flat, some are round, some are stacked or cut into special shapes, but each one is still a cookie.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the whole cookie house = the body of statistics a student meets in a course</li>
+<li>one plain cookie = the average: add up the scores, divide by how many there are</li>
+<li>cookies cut into special shapes = special averages such as the variance and the correlation</li>
+<li>pieces joined to hold each other up = statistics built as a ratio of one average to another</li>
+<li>seeing the house from far away and feeling lost = meeting a page of formulas for the first time</li>
+<li>breaking off one piece and recognizing the cookie = reading a formula and finding the average inside it</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Many people meet statistics as a wall of symbols: mean, variance, standard deviation, covariance, correlation, chi-square, and a formula for each. The formulas look different, and it is easy to feel that each one must be memorized on its own.</p>
+<p>The analogy says: look closer. Most of these formulas are built from one simple move, the average. Add up a set of numbers and divide by how many numbers there are. Anyone who can explain how to find the average score of a class already owns the basic building block.</p>
+<p>Then look at the shapes the block takes.</p>
+<ul>
+<li>The <strong>variance</strong> is an average too: the average of the squared distances of each score from the mean.</li>
+<li>The <strong>standard deviation</strong> is the square root of that average, which brings it back to the units of the scores.</li>
+<li>The <strong>covariance</strong> of two variables is the average of the products of their paired distances from their means.</li>
+<li>The <strong>correlation</strong> is the average of the products of paired standard scores. Because standard scores have no units, the correlation can be compared across any two variables, and it always lies between −1 and +1.</li>
+</ul>
+<p>Other statistics are built by setting one average against another. The slope of a regression line is the covariance divided by the variance of the predictor. A <em>t</em> statistic compares a difference between means with its standard error, which is itself made from a standard deviation.</p>
+<p>So when a new formula appears, the first question to ask is: <em>what is being averaged here, and what is it being compared with?</em> The formula usually breaks into pieces a reader already understands. A computer will do the arithmetic; the reader's job is to know what each piece means. That is why the house is less frightening than it looks: it is made of cookies, and the reader already knows what a cookie is.</p></section>
+<section><h2>Where it breaks</h2><p>Not every brick in the house is a cookie. The <strong>median</strong>, the <strong>mode</strong>, the <strong>quartiles</strong> and the range are not averages at all. They come from sorting the scores or counting them, not from adding and dividing (see <em>Median is the Middle Child</em>).</p>
+<p>Some cookies are also cut a little unevenly. The variance and standard deviation of a <em>sample</em> divide by <em>n</em> − 1, not by <em>n</em>, so that they do not underestimate the spread in the population. They are averages "in spirit", with a correction.</p>
+<p>Finally, some statistics in more advanced models are not computed by a single sum-and-divide at all; they are found by a search for the values that best fit the data. Averages still appear inside them, but the analogy describes the building blocks, not how every advanced estimate is found.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In your own words, how is any average computed?</li>
+<li>Of what is the variance an average?</li>
+<li>Why is the correlation coefficient easier to read than the covariance?</li>
+<li>Name two common statistics that are not averages.</li>
+<li>A regression slope is a ratio of which two averages?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Add up the values and divide by how many values there are.</li>
+<li>Of the squared distances of each score from the mean.</li>
+<li>It is built from standard scores, so it has no units; it always lies between −1 and +1.</li>
+<li>Any two of: the median, the mode, a quartile, the range.</li>
+<li>The covariance of the two variables and the variance of the predictor.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=mhUWxk_ktUo">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=JH3XJn4TNZo">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a class="next" href="../4/">Assessment Literacy is 5th Grade →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part I. Foundations: Why Statistics, and What We Measure.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

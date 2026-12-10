@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Errors of Hypothesis Test is the Princess and the Frog Story — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Errors of Hypothesis Test is the Princess and the Frog Story">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 10. The logic of testing</p>
+<h1>Errors of Hypothesis Test is the Princess and the Frog Story</h1>
+<p class="ep">EP-039</p>
+<section><h2>The image</h2><p>In the old fairy tale, a frog asks a princess to marry him. For this lesson, a kiss means yes. If she says yes, the frog may turn into a prince, or he may stay a frog forever. If she says no, she is safe from a frog husband, but the frog she sent away may have been a prince all along, and she may later see him marry her best friend. She cannot see the future. Whatever she answers, she may be wrong.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the frog's proposal = the null hypothesis, H₀ (as in EP-025, the proposal is what is put on the table)</li>
+<li>the frog really being a prince = H₀ true; the frog staying a frog = H₀ false</li>
+<li>"yes" (the kiss) = retaining the null hypothesis</li>
+<li>"no" = rejecting the null hypothesis</li>
+<li>saying no to a frog who was a prince = a Type I error</li>
+<li>saying yes to a frog who stays a frog = a Type II error</li>
+<li>saying no to a frog who stays a frog = a correct rejection; its chance is statistical power</li>
+<li>not knowing the future = deciding from a sample, not the whole population</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A hypothesis test ends in one of two decisions: reject the null hypothesis or retain it. Each decision can be wrong, because it rests on a sample, a part of the population, and never on the whole truth.</p>
+<p>Put the two decisions against the two possible truths and you get four outcomes:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>H₀ true (a prince)</th>
+<th>H₀ false (a frog)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reject H₀ ("no")</td>
+<td>Type I error</td>
+<td>correct (power)</td>
+</tr>
+<tr>
+<td>Retain H₀ ("yes")</td>
+<td>correct</td>
+<td>Type II error</td>
+</tr>
+</tbody>
+</table>
+<p>A <strong>Type I error</strong> is rejecting a null hypothesis that is true. The researcher chooses its rate in advance: the significance level, <strong>α</strong> (alpha). With α = .05, if the null hypothesis is true, the test will wrongly reject it 5 times in 100 in the long run. The chance of correctly retaining a true null is 1 − α, here .95.</p>
+<p>A <strong>Type II error</strong> is retaining a null hypothesis that is false. Its rate is <strong>β</strong> (beta). The chance of correctly rejecting a false null is 1 − β, called <strong>statistical power</strong>. If β = .20, power is .80: when the null is false, the test detects it 80 times in 100.</p>
+<p>The princess shows why the two errors pull against each other. A princess who wants never to send away a prince will say yes to almost everyone, and she will marry many frogs. A princess who never wants a frog husband will say no to almost everyone, and she will lose many princes. In the same way, lowering α (being stricter before rejecting) raises β, unless the evidence itself gets better. Better evidence, for a test, mostly means a larger sample. More information lets the princess be careful on both sides at once.</p>
+<p>The order to remember: <strong>reject first, Type I first</strong>. Ask "what if I reject and I am wrong?" That is Type I. Then ask "what if I retain and I am wrong?" That is Type II.</p></section>
+<section><h2>Where it breaks</h2><p>The princess faces one frog and makes one decision. Error rates are not about one decision. They describe how often a test procedure goes wrong over many repetitions. After a single test, the result is simply right or wrong; we never learn which, and α is not "the chance that this decision is wrong."</p>
+<p>In research, the null hypothesis is usually the dull default, "no difference" or "no effect", and rejecting it is the news. In the story the default is a marriage, which makes "no" the safe answer and "yes" the risky one. Keep the logic and drop the feelings: whatever the null says, rejecting it wrongly is Type I, and keeping it wrongly is Type II.</p>
+<p>The princess also sets her own standards as she goes. A researcher sets α <em>before</em> looking at the data and does not move it afterward.</p>
+<p>Finally, the two errors are not equally bad in every study. Approving a useless drug and rejecting a useful one have different costs, and the choice of α and the target power should reflect them. The fairy tale gives the two risks equal weight; real decisions rarely do.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In the story, which mistake is a Type I error?</li>
+<li>What is the name of the chance of correctly rejecting a false null hypothesis?</li>
+<li>α = .01. If the null hypothesis is true, how often, in the long run, will the test wrongly reject it?</li>
+<li>If β = .30, what is the power?</li>
+<li>Without collecting more data, what usually happens to β when α is made smaller?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Saying no to a frog who would have become a prince: rejecting a true null hypothesis.</li>
+<li>Statistical power, 1 − β.</li>
+<li>1 time in 100.</li>
+<li>.70.</li>
+<li>β grows: the test misses more false null hypotheses.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=xccLIiGszbg">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=PNv_bhEfWI0">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../30/">← Test of Significance is A COP Story</a> <a class="next" href="../40/">Statistical Power is RoboCop Power →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

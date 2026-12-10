@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>P-value is Son-in-law Contest — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="P-value is Son-in-law Contest">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 10. The logic of testing</p>
+<h1>P-value is Son-in-law Contest</h1>
+<p class="ep">EP-029</p>
+<section><h2>The image</h2><p>A daughter brings her boyfriend home to meet her father. The father is old-fashioned, and he wants an outstanding son-in-law, not an average one. But "outstanding" means nothing without a comparison. So he holds a contest: he invites every young man in town to the house. With the whole town gathered, he can see where the boyfriend stands. Is he somewhere in the middle of the crowd? Or is he so far ahead that only a handful of the town's men are at his level or above?</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the young men of the town = the null distribution: what the test statistic looks like when the null hypothesis is true</li>
+<li>the boyfriend = the observed value, the test statistic computed from the data</li>
+<li>"how many of the town's men are at or above him?" = the p-value: the share of the null distribution at least as extreme as the observed value</li>
+<li>"top 1 percent" = a small p-value: the boyfriend stands out from the town</li>
+<li>"top 50 percent" = a large p-value: he is an ordinary member of the crowd</li>
+<li>the father's bar for "outstanding" = the significance level, α, set in advance</li>
+<li>concluding that such a man probably did not grow up in this town = rejecting the null hypothesis</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A hypothesis test first imagines a world where the null hypothesis is true. In that world the test statistic has a known distribution, the <strong>null distribution</strong>: these are the town's men. The data give one actual value of the statistic, the <strong>observed value</strong>: the boyfriend.</p>
+<p>The <strong>p-value</strong> answers one question: <em>if the null hypothesis were true, what proportion of results would be at least as extreme as the one we observed?</em> It is an area under the null distribution, from the observed value outward in the direction of the test. For an upper-tailed test, it is the area to the right; for a lower-tailed test, the area to the left; for a two-tailed test, both tails together.</p>
+<p>Read it like a percentile. A p-value of .01 says: in the town, only 1 percent of the men are at or above the boyfriend. He is top 1 percent, an outlier. A p-value of .50 says half the town is at or above him; there is nothing special to see. The smaller the p-value, the more the observed value stands out from what the null hypothesis expects.</p>
+<p>This connects to the decision made with a critical value. The significance level α fixes a critical value, and the region beyond it is the region of rejection. Three statements then say the same thing:</p>
+<ul>
+<li>the observed value falls in the region of rejection;</li>
+<li>the observed value is more extreme than the critical value;</li>
+<li>the p-value is smaller than α.</li>
+</ul>
+<p>People comparing by hand with a table tend to use the first two. Software, which reports the p-value directly (SPSS labels it "Sig."), uses the third. Journals may use any of them. They are logically equivalent.</p></section>
+<section><h2>Where it breaks</h2><p>In the contest, standing out is a compliment. In a test, a small p-value is not a measure of how big, good or important an effect is. A trivial difference in a very large sample can have a tiny p-value.</p>
+<p>The father may also conclude something more than the test allows. A boyfriend in the top 1 percent is unusual for this town, so perhaps he came from elsewhere; that is the logic of rejecting the null hypothesis. But the p-value is computed <em>assuming</em> he is from this town. It is not the probability that he is a local, and it is not the probability that the null hypothesis is true. One percent of the town's own men are also top 1 percent.</p>
+<p>Finally, the father always looks upward, for the top. Tests do not always look up. In a lower-tailed test the extreme results are at the bottom, and in a two-tailed test both ends count, so "top 1 percent" is only the upper-tailed case of a more general rule: the share at least as extreme, in the direction the hypothesis names.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In the analogy, what do the town's young men stand for?</li>
+<li>Define the p-value in one sentence.</li>
+<li>An upper-tailed test gives p = .03 with α = .05. Reject or retain?</li>
+<li>Name the three equivalent ways of stating a rejection.</li>
+<li>Why is a p-value of .01 not "a 1 percent chance that the null hypothesis is true"?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The null distribution of the test statistic.</li>
+<li>The probability, assuming the null hypothesis is true, of a result at least as extreme as the one observed.</li>
+<li>Reject, because p is smaller than α.</li>
+<li>The observed value falls in the region of rejection; it is more extreme than the critical value; the p-value is smaller than α.</li>
+<li>The p-value is computed assuming the null hypothesis is true; it describes the data under that assumption, not the probability of the assumption itself.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=VmQfvcDCsM0">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=wycWL7MBVIY">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../28/">← Test Statistic is Department of Education</a> <a class="next" href="../30/">Test of Significance is A COP Story →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

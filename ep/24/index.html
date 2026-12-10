@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Interval Estimation is Hide and Seek — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Interval Estimation is Hide and Seek">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 9. From sample to population</p>
+<h1>Interval Estimation is Hide and Seek</h1>
+<p class="ep">EP-024</p>
+<section><h2>The image</h2><p>In a game of hide and seek, the seeker covers their eyes. The others are somewhere close: the seeker can hear them, but cannot see exactly where they are. So the seeker does not jab one finger at one spot. They spread their arms wide and sweep left and right, because open arms cover a whole stretch of space. The wider the arms, the better the chance of touching someone.</p></section>
+<section><h2>In Korea</h2><p>Korean viewers know a version of this scene from historical television dramas. A king, blindfolded with silk, plays a game with the court ladies. They clap and call to him to catch them, and he reaches out with both arms toward the sound. The Korean recording uses this scene; the English recording uses the children's game. Both make the same point: you cannot see, so you reach out with an interval.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the hidden players = the population parameter (for example, the population mean)</li>
+<li>the seeker's covered eyes = we never observe the parameter directly</li>
+<li>the sounds the seeker hears = the sample data, which tell us roughly where the parameter is</li>
+<li>pointing one finger at one spot = point estimation: a single number, such as the sample mean</li>
+<li>spreading the arms = interval estimation: a range of plausible values</li>
+<li>how wide the arms open = the width of the interval, and how sure we can be of catching the parameter</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Estimation has two forms. <strong>Point estimation</strong> gives one number: the sample mean is our best single guess for the population mean. <strong>Interval estimation</strong> gives a range: "the population mean is likely between here and here".</p>
+<p>Why bother with a range? Because a single point almost never hits the target exactly. The population mean can take any value on a continuous scale, so the chance that a sample mean equals it exactly is practically zero. A range trades exactness for a statement we can trust: we cannot say where the parameter is, but we can say how sure we are that our range covers it, for example 90 or 95 percent sure.</p>
+<p>The best-known interval is the <strong>confidence interval</strong> (CI). For a mean, it is built from the sample mean and its standard error. Suppose a sample of students has a mean score of 70, with a standard error of 2. A 95 percent confidence interval is roughly the mean plus or minus 1.96 standard errors: 70 ± 3.9, or about 66.1 to 73.9. The procedure that produced this range catches the population mean in about 95 of every 100 samples.</p>
+<p>How wide should the arms be? That depends on two things. Asking for more confidence, say 99 instead of 95 percent, opens the arms wider. A larger sample, which shrinks the standard error, lets the arms close in while keeping the same confidence. There are other kinds of interval as well. The <strong>credible interval</strong> of Bayesian statistics, for example, answers a slightly different question with its own logic. The shared idea is the open arms: a range, not a point.</p></section>
+<section><h2>Where it breaks</h2><p>In the game, the hidden players move and the seeker stands still. In interval estimation it is the other way round. The parameter is fixed; it never moves. What changes from sample to sample is the interval: each new sample gives a new pair of arms in a slightly different place.</p>
+<p>This matters for how the confidence is read. A 95 percent confidence interval does not mean there is a 95 percent chance that the parameter is inside <em>this</em> particular interval. Once the interval is computed, the parameter is either in it or not. The 95 percent belongs to the method: arms opened this way, over many samples, catch the parameter 95 times in 100. (A Bayesian credible interval does allow the "95 percent chance" reading, but under different assumptions.)</p>
+<p>And the seeker eventually touches someone and the game ends. In estimation, we never touch the parameter. We never learn whether this interval caught it.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is the difference between point estimation and interval estimation?</li>
+<li>Why is a single point estimate almost never exactly right?</li>
+<li>A sample mean is 50 with a standard error of 5. Give a rough 95 percent confidence interval.</li>
+<li>Name two ways to change the width of a confidence interval.</li>
+<li>What does the "95 percent" in a 95 percent confidence interval describe?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Point estimation gives one value; interval estimation gives a range of plausible values.</li>
+<li>The parameter can take any value on a continuous scale, so an exact hit has practically zero chance.</li>
+<li>About 50 ± 9.8, that is, 40.2 to 59.8.</li>
+<li>Change the confidence level (higher confidence, wider interval), or change the sample size (larger sample, narrower interval).</li>
+<li>The method: over many samples, about 95 percent of intervals built this way contain the parameter.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=SgljcadCrr0">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=n32cLDLS-NI">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../23/">← Central Limit Theorem is All-You-Can-Eat Buffet</a> <a class="next" href="../25/">Hypothesis Testing is Marriage Proposal →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

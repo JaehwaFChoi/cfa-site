@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Z vs T-Distribution is Movie Rental — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Z vs T-Distribution is Movie Rental">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 11. The common tests</p>
+<h1>Z vs T-Distribution is Movie Rental</h1>
+<p class="ep">EP-033</p>
+<section><h2>The image</h2><p>Before streaming took over, many people rented DVDs from self-service kiosks outside supermarkets. The deal was simple. You paid a small charge for every day you kept the disc, around a couple of dollars. Day one, day two, day three: each extra day counted and showed up on your bill. But after a couple of weeks the charges stopped. Past that point the kiosk effectively said, "Keep it; you've paid what it's worth." In the first days every day mattered; after the threshold, one more day made no difference.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the days you keep the disc = the sample size (more precisely, the degrees of freedom)</li>
+<li>the early days, each one charged separately = small samples, where each extra observation changes the t-distribution noticeably</li>
+<li>after the threshold, no more charges = large samples, where the t-distribution is practically the same as the z (standard normal) distribution</li>
+<li>the disc that is now simply yours = the z-distribution, the end point the t-distributions move toward</li>
+<li>the bill for the first few days = the extra width of the t critical values for small samples</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>When σ is unknown and a sample standard deviation is used in its place, the test statistic follows a <strong>t-distribution</strong> rather than the standard normal (z) distribution. There is not just one t-distribution but a whole family, one for each number of <strong>degrees of freedom</strong> (for a one-sample test, n − 1).</p>
+<p>All t-distributions share the normal curve's basic shape: total area one, a single peak, symmetric around zero, tails that approach but never touch the axis. The difference is in the tails. A t-distribution is flatter in the middle and has <strong>heavier tails</strong>, because estimating σ from the sample adds uncertainty. The fewer the degrees of freedom, the heavier the tails.</p>
+<p>That shows up directly in the critical values. For a two-tailed test at α = .05:</p>
+<ul>
+<li>z: 1.96</li>
+<li>t with 5 df: 2.57</li>
+<li>t with 10 df: 2.23</li>
+<li>t with 30 df: 2.04</li>
+<li>t with 100 df: 1.98</li>
+<li>t with 1,000 df: 1.96</li>
+</ul>
+<p>Like the rental days, the early degrees of freedom are expensive: going from 5 to 10 df changes the critical value a lot. Later ones hardly matter: going from 100 to 1,000 changes it in the second decimal place. As the degrees of freedom grow without limit, the t-distribution <strong>converges</strong> to the z-distribution. You can think of z as the t-distribution with infinitely many degrees of freedom.</p>
+<p>The practical lesson: holding α constant, the t critical value is always larger than the z critical value. A t-test therefore asks for a bigger test statistic before it rejects the null hypothesis, and the smaller the sample, the bigger the gap.</p></section>
+<section><h2>Where it breaks</h2><p>The rental kiosk has a hard cutoff: on a certain day the charges stop completely. The t-distribution has no such day. Its critical values keep getting closer to the z values forever but never reach them exactly. There is no sample size at which t "becomes" z; there is only a size past which the difference is too small to matter for a given purpose.</p>
+<p>That is also why rules of thumb disagree about the threshold. Some textbooks say 30, the recording suggests a few thousand, and both can be defended: at 30 df the gap is .08 in the critical value, at a few thousand it is in the third decimal place. How close is close enough depends on the question.</p>
+<p>And the days in the analogy are sample size, but the t-family is really indexed by degrees of freedom. For a one-sample test they differ by one; for other tests the relation is different.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What does the t-distribution have more of than the normal distribution?</li>
+<li>What determines which t-distribution you use?</li>
+<li>Put these in order from largest to smallest: the z critical value, t with 10 df, t with 100 df.</li>
+<li>Why does the t-test need a larger test statistic than the z-test to reject?</li>
+<li>At what sample size does the t-distribution become exactly the z-distribution?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Weight in the tails (heavier tails, flatter center).</li>
+<li>The degrees of freedom.</li>
+<li>t with 10 df (2.23), t with 100 df (1.98), z (1.96).</li>
+<li>Its heavier tails put the critical value farther out, accounting for the uncertainty in estimating σ.</li>
+<li>At none; it only approaches z as the degrees of freedom grow without limit.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=R3qiRJSJsRs">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=GlUAmRIgyUs">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../31/">← Student&#x27;s t-Test is Guinness Test</a> <a class="next" href="../36/">Paired Sample t-Test is Before and After Comparison →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

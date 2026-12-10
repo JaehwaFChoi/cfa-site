@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Covariance is Four Kingdoms&#x27; War — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Covariance is Four Kingdoms&#x27; War">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/3/">Part III. Relationships</a> · Chapter 7. Covariance and correlation</p>
+<h1>Covariance is Four Kingdoms&#x27; War</h1>
+<p class="ep">EP-018</p>
+<section><h2>The image</h2><p>Picture a fantasy map split into four kingdoms, one in each corner, all at war. No kingdom can win alone, so they form alliances. The kingdoms that face each other across the map, upper right with lower left and upper left with lower right, join forces. Two alliances are left, and the question is simple: which alliance holds more ground?</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the map = a scatter plot of two variables, X and Y</li>
+<li>the center of the map = the point where both variables sit at their means</li>
+<li>the four kingdoms = the four quadrants around that center (I upper right, II upper left, III lower left, IV lower right)</li>
+<li>the diagonal alliance of I and III = the "upward" alliance: high goes with high, low with low</li>
+<li>the diagonal alliance of II and IV = the "downward" alliance: high goes with low</li>
+<li>the treaty that binds each alliance = multiplying the two deviation scores</li>
+<li>counting each alliance's strength = averaging those products</li>
+<li>the winning alliance = the sign of the covariance</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A scatter plot shows two variables at once. When most points run from lower left to upper right, the two variables move together: when one is high, the other tends to be high. That is a <strong>positive</strong> relationship. When most points run from upper left to lower right, one goes up as the other goes down: a <strong>negative</strong> relationship. The eye can see this; <strong>covariance</strong> turns it into a number. It is one of the first <strong>measures of association</strong>.</p>
+<p>The war needs a center, so first we move the map. Subtract the mean of X from every X score and the mean of Y from every Y score. These are <strong>deviation scores</strong>. Plotted, they make the same cloud with the same shape, only shifted so that both means sit at zero. This is a linear transformation: it moves the center but does not change the shape. Now every point lives in one of four kingdoms, named counterclockwise from the upper right.</p>
+<p>Next comes the treaty. Multiply each point's two deviation scores. In kingdom I both are positive, so the product is positive. In kingdom III both are negative, and a negative times a negative is also positive. In kingdoms II and IV the signs differ, so the product is negative. With one multiplication, the four kingdoms become two alliances: everything in I and III counts plus, everything in II and IV counts minus.</p>
+<p>Last, count the forces. Add up all the products and divide by the number of points (or by n − 1 for a sample). That is the covariance: <strong>the average of the products of deviation scores.</strong> If the I–III alliance is stronger, the covariance is positive; if the II–IV alliance is stronger, it is negative.</p>
+<p>A worked example: twelve days of temperature and ice-cream sales. Mean temperature is about 18.3 degrees; mean sales are about $397. On a 25-degree day with $600 in sales, the deviations are +6.67 and +203.33, and their product is about 1,356, a strong soldier for alliance I–III. Most days fall in kingdoms I and III. The twelve products sum to about 4,861. Divided by 12, the covariance is about 405; divided by 11, about 442. Either way it is positive: warmer days go with more sales.</p></section>
+<section><h2>Where it breaks</h2><p>In a war, the winner is decided by who holds the most ground. Covariance tells you <em>which</em> alliance wins, but its size does not tell you by how much. Its value depends on the units. Measure temperature in Fahrenheit instead of Celsius, or sales in cents instead of dollars, and the covariance changes even though the relationship has not. A covariance of 405 is not "large" or "small" on its own. Dividing it by the two standard deviations fixes this, and gives the correlation coefficient.</p>
+<p>The war also counts strength, not numbers. One point far out in a corner has deviations that are both large, so its product can outweigh many modest points. A single extreme case can swing the result.</p>
+<p>Finally, the alliances are drawn on diagonals, so covariance sees only straight-line tendencies. A U-shaped cloud spreads its points evenly across the alliances and gives a covariance near zero, even though the two variables are clearly related. A covariance of zero means "no linear relationship", not "no relationship".</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What are the two diagonal alliances, and what kind of relationship does each stand for?</li>
+<li>Why do we subtract the means before multiplying?</li>
+<li>A point has deviation scores −3 and −5. What is its product, and which alliance does it join?</li>
+<li>Covariance is the average of what?</li>
+<li>Why can't you say a covariance of 405 is strong?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Quadrants I and III (positive, upward) and quadrants II and IV (negative, downward).</li>
+<li>To center the map at the means, so each point falls into a quadrant whose signs tell its alliance.</li>
+<li>+15; the I–III alliance (it lies in quadrant III).</li>
+<li>The products of the two deviation scores.</li>
+<li>Its size depends on the units of measurement; only its sign has a fixed meaning.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=sm_BuM7azg4">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=XbmDM_ycfZY">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../16/">← Standard Score is Metrological Unification</a> <a class="next" href="../19/">Correlation is also an Average →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part III. Relationships.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

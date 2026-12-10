@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Sampling Distribution is Bitcoin — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Sampling Distribution is Bitcoin">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 9. From sample to population</p>
+<h1>Sampling Distribution is Bitcoin</h1>
+<p class="ep">EP-021</p>
+<section><h2>The image</h2><p>When bitcoin first drew wide attention, people argued about whether it was real at all. A gold bar can be held, weighed and polished; a bitcoin cannot. It exists as records produced by a mathematical algorithm and kept on a network of computers. Some called it a bubble; others called it "internet gold". Whatever one thinks of its price, people buy it, sell it and use it, and it behaves according to rules that anyone can check.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>real gold, which you can touch = a sample distribution: actual data you collected and can see</li>
+<li>bitcoin, which you cannot touch = the sampling distribution: a distribution no one ever observes in full</li>
+<li>the algorithm that produces bitcoin = the mathematics that defines the sampling distribution</li>
+<li>the debate "is it real?" = students' unease with a distribution that exists "as if"</li>
+<li>using bitcoin anyway, by its rules = using the sampling distribution to make inferences</li>
+<li>the coin's known properties = the sampling distribution's known mean and spread</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Most distributions we meet are made of things we observed: the test scores of thirty students, the heights of a hundred adults. Those are <strong>sample distributions</strong>, and they are like gold: there, on the table.</p>
+<p>A <strong>sampling distribution</strong> is different. It is the distribution of a <em>statistic</em>, such as a mean, across many samples. Imagine the procedure. From a population, draw a random sample of a fixed size, say 25 people, and compute its mean. Write it down. Draw another random sample of 25, compute its mean, write it down. Do this again and again, thousands of times. The collection of all those sample means forms a distribution: the <strong>sampling distribution of the mean</strong>.</p>
+<p>Here is the catch: nobody actually does this. In real research there is one sample, and one mean. The sampling distribution is built by saying "suppose we had done it". It is a <strong>theoretical distribution</strong>, just as bitcoin is a currency that exists only through its algorithm. You cannot hold it, but it is not imaginary. Its properties follow from mathematics, and computer simulations that really do draw thousands of samples show that the mathematics is right.</p>
+<p>Two of those properties do most of the work. First, the mean of the sampling distribution of the mean equals the <strong>population mean</strong>: sample means scatter around the true value, not around something else. Second, its spread has a name, the <strong>standard error</strong>. For the mean it is the population standard deviation divided by the square root of the sample size. If test scores in a population have a standard deviation of 10 and each sample has 25 students, the standard error is 10 / 5 = 2 points. So most sample means will land within a few points of the population mean.</p>
+<p>A third property is often surprising. Even when the population itself is lopsided or has two peaks, the sampling distribution of the mean tends toward a bell shape as the sample size grows. That is why the normal curve appears in so many tests.</p>
+<p>This invisible distribution is what lets one sample speak about a population. It tells us how far a sample mean is likely to fall from the truth by chance alone, and that is the ground on which hypothesis testing stands.</p></section>
+<section><h2>Where it breaks</h2><p>Bitcoins, once produced, are actually there: every coin has a record somewhere. The sampling distribution is never produced at all, not even in a computer, unless someone runs a simulation for teaching. It is a description of what <em>would</em> happen.</p>
+<p>The value of bitcoin also rests largely on what people believe it is worth, and it rises and falls with that belief. The sampling distribution does not depend on belief. It is derived from assumptions, and its authority comes from those assumptions alone. The most important one is <strong>random sampling</strong>. If samples are not drawn at random, sample means can drift systematically away from the population mean, and the neat properties above no longer hold. The invisible distribution is only as trustworthy as the way the one real sample was drawn.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is the difference between a sample distribution and a sampling distribution?</li>
+<li>Why is the sampling distribution called theoretical?</li>
+<li>What is the mean of the sampling distribution of the mean?</li>
+<li>A population has standard deviation 12, and samples have 36 cases. What is the standard error of the mean?</li>
+<li>What assumption must hold for these properties to be trusted?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>A sample distribution shows the scores in one sample; a sampling distribution shows a statistic (such as the mean) across many possible samples.</li>
+<li>Because it is built as if many samples had been drawn, while in practice only one is.</li>
+<li>The population mean.</li>
+<li>12 / 6 = 2.</li>
+<li>Random sampling.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=_uI7CeXmU5M">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=ck5Wm-QVniM">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../41/">← Quasi-Experiment is Collusion with Kidnapper</a> <a class="next" href="../22/">Standard Error is also an Average →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>
