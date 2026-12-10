@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>AIG is Relief Pitcher for Computer Adaptive Test — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="AIG is Relief Pitcher for Computer Adaptive Test">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/9/">Part IX. Automatic Item Generation</a> · Chapter 26. AIG in practice</p>
+<h1>AIG is Relief Pitcher for Computer Adaptive Test</h1>
+<p class="ep">EP-118</p>
+<section><h2>The image</h2><p>In baseball, the starting pitcher carries the game for as long as he can. When he tires, or the other team starts reading his pitches, the manager calls in a <strong>relief pitcher</strong> from the bullpen. The reliever does not replace the team or change the game; he arrives at the moment of trouble and saves it.</p>
+<p>Computerized adaptive testing is a strong starter that, in time, gets read by the other side. Automatic item generation is the reliever.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the starting pitcher = computerized adaptive testing (CAT) with a fixed item bank</li>
+<li>the pitcher tiring = the item bank's top items becoming overexposed</li>
+<li>the other team reading his pitches = test takers sharing and memorizing items</li>
+<li>calling in the reliever = adding item models to CAT</li>
+<li>the reliever saving the game, not replacing the team = AIG strengthening CAT, not replacing it</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Computerized adaptive testing</strong> (CAT), also called tailored testing, selects each item to match the test taker's current ability estimate. After each response, the estimate is updated: a right answer leads to a harder item, a wrong one to an easier item, until a stopping rule is met. Because every item is informative for the person taking it, CAT can be much shorter than a fixed test with the same precision. It also helps security: no one sees the whole item bank.</p>
+<p>But CAT has a weakness. Items near the top of the ability range, the "frontier" items that high scorers always receive, are given again and again to the same kind of test taker. If people share what they saw, a small set of items can be memorized. Suppose a bank of 28 items has only 6 at the top of each path; a test taker who memorizes those 6 can climb to a perfect score without the ability. This is <strong>item tracking</strong>: as testing technology improves, so does the technology of cheating, a contest of spear and shield.</p>
+<p>The usual defence is a much larger item bank, which is very costly to build and still copyable: an electronic bank can be stolen.</p>
+<p><strong>Item models</strong> offer a reliever. The CAT algorithm proceeds in two steps:</p>
+<ol>
+<li>Select the next <strong>item model</strong> whose difficulty fits the current ability estimate.</li>
+<li>Generate a fresh <strong>instance</strong> from it at random.</li>
+</ol>
+<p>Instances of one model are alike in difficulty, so the adaptive logic still works, but each test taker sees different items. Memorizing the frontier no longer helps, because there is no fixed frontier, only models that produce new items each time. In the ideal case, each instance is used once and discarded; nothing needs to sit on a server waiting to be copied, and the item models themselves can be protected as program code.</p>
+<p>The result adds a security layer to CAT and supports validity, since scores reflect ability rather than memory.</p></section>
+<section><h2>Where it breaks</h2><p>A relief pitcher is a complete player. An item model is only as good as its calibration: if its instances vary in difficulty more than assumed, the adaptive algorithm will mis-target, and the ability estimate will be less precise (EP-115).</p>
+<p>The reliever comes in once. In CAT with item models, the "reliever" is always on the field, so its weaknesses, such as instances that are too similar and so can be learned as templates, are exposed for the whole season.</p>
+<p>Finally, baseball is a game with one opponent. Test security involves many actors: test takers, coaching businesses, insiders. Item models reduce one kind of risk but do not replace good security practice.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>How does CAT choose the next item?</li>
+<li>What is item tracking?</li>
+<li>In a bank where 5 items sit at the top of every path, what can memorizing them achieve?</li>
+<li>Name the two steps of CAT with item models.</li>
+<li>Why does generating instances on demand reduce the risk of theft?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>It selects the item most informative at the current ability estimate.</li>
+<li>Memorizing and sharing frequently given items, especially frontier items, to gain unearned scores.</li>
+<li>A high or perfect score without the ability.</li>
+<li>Select an item model at the right difficulty; generate an instance from it.</li>
+<li>No fixed bank of items needs to be stored where it could be copied.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=I17o0n2S5-s">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=CPfy4UjT99Q">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../117/">← AIG is Multistage Sampling</a> <a class="next" href="../106/">Item Model is Automatic Treatment Generator →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part IX. Automatic Item Generation.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

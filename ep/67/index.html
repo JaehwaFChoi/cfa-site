@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Over-fitting is Too Much Talker — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Over-fitting is Too Much Talker">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 13. Multiple regression</p>
+<h1>Over-fitting is Too Much Talker</h1>
+<p class="ep">EP-067</p>
+<section><h2>The image</h2><p>Everyone knows someone who talks too much. Ask a simple question and you get every detail: what the weather was, what they had for lunch, a story that reminded them of another story. The point you needed is in there somewhere, but it is buried under everything else. After a while, listeners stop following. A person who says less, but says what matters, is easier to understand and more useful to listen to.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>what you wanted to hear = the signal: the real pattern in the data</li>
+<li>the extra details = the noise: random variation specific to this sample</li>
+<li>a talker who explains every detail = an overfitted model, which fits the noise as well as the signal</li>
+<li>the point buried under the details = the pattern hidden by fitting noise</li>
+<li>a concise speaker = a parsimonious model that captures the signal and leaves the noise</li>
+<li>listeners who stop following = a model that fails when applied to new data</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Every data set contains <strong>signal</strong>, the pattern we want to learn, and <strong>noise</strong>, random variation that would be different in another sample. The purpose of a statistical model is to separate them: capture the signal and leave the noise in the residuals.</p>
+<p>A model <strong>overfits</strong> when it is complex enough to explain the noise as well. With enough predictors, interaction terms or bends in a curve, a model can match the data in hand almost perfectly. A polynomial with as many coefficients as there are data points passes through every point (EP-052); a multilevel model with an own intercept and slope for each person, from two observations per person, fits each person perfectly. The fit statistics look excellent.</p>
+<p>But the details the model learned belong to this sample. Applied to new data, the noise is different, and the model performs worse than a simpler one would. Suppose a model with 20 predictors fitted to 40 cases gives R² = 0.90, but on 40 new cases it predicts with an R² of only 0.35, while a 3-predictor model gives 0.55 in the first sample and 0.50 in the second. The simpler model is the better model.</p>
+<p>Several tools guard against overfitting:</p>
+<ul>
+<li><strong>parsimony</strong>, Occam's razor: of models that fit about equally well, prefer the simpler (EP-052);</li>
+<li><strong>penalized fit measures</strong>, such as adjusted R², AIC and BIC, which charge for complexity (EP-053);</li>
+<li><strong>cross-validation</strong>: fit the model on part of the data and test it on the part it has not seen. A large drop in fit from the training part to the test part is the signature of overfitting.</li>
+</ul>
+<p>Overfitting matters most when a model is meant to <strong>predict</strong> new cases, as in machine learning, where testing on held-out data is now standard practice. It matters less, but still matters, when a model only describes the data at hand.</p></section>
+<section><h2>Where it breaks</h2><p>A talkative person says more words; an overfitted model does not produce more output. Its excess is in its <strong>parameters</strong>: too many free quantities estimated from too little data. A model can be short to write down and still overfit, if its few parameters are tuned to chase noise.</p>
+<p>The image also suggests that saying less is always better. It is not. A model that is too simple <strong>underfits</strong>: it misses real signal, as a speaker who leaves out the one detail that mattered. The aim is the model that says what the data support, no more and no less.</p>
+<p>Finally, a listener can tell a talker from a concise speaker after one conversation. A single sample cannot reveal overfitting by itself; good fit in the data used to build the model is exactly what overfitting produces. Only new data, or data held back, show it.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is the difference between signal and noise?</li>
+<li>What is overfitting?</li>
+<li>Why does an overfitted model perform worse on new data?</li>
+<li>How does cross-validation detect overfitting?</li>
+<li>Is the simplest model always the best?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Signal is the real pattern that would recur in new samples; noise is random variation specific to this sample.</li>
+<li>A model complex enough to fit the noise in the sample as well as the signal.</li>
+<li>The noise it learned is different in new data, so its extra detail adds error.</li>
+<li>By testing the model on data not used to fit it; a large drop in fit signals overfitting.</li>
+<li>No; a model that is too simple underfits and misses real signal.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=Z_cqcv64KnM">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=JDKAZtM4fig">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../55/">← Homoscedasticity is Comparing Apples and Oranges</a> <a class="next" href="../62/">Linearity in the Parameter is Fried Rice →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

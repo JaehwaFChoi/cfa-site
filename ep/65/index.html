@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Simpson&#x27;s Paradox is The Strike Back of Average — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Simpson&#x27;s Paradox is The Strike Back of Average">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 16. Nested data and change over time</p>
+<h1>Simpson&#x27;s Paradox is The Strike Back of Average</h1>
+<p class="ep">EP-065</p>
+<section><h2>The image</h2><p>Statistics is a house built of averages (EP-001). The mean is an average, the variance is an average of squared deviations, the correlation is an average of products. Averages serve us faithfully, so faithfully that we take them everywhere. But use them carelessly, averaging things that should not be averaged together, and they strike back: the average tells a story that is the opposite of the truth in every group it was made from.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the faithful average = a summary statistic computed over all the data</li>
+<li>averaging things that do not belong together = pooling heterogeneous groups</li>
+<li>the groups = subpopulations with different baselines, such as schools, hospitals or patient types</li>
+<li>the average striking back = a trend that holds in every group disappearing or reversing in the pooled data</li>
+<li>the hidden variable that makes the groups different = the variable that must be accounted for (a confounder)</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Simpson's paradox</strong> occurs when a trend appears in each of several groups of data but disappears or reverses when the groups are combined.</p>
+<p>Here is an example with invented numbers. Two treatments, A and B, are given to patients with easy and hard cases:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>A: successes</th>
+<th>A: rate</th>
+<th>B: successes</th>
+<th>B: rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>easy cases</td>
+<td>90 of 100</td>
+<td>90%</td>
+<td>170 of 200</td>
+<td>85%</td>
+</tr>
+<tr>
+<td>hard cases</td>
+<td>120 of 200</td>
+<td>60%</td>
+<td>50 of 100</td>
+<td>50%</td>
+</tr>
+<tr>
+<td>all cases</td>
+<td>210 of 300</td>
+<td>70%</td>
+<td>220 of 300</td>
+<td>73%</td>
+</tr>
+</tbody>
+</table>
+<p>Treatment A does better for easy cases <em>and</em> for hard cases. Yet over all patients, B looks better. The reason is that A was given mostly to hard cases, which fail more often whatever the treatment, and B mostly to easy ones. The overall rates mix the effect of the treatment with the difficulty of the cases. Difficulty is a <strong>confounder</strong> (EP-170).</p>
+<p>The same thing happens with continuous data. Within every class, students who study more score higher. But if the classes with stronger students assign less homework, the pooled data can show <em>more</em> study going with <em>lower</em> scores. Each group's line slopes up; the line through all the points slopes down.</p>
+<p>The paradox is not a trick of arithmetic. It is a warning that an average over heterogeneous groups can answer a different question from the one being asked. The remedies all keep the groups in view: compare within groups, adjust for the variable that defines them, or use a <strong>multilevel model</strong> that analyses individuals within their groups (EP-064).</p></section>
+<section><h2>Where it breaks</h2><p>"Strike back" suggests the average turns against us on its own. It does not; the average is computed correctly. The fault lies in asking it a question it cannot answer. The pooled rate in the table is the right answer to "what share of all patients given A recovered?" It is the wrong answer to "which treatment works better?"</p>
+<p>The paradox also does not say that the groupwise answer is always right. Which comparison is correct depends on the causal structure. If the grouping variable is a confounder, as case difficulty is here, compare within groups. If it lies on the path from cause to outcome, as a mediator does (EP-059), adjusting for it can itself mislead. The data alone cannot settle which; the design and the theory must.</p>
+<p>Finally, not every pooling produces a paradox. Averages across groups are safe when the groups are similar, or when the comparison is balanced across them, as random assignment ensures (EP-168).</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Define Simpson's paradox in one sentence.</li>
+<li>In the table, why does B look better overall?</li>
+<li>Within each of three schools, a programme raises scores, but pooled data show no effect. What might explain this?</li>
+<li>Name one remedy.</li>
+<li>Is the pooled average ever the right answer?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>A trend present in each group disappears or reverses when the groups are combined.</li>
+<li>B was given mostly to easy cases, which succeed more often whatever the treatment.</li>
+<li>The schools differ in baseline scores and in how many students took the programme.</li>
+<li>Compare within groups, adjust for the grouping variable, or use a multilevel model.</li>
+<li>Yes, for questions about the whole population as it is; not for comparisons confounded by the grouping.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=ZPIiFjSS7Zg">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=CSBfPVe9hDs">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../59/">← Mediation Effect Analysis is Answering the “How?” Question</a> <a class="next" href="../70/">Bootstrapping is Data Cloning →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

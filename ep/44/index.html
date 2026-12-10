@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Degree of Linear Relationship is Pressing a Soft Ball — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Degree of Linear Relationship is Pressing a Soft Ball">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/3/">Part III. Relationships</a> · Chapter 7. Covariance and correlation</p>
+<h1>Degree of Linear Relationship is Pressing a Soft Ball</h1>
+<p class="ep">EP-044</p>
+<section><h2>The image</h2><p>Take a soft foam ball, the kind kept on an office desk to squeeze. Left alone, it is round. Press it gently and it becomes an oval. Press it hard between your palms and it flattens almost into a line. Let go, and it slowly becomes round again. How hard the ball is pressed shows in one thing only: how close its shape comes to a straight line.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the cloud of points on a scatter plot = the soft ball</li>
+<li>a round, unpressed ball = no linear relationship, correlation near 0</li>
+<li>a ball pressed into a thin line = a strong linear relationship, correlation near +1 or −1</li>
+<li>how hard the ball is pressed = the magnitude of the correlation, its absolute value</li>
+<li>which way the flattened ball tilts, up or down = the sign of the correlation</li>
+<li>the angle of the flattened ball = the steepness of the relationship, which the correlation does not measure</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The <strong>Pearson correlation coefficient</strong>, r, measures the <strong>degree of linear relationship</strong> between two variables: how closely the points on a scatter plot cluster around a straight line. It runs from −1 to +1.</p>
+<ul>
+<li>The <strong>magnitude</strong>, the absolute value of r, says how tightly the points hug a line. A value of 0.9 or −0.9 means a tightly pressed ball; 0.2 or −0.2, a ball barely pressed.</li>
+<li>The <strong>sign</strong> says the direction: positive when the line rises, negative when it falls.</li>
+</ul>
+<p>Several special cases follow from this definition. A perfect straight line gives r = 1 or −1. A round cloud gives r near 0. But r is also 0, or close to it, when the points lie on a curve, such as a U shape, because a curve is not a straight line. And if one variable does not vary at all, say every y is the same, the points form a flat line but r is undefined: correlation needs variation in both variables.</p>
+<p>The important limit is what r does <em>not</em> say. Picture two sets of points, both lying exactly on straight lines. In the first, y rises by 1 for each unit of x; in the second, by 3. Both have r = 1. The correlation sees two equally flattened balls and cannot tell that one is tilted far more steeply than the other.</p>
+<p>The <strong>steepness</strong>, how much y changes for each unit change in x, is measured by the <strong>regression slope</strong> (EP-048). The two are related but not the same:</p>
+<p>slope = r × (s_y / s_x)</p>
+<p>where s_y and s_x are the standard deviations of y and x. With r = 0.5, s_y = 10 and s_x = 2, the slope is 0.5 × 5 = 2.5: each extra unit of x goes with 2.5 more units of y, on average. The correlation enters the slope, but the slope also depends on the scales of the two variables. Questions about how much an outcome changes, how effective a programme is, how sensitive one variable is to another, are questions about slope, and they are what regression analysis was built to answer.</p></section>
+<section><h2>Where it breaks</h2><p>A ball pressed flat is still a ball. A strong correlation is only a pattern in the data. It does not mean that one variable affects the other (EP-171), and it does not mean the relationship is large in practical terms. A very small but consistent effect can produce a tightly pressed cloud.</p>
+<p>The ball changes shape smoothly in every direction. A correlation reacts strongly to a few points far from the rest. One extreme point can make a round cloud look pressed, or a pressed cloud look round. Always look at the scatter plot before trusting r.</p>
+<p>A ball can be pressed into any shape, but r only recognizes one: a straight line. A cloud bent into a perfect curve can have r near 0 even though the two variables are tightly related. Low correlation means little <em>linear</em> relationship, not no relationship.</p>
+<p>Finally, the English recording calls correlation one of the most misused indices: people read a large r as a large effect. The ball shows why that is a mistake: how hard it is pressed says nothing about its angle.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What does the magnitude of r tell you?</li>
+<li>Can two relationships with very different steepness have the same correlation? Give an example.</li>
+<li>Points lie exactly on a U-shaped curve. Is r necessarily close to 1?</li>
+<li>r = 0.6, s_y = 12, s_x = 4. What is the regression slope?</li>
+<li>Why should you look at the scatter plot before trusting r?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>How closely the points cluster around a straight line.</li>
+<li>Yes; y = x and y = 3x both give r = 1.</li>
+<li>No; it can be near 0, because the relationship is not linear.</li>
+<li>0.6 × 3 = 1.8.</li>
+<li>Curves, outliers and other patterns can make r misleading.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=K_nBD9XGg4M">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=D7qK_7IB43Q">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../16/">← Standard Score is Metrological Unification</a> <a class="next" href="../18/">Covariance is Four Kingdoms&#x27; War →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part III. Relationships.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

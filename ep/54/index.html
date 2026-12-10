@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Beta Weight is Standardized Weight — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Beta Weight is Standardized Weight">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 13. Multiple regression</p>
+<h1>Beta Weight is Standardized Weight</h1>
+<p class="ep">EP-054</p>
+<section><h2>The image</h2><p>Two friends argue over which matters more for an exam score: hours of study or hours of sleep. One says, "Each extra hour of study adds 2 points; each extra hour of sleep adds only 1.5. Study wins." The other says, "Study hours range from 0 to 15 in our class, but almost everyone sleeps 6 to 8 hours. You are comparing a long ruler with a short one."</p>
+<p>The second friend is right. Before you can weigh two things against each other, you have to put them on the same scale. Weighing in grams for one and ounces for the other, or comparing a slope per millimetre with a slope per metre, settles nothing.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the exam score = the dependent variable</li>
+<li>study hours and sleep hours = independent variables, in different units with different spreads</li>
+<li>"2 points per hour of study" = an unstandardized regression coefficient (b)</li>
+<li>comparing per-hour effects across variables with different spreads = comparing raw coefficients: misleading</li>
+<li>converting every variable to a common scale = standardizing all variables (z-scores, EP-016)</li>
+<li>the effect on the common scale = the standardized coefficient: the beta weight</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>In a multiple regression (EP-164), each <strong>unstandardized coefficient</strong> b says how much the dependent variable changes for one unit of an independent variable, holding the others constant. Its size depends on the units. Measure length in millimetres instead of metres and the coefficient becomes a thousand times smaller, though nothing real has changed.</p>
+<p>A <strong>beta weight</strong> (standardized regression coefficient) removes the units. Convert every variable, dependent and independent, to z-scores, so that each has mean 0 and standard deviation 1, and run the regression again. The new slopes are the beta weights. Each says: if this predictor rises by one standard deviation, holding the others constant, how many standard deviations does the outcome change?</p>
+<p>There is a shortcut: β = b × (SD of the predictor ÷ SD of the outcome).</p>
+<p>Take the exam example. Suppose the outcome has SD 10 points, study hours have SD 3, and sleep hours have SD 1.</p>
+<ul>
+<li>Study: β = 2.0 × 3 ÷ 10 = 0.60</li>
+<li>Sleep: β = 1.5 × 1 ÷ 10 = 0.15</li>
+</ul>
+<p>On the common scale, study matters four times as much in this class, mostly because study hours vary much more.</p>
+<p>Standardizing is a linear transformation: it changes the coefficients but not their statistical significance, and after standardizing the intercept is always zero, since every mean is zero. Software reports both solutions side by side, usually labelled B and Beta. (The Greek letter has nothing to do with the beta used for Type II error; the two simply share a name.)</p>
+<p>Why use beta weights?</p>
+<ul>
+<li><strong>Comparison across units.</strong> Predictors measured in hours, dollars and test points can be compared on one scale.</li>
+<li><strong>Effect size.</strong> A beta weight expresses an effect relative to the variation in the data.</li>
+</ul>
+<p>With a single predictor, the beta weight equals the correlation between X and Y (EP-020), and its square is the proportion of variance explained (EP-049, EP-050). With several predictors, the squared beta equals a share of explained variance only when the predictors are uncorrelated with each other.</p></section>
+<section><h2>Where it breaks</h2><p>A kitchen scale converts grams to ounces with a fixed factor that never changes. Beta weights are standardized with the <em>sample's</em> standard deviations, which differ from sample to sample. In a small sample those standard deviations are themselves uncertain, so betas carry extra sampling error. And the same true effect gives a smaller beta in a group where the predictor varies little: in a class where everyone sleeps about the same, sleep will look unimportant, though an extra hour may matter just as much.</p>
+<p>The common scale also assumes that a standard deviation means the same thing for every variable. With skewed, non-normal variables, one standard deviation can be a very different step at different places, and betas can mislead.</p>
+<p>Finally, putting effects on one scale does not make them causes. A large beta weight still describes an association in the data at hand, holding other predictors in the model constant.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Why can't raw regression coefficients be compared across predictors?</li>
+<li>How are beta weights obtained?</li>
+<li>A predictor has b = 4, SD 2; the outcome has SD 20. What is β?</li>
+<li>What is the intercept after all variables are standardized?</li>
+<li>Why might the same predictor have a smaller beta weight in a different sample?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>They depend on each predictor's unit of measurement.</li>
+<li>Standardize all variables to z-scores and rerun the regression, or multiply b by SD of X ÷ SD of Y.</li>
+<li>4 × 2 ÷ 20 = 0.40.</li>
+<li>Zero.</li>
+<li>If the predictor varies less in that sample, its standard deviation is smaller, and so is β.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=orID4e0mpQU">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=H18w3O-YL38">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../53/">← Adjusted R Squared is Amazon Add-on Item</a> <a class="next" href="../46/">Dummy Variable is Digital Variable →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

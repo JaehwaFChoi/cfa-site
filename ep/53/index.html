@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Adjusted R Squared is Amazon Add-on Item — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Adjusted R Squared is Amazon Add-on Item">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 13. Multiple regression</p>
+<h1>Adjusted R Squared is Amazon Add-on Item</h1>
+<p class="ep">EP-053</p>
+<section><h2>The image</h2><p>Some online stores sell small, cheap goods as "add-on items". You cannot order one on its own: it ships only as part of an order that already passes a minimum amount. The reason is cost. A tube of glue sent alone would cost more to ship than it is worth, so the store charges for small items unless they ride along with a substantial order. In a big order, a few add-ons make no difference to the shipping. In a tiny order, every extra item counts.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>each item added to the cart = each predictor added to a regression</li>
+<li>a cheap item that seems free to add = a predictor that seems to cost nothing, since R² can only go up</li>
+<li>the store's charge on small items = the penalty for each added predictor</li>
+<li>a large order, where add-ons hardly matter = a large sample, where the penalty is small</li>
+<li>a tiny order, where every add-on costs = a small sample, where each predictor is heavily penalized</li>
+<li>the bill after the charge = adjusted R²</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>In multiple regression, R² never decreases when a predictor is added (EP-051). Even a variable with no real relationship to the outcome will soak up a little of the leftover variability by chance. Add enough of them and R² climbs toward 1. With n cases and n − 1 predictors, R² equals exactly 1, whatever the predictors are. If R² were the only judge, the best strategy would be to throw in everything.</p>
+<p><strong>Adjusted R²</strong> removes that incentive by charging for each predictor:</p>
+<p>adjusted R² = 1 − (1 − R²) × (n − 1) / (n − p − 1)</p>
+<p>where n is the sample size and p is the number of predictors. The factor (n − 1) / (n − p − 1) grows as p grows, so each added predictor must raise R² by enough to cover its cost. Otherwise adjusted R² goes <em>down</em>.</p>
+<p>The size of the sample decides how heavy the charge is, as the order size does in the store:</p>
+<ul>
+<li>With n = 20, p = 5 and R² = 0.50, adjusted R² = 1 − 0.50 × 19/14 ≈ 0.32.</li>
+<li>With n = 200, the same p and R² give adjusted R² ≈ 0.49.</li>
+</ul>
+<p>Now add a sixth predictor that raises R² only from 0.50 to 0.51. With n = 20, adjusted R² <em>falls</em> to about 0.28; with n = 200 it rises slightly, to about 0.49. In a small sample, a weak predictor is not worth its cost.</p>
+<p>Adjusted R² is always below R² when there is at least one predictor, and it can even be negative when a model explains almost nothing. It is the honest number to report when comparing models with different numbers of predictors. It is one practical form of the principle of parsimony (EP-052): prefer the simpler model unless the extra parts clearly earn their keep, and so guard against <strong>overfitting</strong>, a model tailored to the random quirks of one sample that predicts new data poorly.</p></section>
+<section><h2>Where it breaks</h2><p>A store's shipping charge is a fixed price set by policy. The penalty in adjusted R² is not arbitrary: it comes from replacing the biased sample variances in R² with unbiased estimates, each divided by its degrees of freedom (EP-034). The "price" of a predictor is the degree of freedom it uses.</p>
+<p>The image also suggests that a high adjusted R² means a good model. It does not. Adjusted R² still measures only how much variance is accounted for in this sample. It does not show that the model has the right shape, that the predictors are causes, or that the model will hold in new data. Cross-validation, testing the model on data it was not fitted to, is the direct check of that.</p>
+<p>Finally, the store charges for each item separately. Adjusted R² charges the model as a whole. When predictors overlap, it cannot say which one is the useless add-on; it only says whether the whole set is worth its size.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Why does R² alone encourage adding predictors?</li>
+<li>In the adjusted R² formula, what do n and p stand for?</li>
+<li>n = 30, p = 3, R² = 0.40. What is adjusted R²?</li>
+<li>Why does the penalty matter more in a small sample?</li>
+<li>Can adjusted R² go down when a predictor is added?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>R² never decreases when a predictor is added, even a useless one.</li>
+<li>n is the sample size; p is the number of predictors.</li>
+<li>1 − 0.60 × 29/26 ≈ 0.33.</li>
+<li>The factor (n − 1)/(n − p − 1) is much larger when n is small, so each predictor costs more.</li>
+<li>Yes, when the predictor raises R² by less than its cost.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=B_muXF0L0f8">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=TddW80uPAUo">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../51/">← Multiple R Squared is Sushi Restaurant</a> <a class="next" href="../54/">Beta Weight is Standardized Weight →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

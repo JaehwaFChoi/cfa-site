@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Dummy Variable is Digital Variable — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Dummy Variable is Digital Variable">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 13. Multiple regression</p>
+<h1>Dummy Variable is Digital Variable</h1>
+<p class="ep">EP-046</p>
+<section><h2>The image</h2><p>Everything a computer does, from a photograph to a symphony, is stored as a long string of 0s and 1s. Each 0 or 1 is a <strong>bit</strong>, one switch that is either off or on. A "32-bit" or "64-bit" machine is, in the end, a machine that handles 32 or 64 of these switches at once.</p>
+<p>Why only two symbols? Not because the world has only two states, but because two states are the easiest for a machine to tell apart, store and compute with. Engineers chose binary because it is <strong>machine friendly</strong>.</p>
+<p>The statistician's dummy variable is the same choice, made for the same reason.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>a bit = a dummy variable: a variable that takes only 0 or 1</li>
+<li>off or on = absent or present: not in a category, or in it</li>
+<li>the 0s and 1s that encode a photograph = the dummy codes that encode a categorical variable</li>
+<li>machine friendly = model friendly: a coding the regression equation can use directly</li>
+<li>32 or 64 bits together = several dummy variables together for a variable with several categories</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>In regression analysis, a <strong>dummy variable</strong> takes the value 0 or 1 to show the absence or presence of some category that may shift the outcome. Some texts call it a <strong>dichotomous</strong> variable, because it splits cases into two states.</p>
+<p>Why is it needed? Multiple regression works with numbers: each predictor is multiplied by a weight and added up. A <strong>categorical</strong> variable, such as gender, field of study or school type, has no numerical order. Its category labels cannot simply be entered as numbers; coding three majors as 1, 2 and 3 would wrongly imply that the third is "more" than the first. So categorical predictors are <strong>recoded</strong> into dummy variables (or other contrast codes). Statistical software can do this inside its regression procedure, but the analyst must understand what it does.</p>
+<p>With two groups, A and B, one dummy variable is enough: 0 for group A, 1 for group B. The regression then fits one line for group A and, through the dummy's weight, a line for group B shifted from it. The weight of the dummy variable is the difference between the groups, adjusted for the other predictors. This is the same comparison made by a t test or analysis of variance (EP-159), now inside a regression model. With more than two groups, more dummy variables are used: one fewer than the number of groups, each marking membership in one group against a reference group.</p>
+<p>When the <strong>outcome</strong> itself is dichotomous (pass or fail, yes or no), ordinary regression no longer fits, and <strong>logistic regression</strong> is used (EP-060).</p>
+<p>Why 0 and 1, and not, say, 1 and 1,000? Mathematically, any two values would mark two groups. But 0 and 1 make the model easiest to read: the intercept describes the group coded 0, and the dummy's weight is exactly the difference for the group coded 1. Like the engineers' binary, the choice is made so the machine, here the model, understands our coding as easily as possible. As the slide puts it, the dummy variable is machine friendly, not dummy friendly: the name sounds foolish, but the coding is clever.</p></section>
+<section><h2>Where it breaks</h2><p>A bit has no meaning of its own; its meaning comes from its position in a longer string. A dummy variable does carry meaning by itself: membership in a named category. And the categories must be mutually exclusive, which bits need not be.</p>
+<p>Binary storage loses nothing: any number can be written in bits. Dummy coding can lose something. Turning a continuous variable into 0 and 1 (above or below a cut-off) throws away information and should be avoided unless the category itself is what matters.</p>
+<p>Finally, binary has a fixed convention. Dummy coding has choices: which group is the reference, and whether to use dummy or other contrast codes. Different choices give different-looking weights for the same model, and results must be read with the coding in mind.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What values does a dummy variable take, and what do they mean?</li>
+<li>Why can't a categorical predictor be entered as 1, 2, 3?</li>
+<li>With two groups, what does the weight of the dummy variable represent?</li>
+<li>How many dummy variables are needed for a variable with four categories?</li>
+<li>Why are 0 and 1 used rather than other pairs of values?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>0 or 1, for the absence or presence of a category.</li>
+<li>Because the numbers would imply an order and equal spacing that the categories do not have.</li>
+<li>The difference between the two groups' outcomes, adjusted for the other predictors.</li>
+<li>Three: one fewer than the number of categories.</li>
+<li>They make the model easiest to interpret: the intercept is the reference group, and the weight is the group difference.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=vxRLpboiza0">video (en): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../54/">← Beta Weight is Standardized Weight</a> <a class="next" href="../55/">Homoscedasticity is Comparing Apples and Oranges →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

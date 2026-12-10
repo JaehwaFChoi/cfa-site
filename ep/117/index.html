@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>AIG is Multistage Sampling — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="AIG is Multistage Sampling">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/9/">Part IX. Automatic Item Generation</a> · Chapter 24. What AIG is</p>
+<h1>AIG is Multistage Sampling</h1>
+<p class="ep">EP-117</p>
+<section><h2>The image</h2><p>A national survey cannot simply pick names at random from the whole country; there is no single list, and the interviewers would have to travel everywhere. So the survey works in stages. First it divides the country into regions and picks regions, in proportion to population. Within each chosen region it picks towns; within each town, households. Each stage narrows the field, and the final sample still represents the country.</p>
+<p>Building a test from item models works the same way.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the country = the domain the test is meant to cover</li>
+<li>regions = content areas (subdomains) of the domain</li>
+<li>picking regions in proportion to population = a test blueprint allocating items across areas</li>
+<li>towns within a region = item models within an area</li>
+<li>households within a town = item instances generated from a model</li>
+<li>the final sample representing the country = the final test representing the domain</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A test is a sample of tasks from a domain (EP-084). The ideal, a simple random sample from the whole domain, is rarely practical: the domain is not listed in one place, and a purely random draw may by chance miss whole content areas. Surveys solve similar problems with more elaborate designs:</p>
+<ul>
+<li><strong>Stratified sampling:</strong> divide the population into strata and sample within each, in planned proportions. In testing: divide an achievement domain into subdomains (say, number, geometry and data), and allocate items to each. This is the basis of <strong>content validity</strong>.</li>
+<li><strong>Cluster sampling:</strong> pick a few clusters at random and sample many units within each. In testing: pick a few sub-abilities and ask many items on each.</li>
+<li><strong>Multistage sampling:</strong> combine stages, sampling clusters and then units within them.</li>
+</ul>
+<p>With <strong>automatic item generation</strong> (AIG), test assembly is naturally multistage:</p>
+<ol>
+<li>Build an <strong>item model bank</strong> organized by area.</li>
+<li>Select item models, at random or by blueprint, within each area.</li>
+<li>Generate instances from each selected model.</li>
+</ol>
+<p>For example, a programme has 300 item models in five areas. For a 100-item test, it selects 10 models in each area, 50 in all, and generates 2 items from each. Every test drawn this way covers all five areas in the planned proportions, yet each test taker can receive different items.</p>
+<p>The purpose of every stage is <strong>representativeness</strong>: the final test must stand for the whole domain, so that scores generalize. In validity terms, multistage sampling supports <strong>external validity</strong>, generalizing from the sample to the domain (EP-172). Separately, because item models make their components explicit, they can be manipulated to study what drives difficulty, which supports the interpretability of scores.</p></section>
+<section><h2>Where it breaks</h2><p>A national survey samples real people who exist independently. A test "samples" from item models that people designed; if the item model bank leaves out part of the domain, the sampling is perfect and the coverage is still incomplete (EP-102).</p>
+<p>Survey statisticians weight their results to reflect each stage's selection probabilities. Test scores are rarely weighted that way; the blueprint fixes proportions in advance instead. The analogy holds for the logic of representativeness, not for the survey formulas.</p>
+<p>Finally, households in a town differ more than instances of a well-built item model. If instances are near copies, generating two from each model adds little information beyond one; the real sampling happens at the model stage.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Why is a simple random sample from the domain rarely practical for a test?</li>
+<li>What is stratified sampling, and what does it correspond to in testing?</li>
+<li>Name the three stages of assembling a test with AIG.</li>
+<li>A test uses 40 item models and generates 3 items from each. How many items does it have?</li>
+<li>What kind of validity does multistage sampling mainly support?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The domain is not listed in one place, and a random draw may miss whole areas.</li>
+<li>Sampling within strata in planned proportions; allocating items across subdomains by blueprint.</li>
+<li>Build an item model bank by area, select item models, generate instances.</li>
+<li>120.</li>
+<li>External validity: generalizing from the test to the domain.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=gqiog2pZMjs">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=7Y7qnx6Lto4">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../68/">← Latent Variable Model is Two-Story House Building</a> <a class="next" href="../118/">AIG is Relief Pitcher for Computer Adaptive Test →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part IX. Automatic Item Generation.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

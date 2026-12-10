@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Least Square Method is Strategy for Reducing Tax — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Least Square Method is Strategy for Reducing Tax">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 12. Simple regression</p>
+<h1>Least Square Method is Strategy for Reducing Tax</h1>
+<p class="ep">EP-047</p>
+<section><h2>The image</h2><p>Every year, at tax time, someone in the household sits down with the tax software. They change one entry and see what happens to the final amount owed. They change another and check again. Over evenings, sometimes over a week, they keep adjusting the things they are allowed to adjust, always watching one number: the tax to pay. When no further change makes it smaller, they stop. They have found the best answer the rules allow.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the final tax to pay = the sum of squared residuals</li>
+<li>making that amount as small as possible = the least squares criterion</li>
+<li>the entries one is allowed to adjust = the intercept and the slope of the line</li>
+<li>trying one setting after another = guessing a line and checking its fit</li>
+<li>the software computing the tax instantly = the computer, or a formula, finding the best line directly</li>
+<li>the lowest possible tax = the best fitting line</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>To fit a line to data, we need a rule for what "best" means (EP-048). The most common rule is the <strong>least squares criterion</strong>.</p>
+<p>For each data point, the line makes a prediction. The difference between the actual value and the predicted value is the point's <strong>residual</strong> (EP-167). Some residuals are positive, some negative. Square each one, add them all up, and you have the <strong>sum of squared residuals</strong>. The least squares line is the line that makes this sum as small as possible. The name is short for exactly that: the <em>least</em> sum of <em>squared</em> residuals.</p>
+<p>Here is the idea with three days of ice-cream sales:</p>
+<table>
+<thead>
+<tr>
+<th>temperature (°C)</th>
+<th>sales</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>20</td>
+<td>100</td>
+</tr>
+<tr>
+<td>25</td>
+<td>150</td>
+</tr>
+<tr>
+<td>30</td>
+<td>170</td>
+</tr>
+</tbody>
+</table>
+<p>Guess a line: sales = −10 + 6 × temperature. It predicts 110, 140 and 170. The residuals are −10, +10 and 0, and their squares add to 100 + 100 + 0 = <strong>200</strong>.</p>
+<p>The least squares line for these data is sales = −35 + 7 × temperature. It predicts 105, 140 and 175. The residuals are −5, +10 and −5, and their squares add to 25 + 100 + 25 = <strong>150</strong>. No other straight line gives a smaller sum. Notice also that these residuals add up to zero: the least squares line always balances the points above and below it.</p>
+<p>Why square the residuals instead of just adding them? Because plain residuals cancel: a line far above some points and far below others could have residuals summing to zero and still fit badly. Squaring makes every miss count as a cost, the same reason deviations are squared when computing a variance (EP-013).</p>
+<p>You could find the best line by trial and error, nudging the intercept and slope as one nudges entries in tax software. Regression analysis does not need to. Formulas give the least squares intercept and slope directly from the data, and statistical software applies them instantly, even as new data arrive.</p></section>
+<section><h2>Where it breaks</h2><p>A tax bill adds up money owed; nobody squares their tax. Squaring has a consequence the image hides: large misses cost far more than small ones. A residual of 10 adds 100 to the sum, while two residuals of 5 add only 50. So the least squares line works hard to avoid big misses, and a single extreme point (an outlier) can pull it noticeably. Other criteria, such as minimizing the sum of absolute residuals, are less sensitive to outliers.</p>
+<p>In tax planning, the household chooses which entries to adjust, within the rules. In simple regression, only the intercept and slope are adjusted, and the form of the model, a straight line, is fixed in advance. Least squares finds the best line; it does not tell you whether a line was the right shape to fit.</p>
+<p>Least squares is also only one criterion. Another, <strong>maximum likelihood</strong>, chooses the model that makes the observed data most probable. For the ordinary linear regression with normally distributed errors, the two give the same line; for many other models they differ, and maximum likelihood is used instead. The Korean recording pairs it with the other half of tax season: least squares is minimizing what you pay; maximum likelihood is maximizing the refund.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What does the least squares criterion minimize?</li>
+<li>Why are the residuals squared rather than simply added?</li>
+<li>A line gives residuals of 3, −1 and −2. What is the sum of squared residuals?</li>
+<li>For the least squares line, what is the sum of the (unsquared) residuals?</li>
+<li>Why can one outlier move a least squares line a lot?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The sum of squared residuals.</li>
+<li>Plain residuals cancel each other out, so a poor line could still sum to zero.</li>
+<li>9 + 1 + 4 = 14.</li>
+<li>Zero.</li>
+<li>Squaring makes large residuals very costly, so the line shifts to reduce the outlier's miss.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=zAz9XStRU2w">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=DXzuK3YQxjk">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../36/">← Paired Sample t-Test is Before and After Comparison</a> <a class="next" href="../49/">Explained Variance is Proportion of Pizza Eaten →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>
