@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Homoscedasticity is Comparing Apples and Oranges — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Homoscedasticity is Comparing Apples and Oranges">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 13. Multiple regression</p>
+<h1>Homoscedasticity is Comparing Apples and Oranges</h1>
+<p class="ep">EP-055</p>
+<section><h2>The image</h2><p>"You can't compare apples and oranges," people say, meaning two things are too different to set side by side. But of course you can compare them, as long as you choose a common measure: their sugar content, their size, their weight. Put both on the same scale and the comparison is fair. Compare them with no common measure and it means nothing.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>apples and oranges = groups being compared, or the outcome at different values of a predictor</li>
+<li>the common measure (sugar, size, weight) = a common amount of variability around which the comparison is made</li>
+<li>comparing on the same scale = comparing means when the groups have similar variances</li>
+<li>a comparison without a common scale = comparing means when variances differ greatly</li>
+<li>checking the scale before comparing = checking the assumption of homogeneity of variance</li>
+<li>the fruit in regression = the outcome at each value of x; the common scale = equal spread of the residuals</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The t-test, analysis of variance and regression all compare averages: the mean of group A with the mean of group B, or the average outcome at x = 1 with the average outcome at x = 2. Each of these methods assumes that the <strong>spread</strong> around those averages is about the same everywhere.</p>
+<p>In t-tests and analysis of variance this is the <strong>homogeneity of variance</strong> assumption: the groups' variances are reasonably similar. The tests pool the groups' variability into one estimate of noise, and that pooled estimate is only a fair yardstick if every group has roughly the same amount of it.</p>
+<p>In regression the same idea has a longer name: <strong>homoscedasticity</strong>, or homogeneity of residual variance. A regression line predicts the conditional mean of y at each value of x (EP-045). The residuals, the gaps between observed and predicted values (EP-167), should scatter around the line with roughly the same spread at every value of x. When the spread changes, for example narrow for small x and wide for large x, the data are <strong>heteroscedastic</strong>.</p>
+<p>The usual check is a <strong>residual plot</strong>: residuals (often standardized) against predicted values.</p>
+<ul>
+<li>A shapeless band of even width: the assumption looks reasonable.</li>
+<li>A fan or funnel, widening or narrowing from left to right: heteroscedasticity.</li>
+<li>A band that pinches in the middle and widens at both ends: heteroscedasticity again.</li>
+</ul>
+<p>Real examples are common. Spending varies more among high-income households than among low-income ones; test scores often vary more in a mixed class than in a selected one.</p></section>
+<section><h2>Where it breaks</h2><p>The image says that without a common scale, a comparison means nothing. Heteroscedasticity is not that drastic. In regression, unequal spread does <strong>not</strong> bias the estimated line: the slope and intercept remain unbiased. What goes wrong is the uncertainty around them. The standard errors are wrong, so confidence intervals and significance tests can be misleading, sometimes too optimistic, sometimes too cautious. Least squares also loses efficiency, because it weights the noisy and the precise parts of the data equally.</p>
+<p>Nor is the remedy to give up the comparison. There are standard fixes: the Welch version of the t-test and Welch's ANOVA, which do not pool variances; robust (heteroscedasticity-consistent) standard errors in regression; weighted least squares; or a transformation of y, such as a logarithm, that evens out the spread.</p>
+<p>Finally, "the same metric" in the image refers to the units of measurement, which really must match. Homogeneity of variance is about something else: the amount of scatter on a scale that is already shared. Apples and oranges weighed in grams are on the same scale even if one fruit's weights vary far more than the other's. The assumption is about the variation, not the units.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What does homoscedasticity require in regression?</li>
+<li>Name the equivalent assumption in analysis of variance.</li>
+<li>A residual plot shows a funnel that widens to the right. What does it suggest?</li>
+<li>Does heteroscedasticity bias the regression slope?</li>
+<li>Name one remedy for heteroscedasticity.</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The residuals have roughly the same spread at every value of the predictor (or predicted value).</li>
+<li>Homogeneity of variance across groups.</li>
+<li>Heteroscedasticity: the spread of the residuals grows with the predicted value.</li>
+<li>No; the slope stays unbiased, but its standard error and tests become unreliable.</li>
+<li>Welch's test, robust standard errors, weighted least squares, or transforming y.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=u2Ac9lixVBs">video (en): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../46/">← Dummy Variable is Digital Variable</a> <a class="next" href="../67/">Over-fitting is Too Much Talker →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

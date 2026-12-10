@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Explained Variance is Proportion of Pizza Eaten — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Explained Variance is Proportion of Pizza Eaten">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 12. Simple regression</p>
+<h1>Explained Variance is Proportion of Pizza Eaten</h1>
+<p class="ep">EP-049</p>
+<section><h2>The image</h2><p>After a party, someone asks: "How much of the pizza got eaten?" Nobody answers in square centimetres. Pizzas come in all sizes, a small one from the shop around the corner, a giant one from a warehouse store, so we answer in proportions: half, a quarter, about 80 percent. A proportion works for any pizza. It also says something about the party: a pizza barely touched tells a different story from an empty box.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the whole pizza = the total variability of the dependent variable</li>
+<li>the pizza eaten = the variability explained by the independent variable or model</li>
+<li>the pizza left over = the variability not explained (the residual variability)</li>
+<li>the eater = the independent variable, or the model</li>
+<li>the proportion eaten = the proportion of variance explained, a number from 0 to 1</li>
+<li>answering in percentages, whatever the pizza's size = a normalized scale, comparable across studies</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Statistics begins with variation. If an outcome never varied, if every student had exactly the same achievement, there would be nothing to explain and nothing for statistics to do. Because outcomes do vary, the central question of most analyses is: <em>why</em> do they vary?</p>
+<p>The total variability of a dependent variable can be measured by its <strong>total sum of squares</strong>, the sum of squared deviations of each score from the mean. (Divided by the number of scores, that becomes the variance.) Now bring in an independent variable, such as parents' socioeconomic status for students' achievement. Part of the variation in achievement goes along with differences in socioeconomic status: that part is <strong>explained</strong>. The rest is not.</p>
+<p>The <strong>proportion of variance explained</strong> is</p>
+<p>explained variability / total variability</p>
+<p>Suppose the total sum of squares of achievement is 200, and the part accounted for by socioeconomic status is 120. Then the proportion explained is 120 / 200 = 0.60, or 60 percent, and 40 percent is left unexplained. In the pizza picture: 60 percent eaten, 40 percent left over.</p>
+<p>The proportion runs from 0 (the model explains nothing; the pizza is untouched) to 1 (the model explains everything; the box is empty). Because it is a proportion, it can be compared across outcomes measured on different scales, the way "half a pizza" means the same thing for any pizza.</p>
+<p>The same idea appears under different names. In regression, the proportion of variance explained is <strong>R squared</strong> (EP-050). In analysis of variance, it is <strong>eta squared</strong>: the proportion of variability in the dependent variable explained by the factor (EP-037). Both serve as effect sizes, measures of how much the predictors matter.</p></section>
+<section><h2>Where it breaks</h2><p>"Explained" in statistics does not mean understood or caused. The pizza was eaten by someone; variance is explained only in the sense that it goes along with the predictor. Socioeconomic status may "explain" 60 percent of the variation in achievement without being its cause; other factors that travel with it may be doing the work.</p>
+<p>Nobody un-eats pizza, and in regression, adding a predictor never lowers the proportion explained, even a useless predictor nudges it up by chance. That is why researchers also report <strong>adjusted R squared</strong>, which charges a cost for each predictor added.</p>
+<p>A proportion also hides the size of the whole. Explaining 60 percent of a very small variation can matter less than explaining 20 percent of a large one. The pizza comparison makes size irrelevant; in research, the total variability is worth reporting too.</p>
+<p>Finally, a pizza is eaten in slices that add up. With several correlated predictors, the variance they explain overlaps, and it is often impossible to say which predictor "ate" which slice.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In the analogy, what does the pizza left over represent?</li>
+<li>Why does statistics need the outcome to vary?</li>
+<li>The total sum of squares is 500 and the model explains 125. What proportion is explained?</li>
+<li>What is the name of the proportion of variance explained in analysis of variance?</li>
+<li>Does explaining 60 percent of the variance mean the predictor causes 60 percent of the outcome?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The unexplained (residual) variability of the dependent variable.</li>
+<li>If it did not vary, there would be nothing to explain.</li>
+<li>0.25, or 25 percent.</li>
+<li>Eta squared.</li>
+<li>No; explained means accounted for statistically, not caused.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=lTJAp2cPsiM">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=0PglreYPX7c">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../47/">← Least Square Method is Strategy for Reducing Tax</a> <a class="next" href="../50/">R Squared is Fitting Room →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

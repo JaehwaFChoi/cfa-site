@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Multiple R Squared is Sushi Restaurant — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Multiple R Squared is Sushi Restaurant">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 13. Multiple regression</p>
+<h1>Multiple R Squared is Sushi Restaurant</h1>
+<p class="ep">EP-051</p>
+<section><h2>The image</h2><p>A small raw-fish restaurant prepares a fixed amount of fish every morning. At closing time the owner looks at what is left and asks one question: how much of today's fish was eaten? When one guest eats alone, the answer is easy. When two guests come on their own, at separate tables, each with their own plates, he can add up what each ate. But friends often come together and share their dishes. Some of the fish was eaten by both of them, and nobody can say which of the two ate which slice. The owner can still tell exactly how much was eaten in total; he just cannot split it neatly between the guests.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the fish prepared for the day = the total variability of the dependent variable (total sum of squares)</li>
+<li>a guest = an independent variable (predictor)</li>
+<li>the fish a guest eats = the variability that predictor explains</li>
+<li>the fish left over = the unexplained variability (residual sum of squares)</li>
+<li>one guest eating alone = simple regression: R² is the squared correlation</li>
+<li>guests at separate tables = uncorrelated predictors: their shares add up</li>
+<li>friends sharing dishes = correlated predictors: part of what is explained is shared and cannot be credited to either</li>
+<li>the total eaten by the whole party, divided by the fish prepared = the multiple R squared</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The <strong>multiple R squared</strong>, R², is the proportion of the variance of the dependent variable explained by all the predictors in a multiple regression together (EP-049, EP-050):</p>
+<p>R² = SS regression / SS total = 1 − SS residual / SS total</p>
+<p>Picture the variance of the outcome, Y, as a circle, and each predictor as another circle overlapping it. The overlap of X₁ with Y is the squared correlation r²(X₁, Y); the overlap of X₂ with Y is r²(X₂, Y).</p>
+<p><strong>Predictors that are not related to each other</strong> are like guests at separate tables. Their overlaps with Y do not overlap each other, so the shares simply add. If r(X₁, Y) = 0.5, r(X₂, Y) = 0.4 and the two predictors are uncorrelated,</p>
+<p>R² = 0.5² + 0.4² = 0.25 + 0.16 = 0.41.</p>
+<p><strong>Predictors that are related</strong> are like friends sharing a dish. Part of the variance of Y that X₁ explains is the same part X₂ explains. Adding the two squared correlations would count that shared part twice. With two predictors, the formula takes the overlap into account:</p>
+<p>R² = (r²₁ + r²₂ − 2 r₁ r₂ r₁₂) / (1 − r²₁₂)</p>
+<p>where r₁₂ is the correlation between the predictors. With the same correlations as above but r₁₂ = 0.5,</p>
+<p>R² = (0.25 + 0.16 − 2 × 0.5 × 0.4 × 0.5) / (1 − 0.25) = 0.21 / 0.75 = 0.28.</p>
+<p>The party ate less, in total, than the two guests' separate meals would suggest, because they shared. With more than two predictors, the calculation uses matrix algebra, and software does it.</p>
+<p>The owner's lesson also applies to choosing predictors. A new predictor that overlaps heavily with those already in the model adds little to R²: a friend who only eats from dishes already on the table. A predictor with little correlation with the others, but related to Y, adds more.</p></section>
+<section><h2>Where it breaks</h2><p>In the restaurant, the shared fish was really eaten by someone. In regression, the shared part of the explained variance belongs to neither predictor. It is not split between them; it simply cannot be attributed. This is why the individual contributions of correlated predictors are hard to interpret (see multicollinearity, EP-056), even when R² as a whole is clear.</p>
+<p>Guests can only eat what is there, so their combined meal is never more than the sum of their separate meals. Predictors can behave differently. A <strong>suppressor</strong> variable, one that is hardly related to Y but related to another predictor, can make R² <em>larger</em> than the sum of the squared correlations, by removing irrelevant variance from the other predictor. The sharing picture cannot show this.</p>
+<p>Finally, more guests always eat at least a little more. Adding a predictor never lowers R², even when the predictor is noise. A large R² from many predictors may describe the sample's quirks rather than a real pattern; adjusted R² (EP-053) corrects for the number of predictors.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In the analogy, what is the fish left over?</li>
+<li>Two uncorrelated predictors have r = 0.3 and r = 0.6 with Y. What is R²?</li>
+<li>Why can't you simply add the squared correlations when predictors are correlated?</li>
+<li>A new predictor correlates 0.9 with one already in the model. Will it raise R² much?</li>
+<li>Does adding a useless predictor lower R²?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The residual, unexplained variability of the dependent variable.</li>
+<li>0.09 + 0.36 = 0.45.</li>
+<li>The variance they explain overlaps, and adding would count the shared part twice.</li>
+<li>Probably not; most of what it explains is already explained.</li>
+<li>No; R² never decreases when a predictor is added. Adjusted R² can.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=Z_H28KLE_O8">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=Yc2Wj3_7oQk">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../50/">← R Squared is Fitting Room</a> <a class="next" href="../53/">Adjusted R Squared is Amazon Add-on Item →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

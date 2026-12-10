@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Measurement Invariance is Airline Classes — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Measurement Invariance is Airline Classes">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/8/">Part VIII. Measurement and Psychometrics</a> · Chapter 21. Validity and fairness</p>
+<h1>Measurement Invariance is Airline Classes</h1>
+<p class="ep">EP-089</p>
+<section><h2>The image</h2><p>A long-haul airliner carries three classes of passengers: first, business and economy. Their experiences differ a great deal: the seats, the meals, the price of the ticket. Each group is served at its own level, and each, if the airline does its job, is satisfied for what it paid. Yet all three classes travel in <strong>one airplane</strong>, on one route, with one set of engines and one flight plan. The airline does not need a different plane for each class.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>passengers in first, business and economy = test takers of high, middle and low ability</li>
+<li>each class's different experience = each group's different expected score on an item</li>
+<li>one airplane for all classes = one measurement model for all groups</li>
+<li>the plane's design not depending on who boards = model parameters not depending on the ability of the test takers</li>
+<li>a plane that only works with one class on board = a model that fits only one group, such as a single average</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Measurement invariance</strong> means that the parameters of a measurement model do not depend on which group of people we use to estimate them. One model fits low, middle and high ability groups alike.</p>
+<p>Compare two ways to describe how hard an item is.</p>
+<p>In classical test theory, an item's difficulty is the proportion of people who answer it correctly (EP-160). That number is an average of the item score, E(Y), and it depends on who takes the item. Give a fractions item to a strong class and 90% get it right; give it to a weak class and 30% do. Same item, two "difficulties". This is like a plane that only fits the passengers it was designed around.</p>
+<p>Item response theory models something else: the <strong>conditional mean</strong>, E(Y | θ), the probability of a correct answer <em>for a given ability level θ</em>. For each item, that probability follows a curve, the item characteristic curve, often a logistic function (EP-061). For an item of average difficulty, the probability might be 0.27 for a test taker at ability −1, 0.50 at ability 0, and 0.73 at ability +1. The strong class sits on the upper part of the curve and the weak class on the lower part, but it is <strong>the same curve</strong>. Estimate it from either class, and if the model fits, you get the same item parameters, apart from the choice of scale. That is the invariance property: one airplane, three classes.</p>
+<p>Why it matters: invariance lets us compare people who took different items, and items given to different people. That is what makes item banks, test equating and <strong>adaptive testing</strong> possible: each test taker gets items matched to their level, yet all scores land on one scale. The same logic supports adaptive feedback and other computer-based assessment.</p>
+<p>The idea extends beyond ability levels. When we compare groups defined in other ways, such as language background, country or time point (EP-079), measurement invariance asks whether the items relate to the construct in the same way in every group. When an item does not, so that equally able people from two groups have different chances of success, the item shows <strong>differential item functioning</strong> (DIF).</p></section>
+<section><h2>Where it breaks</h2><p>On an airliner, the plane really is the same for everyone; nobody has to check. In measurement, invariance is a property of the model, and it holds only when the model fits the data. It must be tested, not assumed. Items with DIF, or a model that is too simple, break it.</p>
+<p>Airline classes are separated by the cabin walls. Ability groups are not separate; they are regions of one continuous scale. And invariant parameters are invariant only up to the scale's origin and unit, which are set by convention.</p>
+<p>Finally, passengers choose their class. Test takers do not choose their ability group, and when groups differ in language or culture, an item can work differently for reasons unrelated to the skill, which is exactly what invariance testing is designed to detect.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Why does the classical proportion-correct difficulty of an item change across groups?</li>
+<li>What does an item characteristic curve describe?</li>
+<li>What does it mean that item parameters are invariant?</li>
+<li>Why is invariance needed for adaptive testing?</li>
+<li>What is differential item functioning?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>It is an average over the people tested, so it depends on their abilities.</li>
+<li>The probability of a correct answer at each ability level.</li>
+<li>The same item parameters are obtained whichever group is used to estimate them, if the model fits.</li>
+<li>Test takers get different items, so items must be on one scale whose meaning does not depend on who answered them.</li>
+<li>Equally able people from different groups have different chances of answering an item correctly.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=8V-y6wIYoP0">video (en): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../85/">← X = T + E is Job Experience Dilemma</a> <a class="next" href="../68/">Latent Variable Model is Two-Story House Building →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VIII. Measurement and Psychometrics.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

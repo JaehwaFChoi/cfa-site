@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>R Squared is Fitting Room — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="R Squared is Fitting Room">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 12. Simple regression</p>
+<h1>R Squared is Fitting Room</h1>
+<p class="ep">EP-050</p>
+<section><h2>The image</h2><p>In a shop's fitting room, you put on a new suit and look in the mirror. Does it fit? Fit has many sides: the shoulders, the waist, the colour, your taste, your wallet, and perhaps the opinion of the person waiting outside. The salesperson says it looks wonderful, but salespeople always do. You wish you had a number: how well does this suit fit, from 0, not at all, to 1, perfectly?</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the suit = the fitted regression line (the model)</li>
+<li>your body = the data</li>
+<li>how well the suit fits your body = how close the data are to the fitted line</li>
+<li>a number from 0 (no fit) to 1 (perfect fit) = R squared</li>
+<li>the salesperson's compliments = an impression of fit without a measure</li>
+<li>a stretchy garment that fits everyone = an overfitted model, with R squared inflated by too many predictors</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>R squared</strong>, also called the <strong>coefficient of determination</strong>, measures how close the data are to the fitted regression line. It comes after the line is found. First fit the best line (EP-048); then ask how well the data fit it.</p>
+<p>The calculation splits the total variability of the dependent variable into two parts. The <strong>total sum of squares</strong> (SS total) measures how far the scores spread around their mean. The <strong>residual sum of squares</strong> (SS residual) measures how far they spread around the line. The difference is the <strong>regression sum of squares</strong> (SS regression), the part the line accounts for:</p>
+<p>SS total = SS regression + SS residual</p>
+<p>R squared is the proportion accounted for:</p>
+<p>R² = SS regression / SS total = 1 − SS residual / SS total</p>
+<p>Suppose SS total = 400 and SS residual = 256. Then R² = 1 − 256 / 400 = 0.36. The line accounts for 36 percent of the variability in the dependent variable; 64 percent remains around the line. This is the proportion of variance explained, the pizza eaten (EP-049).</p>
+<p>With a single predictor, R squared is simply the square of the correlation between the two variables. A correlation of 0.6 gives R² = 0.36. That is also why R squared lies between 0 and 1.</p>
+<p>How to read it:</p>
+<ul>
+<li><strong>R² = 1</strong>: every point lies on the line; the suit fits everywhere.</li>
+<li><strong>R² = 0</strong>: the line accounts for none of the variability; it fits no better than the mean alone.</li>
+<li><strong>In between</strong>: the proportion of variability the model accounts for.</li>
+</ul>
+<p>The number is easy to get from software. What matters is what it means: how close the data lie to the fitted line, as a proportion of how far they spread to begin with.</p></section>
+<section><h2>Where it breaks</h2><p>A fitting room judges fit on many sides at once. R squared is a single number about one thing: vertical distances from the line. A model can have a respectable R squared and still be the wrong shape, for example a straight line through data that clearly curve. Always look at the plot and the residuals as well.</p>
+<p>A suit fits one person. R squared describes one sample, and it depends on how spread out the predictor happened to be: the same relationship gives a higher R squared when x covers a wide range and a lower one when the range is narrow.</p>
+<p>The Korean recording adds a garment that always fits: stretch clothing. In regression, adding predictors never lowers R squared, and with enough of them R squared can approach 1 even when the predictors are noise. A model that "fits everyone" this way fits the sample's quirks, not the population. <strong>Adjusted R squared</strong> corrects for the number of predictors, and simpler models are preferred when they fit nearly as well.</p>
+<p>Finally, a high R squared is not a sign that the model is causal or useful for every purpose. Small R squared values can still matter, for instance when a small effect applies to millions of people.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What does R squared measure?</li>
+<li>SS total = 250 and SS residual = 50. What is R squared?</li>
+<li>The correlation between two variables is −0.5. What is R squared for the simple regression?</li>
+<li>Why does adding predictors never lower R squared, and what corrects for it?</li>
+<li>Can a model with a high R squared still be the wrong model?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>How close the data are to the fitted line: the proportion of the dependent variable's variability accounted for by the model.</li>
+<li>1 − 50 / 250 = 0.80.</li>
+<li>0.25.</li>
+<li>Each new predictor can only take up some of the residual variability, even by chance; adjusted R squared corrects for it.</li>
+<li>Yes; for example, a straight line through curved data. Check the plot and residuals.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=cea326z1ZVk">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=MkD4N2v98PA">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../49/">← Explained Variance is Proportion of Pizza Eaten</a> <a class="next" href="../51/">Multiple R Squared is Sushi Restaurant →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

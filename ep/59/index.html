@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Mediation Effect Analysis is Answering the “How?” Question — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Mediation Effect Analysis is Answering the “How?” Question">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 14. Interaction, moderation and mediation</p>
+<h1>Mediation Effect Analysis is Answering the “How?” Question</h1>
+<p class="ep">EP-059</p>
+<section><h2>The image</h2><p>You know where you start and where you want to go. Your navigation app shows that the trip takes about four hours, and it offers several routes: the highway, the coast road, a route with a ferry. Knowing that you can get there is one thing. Knowing <em>how</em> you get there, which roads carry you, is another. Two travellers can leave the same place and arrive at the same time by entirely different routes.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the starting point = the independent variable, X</li>
+<li>the destination = the dependent variable, Y</li>
+<li>knowing the trip can be made = a significant relationship between X and Y</li>
+<li>the roads in between = mediators, M: variables through which X affects Y</li>
+<li>the route through a particular road = the indirect effect, X → M → Y</li>
+<li>going straight without that road = the direct effect, X → Y</li>
+<li>asking "which way did we come?" = mediation analysis: answering the "how?" question</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Most analyses ask whether X is related to Y. Once that is established, a deeper question follows: <strong>how</strong> does X influence Y? Parental socioeconomic status (SES) is related to children's learning outcomes. Through what? More books at home? More time spent reading with parents? Better schools? An intervention raises employees' commitment to their organization. Does it work by improving their sense of support, or their skills, or something else?</p>
+<p><strong>Mediation analysis</strong> tests such explanations. It places a third variable, the <strong>mediator</strong> M, between X and Y and splits the total effect of X on Y into two parts:</p>
+<ul>
+<li>the <strong>indirect effect</strong>, through M: a × b, where a is the effect of X on M and b is the effect of M on Y (holding X constant);</li>
+<li>the <strong>direct effect</strong>, c′: the effect of X on Y that does not pass through M.</li>
+</ul>
+<p>In linear regression, total effect = direct + indirect: c = c′ + a × b.</p>
+<p>Suppose SES raises reading time at home (a = 0.5), and reading time raises learning outcomes (b = 0.4). The indirect effect is 0.5 × 0.4 = 0.20. If the total effect of SES is 0.30, the direct effect is 0.30 − 0.20 = 0.10. About two-thirds of the relationship runs through reading at home. If the direct effect were zero, the mediation would be called full; here it is partial.</p>
+<p>The indirect effect is usually tested with a <strong>bootstrap</strong> confidence interval: if the interval for a × b excludes zero, the mediation is significant. Models can grow to several mediators, chains of mediators, and several outcomes.</p>
+<p>Mediation answers "how?". <strong>Interaction</strong> and <strong>moderation</strong> (EP-057, EP-058) answer "when?" or "for whom?". A mediator lies on the path from X to Y; a moderator changes the strength of that path.</p></section>
+<section><h2>Where it breaks</h2><p>A traveller takes one route at a time. In mediation, the paths are not alternatives chosen by each person: the direct and indirect effects operate together, and the analysis splits the average effect into parts. Every family's SES may work partly through reading and partly through other channels at once.</p>
+<p>On the map, the roads really exist and the trip really happens in order. In data, mediation is a causal story told about correlations. It requires X to come before M, and M before Y, and it assumes that nothing unmeasured affects both M and Y. With data collected at a single time point, a "mediator" may be a cause of X, a consequence of Y, or a confounder. The arithmetic of a × b will run either way. The design must justify the story.</p>
+<p>Finally, the map shows every road. A mediation model shows only the mediators someone thought to measure. A large remaining direct effect is not a road in itself; it is the sum of all the routes not yet named.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What question does mediation analysis answer?</li>
+<li>a = 0.6 and b = 0.5. What is the indirect effect?</li>
+<li>The total effect is 0.40 and the indirect effect is 0.30. What is the direct effect?</li>
+<li>How does a mediator differ from a moderator?</li>
+<li>Why can't cross-sectional data alone establish mediation?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>How X influences Y: through which intermediate variable.</li>
+<li>0.30.</li>
+<li>0.10.</li>
+<li>A mediator lies on the path from X to Y; a moderator changes the strength or direction of the X–Y relationship.</li>
+<li>The causal order of X, M and Y, and the absence of confounders, cannot be checked from data collected at one time.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=UaO3GKJc-9w">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=YMP7fNeBJ1A">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../62/">← Linearity in the Parameter is Fried Rice</a> <a class="next" href="../65/">Simpson&#x27;s Paradox is The Strike Back of Average →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

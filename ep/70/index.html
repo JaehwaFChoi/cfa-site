@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Bootstrapping is Data Cloning — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Bootstrapping is Data Cloning">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 17. Resampling</p>
+<h1>Bootstrapping is Data Cloning</h1>
+<p class="ep">EP-070</p>
+<section><h2>The image</h2><p>Cloning makes new individuals from the genetic material of one original. In a lab, one sheep's cells can yield another sheep. Today's generative models do something similar with data: from recordings of one person's voice, they produce new speech that sounds like that person. In both cases, many new copies are made from a single source, without going back to the world for more.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the original individual = the one sample of data you have</li>
+<li>making many clones from it = drawing many new samples from that sample</li>
+<li>clones that resemble the original but are not exact copies = resamples that contain the same cases in different combinations</li>
+<li>studying the clones as a group = studying how a statistic varies across the resamples</li>
+<li>not going back to the world for more = not collecting new data, and not relying on a theoretical formula</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Every statistic, a mean, a median, a regression slope, would come out differently in a different sample. How much it would vary is described by its <strong>sampling distribution</strong>, and its spread is the <strong>standard error</strong>. Classical statistics derives the sampling distribution from theory, often with the central limit theorem. That works well for the mean in large samples, but for many statistics, or for small samples, there is no reliable formula.</p>
+<p>The <strong>bootstrap</strong> builds the sampling distribution from the data itself:</p>
+<ol>
+<li>Take the original sample of n cases.</li>
+<li>Draw a new sample of n cases from it <strong>with replacement</strong>: after drawing a case, put it back, so the same case can be drawn again and another not at all.</li>
+<li>Compute the statistic on this resample.</li>
+<li>Repeat steps 2–3 many times, say 2,000.</li>
+<li>The 2,000 values form the <strong>bootstrap distribution</strong>. Its standard deviation estimates the standard error; its middle 95% (from the 2.5th to the 97.5th percentile) gives a 95% confidence interval.</li>
+</ol>
+<p>With three cases, 3, 5 and 9, one resample might be (5, 5, 9) with mean 6.33, another (3, 9, 9) with mean 7, another (3, 3, 5) with mean 3.67. Each resample is a plausible version of "another sample" built from what we have. With real data, a computer draws thousands of them in seconds.</p>
+<p>The idea was impractical until computers became fast; now it is routine. It is especially valuable for statistics with no simple standard-error formula, such as medians, ratios, correlations in small samples, and indirect effects in mediation analysis (EP-059). When traditional and bootstrap intervals agree, either can be reported; when they disagree, especially in small samples, the bootstrap interval is often the safer one. In machine learning, bootstrap samples are also used to build and validate many versions of a model.</p>
+<p>The <strong>jackknife</strong> (EP-069) is an older relative that leaves out one case at a time instead of resampling.</p></section>
+<section><h2>Where it breaks</h2><p>A clone copies the original's DNA exactly. A bootstrap resample is not an exact copy of the sample: some cases appear twice, others are missing. The variety among resamples is the whole point.</p>
+<p>Cloning can produce a new animal. The bootstrap cannot produce new information. Everything it knows comes from the original sample. If that sample is small or unrepresentative, the bootstrap faithfully reproduces its quirks. It is not a substitute for collecting enough good data.</p>
+<p>It also has known weak spots. With very small samples (a handful of cases), the resamples have little variety. For statistics that depend on extreme values, such as the maximum, the bootstrap distribution can be badly wrong, since no resample can ever exceed the largest value observed.</p>
+<p>Finally, the name: "pulling oneself up by one's bootstraps" means improving without outside help, which is exactly what the method does, and exactly its limit.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What does "with replacement" mean in bootstrapping?</li>
+<li>A sample has 100 cases and you draw 1,000 bootstrap samples. How many cases are drawn in total?</li>
+<li>How is a 95% bootstrap confidence interval obtained from 2,000 bootstrap estimates?</li>
+<li>Can bootstrapping make up for a biased sample?</li>
+<li>Why does the bootstrap struggle with the maximum?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Each drawn case is put back before the next draw, so a case can appear more than once in a resample.</li>
+<li>100 × 1,000 = 100,000.</li>
+<li>Take the 2.5th and 97.5th percentiles of the 2,000 values.</li>
+<li>No; it can only reuse the information in the sample.</li>
+<li>No resample can contain a value larger than the largest observed, so the upper tail is underrepresented.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=RRy4nB1A_hM">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=fR-hr6wIGjE">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../65/">← Simpson&#x27;s Paradox is The Strike Back of Average</a> <a class="next" href="../71/">Bayesian Inference is Finding Marlin →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

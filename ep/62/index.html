@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Linearity in the Parameter is Fried Rice — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Linearity in the Parameter is Fried Rice">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 13. Multiple regression</p>
+<h1>Linearity in the Parameter is Fried Rice</h1>
+<p class="ep">EP-062</p>
+<section><h2>The image</h2><p>A mother calls her grown son and asks, "Did you have rice today?" He says yes: he had fried rice at a Chinese restaurant. She is not satisfied. To her, "rice" means a proper home-style meal: a bowl of plain steamed rice with soup and side dishes. Fried rice is made of rice, but it is not what she meant. They used the same word for different things, and the conversation only works once they agree on what counts.</p></section>
+<section><h2>In Korea</h2><p>In Korean, 밥 means both cooked rice and a meal; "밥 먹었니?" ("Have you eaten rice?") is an everyday way of asking whether someone has eaten, and of showing care. For many Korean mothers, a restaurant dish such as 볶음밥 (fried rice) or 짜장밥 does not count as a real meal, however much rice it contains. Dishes with no rice at all, such as 짜장면 noodles, are not 밥 by any definition.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the word "rice" = the word "linear"</li>
+<li>plain rice as the mother means it = a model that is a straight line in X</li>
+<li>fried rice, made of rice but not "rice" to the mother = a model that curves in X but is still linear in its parameters</li>
+<li>the son's broader definition = the statistical definition: linearity in the parameters</li>
+<li>dishes with no rice at all = intrinsically nonlinear models that cannot be made linear</li>
+<li>agreeing on what counts before arguing = stating which sense of "linear" is meant</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>When statisticians call a model <strong>linear</strong>, they usually mean <strong>linear in the parameters</strong>: the outcome (or a function of its mean) is a weighted sum of terms, and each weight, each parameter, enters only as a multiplier. The terms themselves can be anything computed from the data.</p>
+<p>So all of these are linear models:</p>
+<ul>
+<li>y = b₀ + b₁x (a straight line);</li>
+<li>y = b₀ + b₁x + b₂x² (a parabola: curved in x, but linear in b₀, b₁, b₂);</li>
+<li>y = b₀ + b₁ log x + b₂√x.</li>
+</ul>
+<p>The relationship between x and y can curve; what matters is that the parameters are not squared, multiplied together, or tucked inside other functions. Such models can be estimated with the ordinary tools of regression.</p>
+<p>Some models that are nonlinear as written can be made linear by a transformation. The growth model y = a·e^(bx) becomes log y = log a + bx, which is linear in log a and b. The <strong>generalized linear model</strong> (GLM) extends this idea: it applies a <strong>link function</strong> g to the mean of the outcome and makes that linear in the parameters, g(E[Y]) = b₀ + b₁x₁ + … . Logistic regression is a GLM with the logit link (EP-060); Poisson regression uses the log link. These models are nonlinear in the original scale but linear in the parameters after the link.</p>
+<p>Other models are <strong>intrinsically nonlinear</strong>: no transformation makes them linear in the parameters. An example is y = b₀ + b₁e^(b₂x), where b₂ sits inside the exponential next to an added b₀. Such models need nonlinear estimation methods, which are iterative and harder to use.</p>
+<p>So when someone says "linear model", ask the mother's question: linear in what? In x, or in the parameters?</p></section>
+<section><h2>Where it breaks</h2><p>The mother's definition is a matter of custom; she is not wrong, only using the word differently. In statistics, the definition is not a matter of taste: "linear in the parameters" is a precise mathematical property, and it decides which estimation methods work.</p>
+<p>Fried rice is still rice whatever you do to it. A transformation can change more than the shape of a model. Taking logs of y to linearize y = a·e^(bx) also changes how the errors behave: errors that were added on the original scale become multiplied, and predictions back-transformed from logs are biased toward lower values. The GLM avoids this by linking the mean, not the data.</p>
+<p>Finally, the line between linearizable and intrinsically nonlinear is not always the line researchers draw in practice. A linearizable model is sometimes fitted in its nonlinear form on purpose, to keep its errors and parameters on the original scale.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Is y = b₀ + b₁x + b₂x³ a linear model? Why?</li>
+<li>Is y = b₀ + x^b₁ linear in the parameters?</li>
+<li>How can y = a·e^(bx) be made linear in the parameters?</li>
+<li>What does a link function do in a generalized linear model?</li>
+<li>What is an intrinsically nonlinear model?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Yes; it curves in x, but each parameter enters only as a multiplier of a term.</li>
+<li>No; b₁ is an exponent.</li>
+<li>Take logs: log y = log a + bx.</li>
+<li>It transforms the mean of the outcome so that it is a linear function of the parameters.</li>
+<li>A model that cannot be made linear in its parameters by any transformation.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=klSEquXUK8s">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=wtMaodcnTds">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../67/">← Over-fitting is Too Much Talker</a> <a class="next" href="../59/">Mediation Effect Analysis is Answering the “How?” Question →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>X = T + E is Job Experience Dilemma — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="X = T + E is Job Experience Dilemma">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/8/">Part VIII. Measurement and Psychometrics</a> · Chapter 19. What a test is</p>
+<h1>X = T + E is Job Experience Dilemma</h1>
+<p class="ep">EP-085</p>
+<section><h2>The image</h2><p>A recent graduate applies for a job. "We are looking for someone with experience," says the interviewer. "But how can I get experience if no one hires me without it?" "That's not our problem. Come back when you have experience." To get the job, you need experience; to get experience, you need the job. Each depends on the other, and you have neither.</p>
+<p>The first equation in classical test theory looks just as simple, and traps you in just the same loop.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the job = the true score, T</li>
+<li>the experience = the error, E</li>
+<li>the application in hand = the observed score, X</li>
+<li>"you need one to get the other" = to find T you need E, and to find E you need T</li>
+<li>being stuck at the interview = indeterminacy: one equation, two unknowns</li>
+<li>an internship, a way into the loop = extra information and assumptions that let us estimate what cannot be observed</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Classical test theory</strong> (CTT) starts from one equation:</p>
+<p>X = T + E</p>
+<p>The <strong>observed score</strong> X is what the test gives us. The <strong>true score</strong> T is the score the person would get on average over endless independent repetitions of the same test. The <strong>error</strong> E is the difference between the two on this occasion (EP-169).</p>
+<p>It looks simple. If we knew T, we would get E by subtraction; if we knew E, we would get T. But we observe only X. Suppose a student scores X = 78. Is T = 75 and E = +3? Or T = 80 and E = −2? Or T = 78 and E = 0? All fit the equation exactly. There are infinitely many solutions. This is the <strong>indeterminacy</strong> of the equation, and it is the job-experience loop.</p>
+<p>The way in, like an internship, is to add assumptions and information. CTT assumes that errors are random: on average zero, and unrelated to true scores. Under those assumptions, the equation can be applied to a whole group, using variances instead of individual scores:</p>
+<p>variance of X = variance of T + variance of E</p>
+<p>We still cannot see any one person's T or E. But with repeated testing, parallel forms or several items, we can estimate how much of the observed variance is true and how much is error. If the observed variance is 100 and we estimate error variance at 19, true-score variance is 81, reliability is 0.81 (EP-081), and the standard error of measurement is √19 ≈ 4.4 points (EP-083).</p>
+<p>So the equation is simple to write and hard to use. Most of CTT is the craft of getting around the loop.</p></section>
+<section><h2>Where it breaks</h2><p>The graduate can escape the loop for good: one internship, and the experience is real. In CTT the loop never fully opens for an individual. We never learn a person's T or E; we only estimate their sizes in a group, and only under assumptions that may not hold. If errors are not random, for example if anxious students are always pulled down, the estimates are wrong.</p>
+<p>The analogy also makes T sound like a person's "real ability". In CTT, T is defined as the expected score <em>on this test</em>. A different test of the same skill has a different true score. Treating the true score as a trait that exists apart from any test is the step taken by latent variable models (EP-068) and item response theory, not by CTT itself.</p>
+<p>Finally, the job market has many ways out. CTT's way out is narrow: its assumptions. That is why later theories added more structure.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In X = T + E, which part do we actually observe?</li>
+<li>Why can't we find a single student's T from their X?</li>
+<li>Under CTT's assumptions, how are the variances of X, T and E related?</li>
+<li>Observed variance is 64 and error variance is 16. What is the reliability?</li>
+<li>Is a CTT true score the same as a person's ability, independent of the test?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Only X, the observed score.</li>
+<li>One equation has two unknowns; infinitely many pairs of T and E fit.</li>
+<li>Variance of X = variance of T + variance of E.</li>
+<li>(64 − 16) ÷ 64 = 0.75.</li>
+<li>No: it is the expected score on that particular test.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=PZkVrNCFFL8">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=_fZJJwuTa-A">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../90/">← Psychometrics is Psychometry</a> <a class="next" href="../89/">Measurement Invariance is Airline Classes →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VIII. Measurement and Psychometrics.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

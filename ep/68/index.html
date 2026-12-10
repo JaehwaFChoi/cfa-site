@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Latent Variable Model is Two-Story House Building — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Latent Variable Model is Two-Story House Building">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/8/">Part VIII. Measurement and Psychometrics</a> · Chapter 21. Validity and fairness</p>
+<h1>Latent Variable Model is Two-Story House Building</h1>
+<p class="ep">EP-068</p>
+<section><h2>The image</h2><p>A two-story house is built in order. First comes the ground floor, resting on its foundation: walls, beams, everything that carries weight. Only when it is sound can the second floor go on top, with the rooms where people actually live and move between. A builder who starts with the upstairs rooms has nothing to put them on. Some houses also have a basement dug beneath the ground floor; it changes the house, but the principle stays the same: the lower level must hold before the upper one means anything.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the ground floor = the measurement model: how each latent variable is measured by its indicators</li>
+<li>the walls and beams of the ground floor = the observed indicators (items, symptoms, ratings)</li>
+<li>the second floor = the structural model: the relationships among latent variables</li>
+<li>building the ground floor first = establishing good measurement before testing relationships</li>
+<li>rooms connected on the second floor = latent variables related to each other (anxiety and depression, for instance)</li>
+<li>a basement dug beneath an existing floor = adding measurement models under an analysis that began with observed variables</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Many things social and behavioural scientists study cannot be observed directly: intelligence, ability, anxiety, motivation. These are <strong>constructs</strong> (EP-173), and in a model they appear as <strong>latent variables</strong>. We observe only their <strong>indicators</strong>, the responses to items or ratings that the construct is thought to produce. A disease works the same way: we cannot see it directly, but we observe its symptoms, such as fever.</p>
+<p>A <strong>latent variable model</strong> relates the observed indicators to the latent variables behind them. It has two parts.</p>
+<ul>
+<li>The <strong>measurement model</strong> (the ground floor) says which indicators measure which latent variable and how strongly. A factor model, with each item loading on its factor, is the classic form. It also separates each item's shared variance from its error.</li>
+<li>The <strong>structural model</strong> (the second floor) relates the latent variables to each other: does anxiety predict depression, does motivation mediate the effect of teaching on achievement?</li>
+</ul>
+<p>Building the measurement model first has a concrete payoff. Suppose two scales correlate 0.40 as observed totals, with reliabilities of 0.80 and 0.70. Measurement error weakens observed correlations. In a latent variable model, the correlation between the latent variables is estimated free of that error: about 0.40 / √(0.80 × 0.70) ≈ 0.53. The second floor stands on a sound first floor, and the relationship is seen more clearly.</p>
+<p>Latent variable models form a family, sorted by the kind of variable on each floor:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>continuous indicators</th>
+<th>categorical indicators</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>continuous latent variable</td>
+<td>factor analysis</td>
+<td>item response theory</td>
+</tr>
+<tr>
+<td>categorical latent variable</td>
+<td>latent profile analysis</td>
+<td>latent class analysis</td>
+</tr>
+</tbody>
+</table>
+<p>A categorical latent variable sorts people into unobserved groups, such as types of learners, rather than placing them on a scale.</p>
+<p>Historically, researchers have reached these models by two routes: starting from measurement (factor analysis, then adding relationships on top), or starting from relationships among observed variables (regression, then digging measurement models beneath them). Both arrive at the same two-story house.</p></section>
+<section><h2>Where it breaks</h2><p>A house's ground floor is built once, then left. In practice the two floors are usually estimated together, and a misbuilt second floor (a wrong structural model) can distort the first. Testing the measurement model on its own first is a recommended practice, not an automatic feature of the method.</p>
+<p>A house stands whether anyone believes in it or not. A latent variable exists in the model because a theory says it should and the indicators behave accordingly. A good-fitting measurement model supports the construct; it does not prove that the construct exists as a thing in the head.</p>
+<p>Finally, a two-story house is about as tall as most needs require. Latent variable models can grow further: factors measured by other factors (second-order models), latent growth over time, and multilevel latent structures. The two-story picture is the core, not the limit.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What does the measurement model specify?</li>
+<li>What does the structural model specify?</li>
+<li>Why build the measurement model first?</li>
+<li>Observed r = 0.30, reliabilities 0.90 and 0.80. Roughly what is the correlation between the latent variables?</li>
+<li>Which model has a categorical latent variable and categorical indicators?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>How each latent variable is measured by its observed indicators.</li>
+<li>The relationships among the latent variables.</li>
+<li>Relationships among latent variables are only meaningful if the latent variables are measured well.</li>
+<li>0.30 / √0.72 ≈ 0.35.</li>
+<li>Latent class analysis.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=5gGd0XaVu8I">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=g2wFXPOxtjE">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../89/">← Measurement Invariance is Airline Classes</a> <a class="next" href="../117/">AIG is Multistage Sampling →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VIII. Measurement and Psychometrics.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>
