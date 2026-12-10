@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Standard Error is also an Average — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Standard Error is also an Average">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 9. From sample to population</p>
+<h1>Standard Error is also an Average</h1>
+<p class="ep">EP-022</p>
+<section><h2>The image</h2><p>Statistics is a house made of averages. Walk through it and you keep finding the same brick: the mean, the variance, the standard deviation, the covariance, the correlation, the regression slope, even the fit indices of large models. Each is, in the end, a kind of average. The standard error is one more room in the same house. Its name sounds technical, but it is built from bricks you already know. The only question worth asking at the door is the one asked in every room: an average of <em>what</em>?</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the house made of averages = statistics, where most quantities are a kind of average</li>
+<li>the brick called variance = the average of squared deviations</li>
+<li>the brick called standard deviation = the square root of that average</li>
+<li>the room called standard error = a standard deviation, so another kind of average</li>
+<li>what this room averages = how far sample estimates fall from the true value</li>
+<li>the door question, "an average of what?" = "the standard deviation of what?"</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Start with what you know. The <strong>variance</strong> is the average of squared deviation scores. The squares are needed because plain deviations always sum to zero, so their signs must be removed first. The <strong>standard deviation</strong> is the square root of the variance. So the standard deviation is a kind of average, and anything built as a standard deviation is a kind of average too.</p>
+<p>The full name of the standard error says what it is: the <strong>standard deviation of errors</strong>. Its first and main meaning is <strong>the standard deviation of a sampling distribution</strong>.</p>
+<p>In an introductory course, the usual goal is to estimate the population mean from a sample mean. The population mean is the true value; the sample mean is our estimate. The two are rarely equal. Now imagine drawing a random sample of, say, five people and writing down its mean; drawing another five and writing down that mean; and repeating this many, many times. The collection of sample means is the <strong>sampling distribution of the mean</strong>. Its standard deviation is the <strong>standard error of the mean</strong> (SEM). It tells us, on average, how far a sample mean lands from the population mean. It is a yardstick for the precision of an estimate.</p>
+<p>In practice we do not repeat the sampling. The standard error of the mean is computed from one sample: the standard deviation of X divided by the square root of the sample size. If scores have a standard deviation of 15 and the sample has 9 people, the standard error is 15 / 3 = 5. With 36 people it is 15 / 6 = 2.5. Four times the data halves the typical error.</p>
+<p>Here is the trap the name sets. "Standard deviation" and "standard error" use the same idea, applied to different things. The standard deviation of X describes how far individual <em>scores</em> spread around their mean. The standard error of the mean describes how far <em>sample means</em> spread around the population mean. A class can have a large standard deviation of scores and still give a small standard error, if the sample is large. Always ask: the standard deviation of <em>what</em>?</p>
+<p>The standard error has a second meaning. When a model predicts values, such as a regression line, the gaps between actual values and model-implied values are errors too, and their standard deviation is the standard error of the model. There are also the standard error of measurement and the standard error of a regression slope: different rooms, the same brick.</p></section>
+<section><h2>Where it breaks</h2><p>A house is built once and stands still. The bricks of the standard error are not lying around: the many sample means it averages over are never actually collected. They exist only in the sampling distribution, which is theoretical. We compute the standard error from a single sample and a formula, not by averaging a pile of real means.</p>
+<p>"Average" is also loose here. The standard error is a square root of an average of squared deviations, not an average of plain distances. Calling it the "average deviation" is a helpful way to think, but numerically it is not the same as the mean of the absolute distances.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is the full name of the standard error, and why is it a kind of average?</li>
+<li>Of what distribution is the standard error of the mean the standard deviation?</li>
+<li>Scores have a standard deviation of 20, and the sample has 25 people. What is the standard error of the mean?</li>
+<li>Which gets smaller as the sample grows: the standard deviation of X or the standard error of the mean?</li>
+<li>Name the second meaning of the standard error.</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The standard deviation of errors; a standard deviation is the square root of an average (the variance).</li>
+<li>The sampling distribution of the mean.</li>
+<li>20 / 5 = 4.</li>
+<li>The standard error of the mean.</li>
+<li>The standard deviation of the gaps between actual values and a model's predicted values.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=k9fWs1d4Fc0">video (en): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../21/">← Sampling Distribution is Bitcoin</a> <a class="next" href="../23/">Central Limit Theorem is All-You-Can-Eat Buffet →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

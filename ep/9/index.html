@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Kurtosis is Mountain Top Campground — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Kurtosis is Mountain Top Campground">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/2/">Part II. Describing Data</a> · Chapter 3. Distributions and their shapes</p>
+<h1>Kurtosis is Mountain Top Campground</h1>
+<p class="ep">EP-009</p>
+<section><h2>The image</h2><p>A group of friends decides to camp on the very top of a mountain. Whether they can depends on the shape of the summit. A sharp, pointed peak leaves no room for even one tent. A broad, flat plateau holds a whole camp. Most summits are in between: rounded, with room for a tent or two. Before packing, the campers want to know which kind of top they are climbing.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the mountain = a distribution drawn as a curve</li>
+<li>a sharp, pointed peak = a leptokurtic distribution (positive excess kurtosis)</li>
+<li>a broad, flat plateau = a platykurtic distribution (negative excess kurtosis)</li>
+<li>a rounded top, like most mountains = a mesokurtic distribution, like the normal curve (excess kurtosis near zero)</li>
+<li>how many tents fit on top = the sign and size of the kurtosis value</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The mean tells us where a distribution is centered, the standard deviation how spread out it is, and skewness whether it leans to one side. <strong>Kurtosis</strong> describes yet another aspect of shape: how the scores are spread between the center and the tails, compared with a normal distribution of the same spread.</p>
+<p>Three names go with it.</p>
+<ul>
+<li><strong>Leptokurtic</strong> (<em>lepto-</em>, slender): a sharp peak with heavy tails. Many scores crowd near the center, and there are also more extreme scores far out than a normal curve would have. Kurtosis is positive.</li>
+<li><strong>Platykurtic</strong> (<em>platy-</em>, flat): a broad, flat top with thin tails. Scores spread evenly across the middle, and extreme scores are rare. Kurtosis is negative.</li>
+<li><strong>Mesokurtic</strong> (<em>meso-</em>, middle): the shape of the normal curve, neither pointed nor flat. Kurtosis is near zero.</li>
+</ul>
+<p>These values refer to <strong>excess kurtosis</strong>, which software usually reports: kurtosis minus 3, the value for a normal distribution, so that the normal curve sits at zero. A reported kurtosis of +7 describes a very sharp, heavy-tailed distribution; −2 describes a very flat one.</p>
+<p>Like skewness, kurtosis is computed by software, from the standardized distances of the scores raised to the fourth power. The reader's job is to interpret it: positive means pointed with heavy tails, negative means flat with light tails, near zero means close to normal. The campers' question works as a check: with a large group, you want a summit with negative kurtosis.</p></section>
+<section><h2>Where it breaks</h2><p>The mountain draws attention to the top, and kurtosis is often taught as "peakedness." Many statisticians now stress that the value is driven mostly by the <strong>tails</strong>: by how many extreme scores there are, and how extreme. Two distributions with similar peaks can have very different kurtosis because of a few outliers. A large positive kurtosis is best read as a warning that the data contain extreme scores, not as a statement about the summit.</p>
+<p>Kurtosis is also hard to estimate. It needs a large sample to be stable, and one or two extreme scores can swing it widely. In introductory work it is enough to know the concept; in advanced analyses, severe kurtosis can make estimation procedures struggle or fail, which is when it begins to matter in practice.</p>
+<p>Finally, "kurtosis" sometimes means the raw value (3 for a normal curve) and sometimes the excess value (0 for a normal curve). Check which one the software reports before interpreting it.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Which aspect of a distribution does kurtosis describe?</li>
+<li>Match the terms: leptokurtic, platykurtic, mesokurtic.</li>
+<li>Software reports an excess kurtosis of +5. What does it suggest?</li>
+<li>What value of excess kurtosis does a normal distribution have?</li>
+<li>Why is "peakedness" an incomplete description of kurtosis?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>How scores are spread between the center and the tails, compared with a normal curve.</li>
+<li>Leptokurtic: sharp peak, heavy tails; platykurtic: flat top, light tails; mesokurtic: like the normal curve.</li>
+<li>A sharp, heavy-tailed distribution, likely with extreme scores.</li>
+<li>Zero.</li>
+<li>The value depends mostly on the tails, that is, on extreme scores.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=ErTs7fE8sEg">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=19o-ReosIZI">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../8/">← Skewness is Boa Constrictor Digesting Elephant</a> <a class="next" href="../17/">Normal Distribution is $29.99 →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part II. Describing Data.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

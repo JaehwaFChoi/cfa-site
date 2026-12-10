@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Student&#x27;s t-Test is Guinness Test — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Student&#x27;s t-Test is Guinness Test">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 11. The common tests</p>
+<h1>Student&#x27;s t-Test is Guinness Test</h1>
+<p class="ep">EP-031</p>
+<section><h2>The image</h2><p>At the start of the twentieth century, the Guinness brewery in Dublin hired bright science graduates to bring chemistry and statistics into brewing. One of them, William Sealy Gosset, faced a practical problem: he needed to judge the quality of a whole production run from only a handful of samples, because testing was slow and costly. The statistics of his day worked well for large samples, not small ones. So Gosset worked out a test that did, and published it in 1908. The company did not want its staff publishing under their own names, so he signed the paper with a pen name: <strong>Student</strong>. The test every statistics student learns is, at heart, a brewery's quality check.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the brewery's small batches of samples = a small sample from a population</li>
+<li>judging the whole production from a few measurements = inferring a population mean from a sample mean</li>
+<li>not knowing the true variability of the product = not knowing the population standard deviation σ</li>
+<li>Gosset's new tool = the t-test and the t-distribution</li>
+<li>the pen name "Student" = why the test is called Student's t-test</li>
+<li>the brewery's trade secret = the reason the author's real name was hidden</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The <strong>z-test</strong> compares a sample mean with a hypothesized mean using the population standard deviation, σ. But σ is almost never known. In practice we only have the <strong>sample standard deviation</strong>, <em>s</em>, computed from the same data. With a large sample, <em>s</em> is close to σ and the z-test still works. With a small sample, <em>s</em> can be noticeably off, and treating it as exact makes us too confident.</p>
+<p>Gosset's answer was to keep the same test statistic shape, a difference over its standard error, but to replace σ with <em>s</em>:</p>
+<p>t = (sample mean − hypothesized mean) / (<em>s</em> / √n)</p>
+<p>and to compare the result not with the normal distribution but with a new one, the <strong>t-distribution</strong>. The t-distribution looks like the normal curve but has heavier tails, which builds in the extra uncertainty of estimating σ. How heavy depends on the <strong>degrees of freedom</strong>, here n − 1. With few degrees of freedom the tails are thick and the critical values are larger; as the sample grows, the t-distribution closes in on the normal curve.</p>
+<p>A small example. Nine bottles are measured. Their mean is 52, the hypothesized mean is 50, and the sample standard deviation is 6. The standard error is 6 / √9 = 2, so t = (52 − 50) / 2 = 1.0, with 8 degrees of freedom. The two-tailed critical value at α = .05 for 8 degrees of freedom is about 2.31, so 1.0 is far from it: retain the null hypothesis. With a z-test, the critical value would have been 1.96; the t-test asks for stronger evidence because the sample is small.</p>
+<p>The history is not ancient. Gosset had studied in Karl Pearson's biometric laboratory, and his paper appeared in Pearson's journal, <em>Biometrika</em>. Ronald Fisher later saw the importance of the small-sample work and built it into the wider theory of significance testing. Pearson's correlation, Fisher's tests, Student's t: much of the statistics in a first course was shaped by a few people in the early 1900s, a little more than a century ago.</p></section>
+<section><h2>Where it breaks</h2><p>"Student" was a disguise, not an audience. The name does not mean the test is a simplified version for learners; it is a full tool used in research every day.</p>
+<p>The brewery story also suggests the t-test is only for small samples. It is used at every sample size whenever σ is estimated from the data. For large samples it simply gives nearly the same answer as the z-test.</p>
+<p>And the t-test inherits assumptions the story leaves out. It assumes the observations are independent and that the population is roughly normal. With very small samples from strongly skewed data, a t-test can mislead, however good the beer.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Why did Gosset publish under the name "Student"?</li>
+<li>What does the t-test use in place of σ?</li>
+<li>How does the t-distribution differ from the normal distribution, and what controls the difference?</li>
+<li>n = 16, sample mean 105, hypothesized mean 100, s = 8. What is t, and how many degrees of freedom does it have?</li>
+<li>Why is the t critical value larger than the z critical value for small samples?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>His employer, the Guinness brewery, did not allow staff to publish under their own names.</li>
+<li>The sample standard deviation, s.</li>
+<li>It has heavier tails; the degrees of freedom control how heavy, and it approaches the normal curve as they grow.</li>
+<li>SE = 8 / 4 = 2, so t = 5 / 2 = 2.5, with 15 degrees of freedom.</li>
+<li>Because estimating σ from a small sample adds uncertainty, which the heavier tails account for.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=LABqXS9LlyQ">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=s5OHyPSDMic">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../32/">← z-test is Principal&#x27;s Test</a> <a class="next" href="../33/">Z vs T-Distribution is Movie Rental →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

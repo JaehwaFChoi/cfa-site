@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Test of Significance is A COP Story — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Test of Significance is A COP Story">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 10. The logic of testing</p>
+<h1>Test of Significance is A COP Story</h1>
+<p class="ep">EP-030</p>
+<section><h2>The image</h2><p>Once upon a time, in one neighborhood, there lived two couples. The first couple, A and C, always moved together: wherever A went, C was right beside her. The second couple, O and P, were just the same: tell anyone where O stood, and they could tell you where P was. Because each pair was so closely tied, whatever one partner decided, the other would decide too. Put the two couples side by side and their initials spell a word you will not forget: <strong>A COP</strong>.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>couple one, A and C = the alpha value (significance level) and the critical value</li>
+<li>couple two, O and P = the observed value (the test statistic) and the p-value</li>
+<li>"wherever A goes, C goes" = once α is set (with the test, its tails and degrees of freedom), the table fixes the critical value</li>
+<li>"tell me O and I'll tell you P" = once the test statistic is computed, its p-value follows</li>
+<li>one partner's decision is the other's = comparing C with O gives the same verdict as comparing A with P</li>
+<li>the word A COP = a memory hook for the four values of every significance test</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Every test of <strong>statistical significance</strong> comes down to four values. They come in two pairs.</p>
+<p><strong>Couple one: Alpha and Critical value.</strong> Before the study, the researcher sets the significance level <strong>α</strong>, usually .10, .05 or .01. Together with the kind of test, its direction (one tail or two) and the degrees of freedom, α fixes the <strong>critical value</strong> in the z or t table: the boundary between the region of retention and the region of rejection. Choose α and the critical value is determined. A larger, more liberal α moves the critical value inward and makes rejection easier; a smaller α pushes it outward and makes rejection harder.</p>
+<p><strong>Couple two: Observed value and P-value.</strong> From the data, we compute the <strong>observed value</strong>, the test statistic (z, t and so on). It in turn fixes the <strong>p-value</strong>: the area of the null distribution from the observed value outward. Compute O and P is determined.</p>
+<p>Now the two couples meet. Because each pair moves together, there are two ways to make the same decision:</p>
+<ul>
+<li><strong>Compare C and O</strong> (the human way, with a table): if the observed value goes beyond the critical value, into the region of rejection, reject the null hypothesis.</li>
+<li><strong>Compare A and P</strong> (the computer way, from the software output): if the p-value is smaller than α, reject the null hypothesis.</li>
+</ul>
+<p>The two comparisons always agree. If O passes C, then the tail beyond O is smaller than the tail beyond C, so P is smaller than A. If O falls short of C, P is larger than A, and the null hypothesis is retained.</p>
+<p>An example. In an upper-tailed z-test with α = .05, the critical value is 1.645. Suppose the observed z is 2.0. By C and O: 2.0 is beyond 1.645, so reject. By A and P: the area beyond z = 2.0 is about .023, smaller than .05, so reject. Same verdict, two routes.</p>
+<p>The same structure covers the z-test, the t-test, and also the chi-square and F tests met later. Memorizing α, critical value, test statistic and p-value one by one is easy to forget. Remembering how they pair up, A COP, is what makes the logic of significance stick.</p></section>
+<section><h2>Where it breaks</h2><p>Couples in a story have their own minds. These couples have none. The link between A and C, and between O and P, is mathematical and one-to-one only within a given test: the same α gives different critical values for a z-test and a t-test, or for one tail and two. "Couple" means "determined by each other once the test is fixed", not "always the same pair of numbers".</p>
+<p>The two couples must also live on the same street. Comparing a two-tailed p-value with a one-tailed α, or reading a critical value for the wrong degrees of freedom, breaks the equivalence and gives the wrong verdict.</p>
+<p>And despite the name, the story has nothing to do with policing. A COP is only a mnemonic: the initials of the four values.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What are the two couples in A COP?</li>
+<li>What, besides α, is needed to find a critical value in a table?</li>
+<li>In an upper-tailed z-test with α = .05, z = 1.5. Is the null hypothesis rejected? Answer once by C and O, once by A and P (the area beyond 1.5 is about .067).</li>
+<li>Why do the two comparisons always give the same decision?</li>
+<li>What happens to the critical value if α is made larger?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Alpha and critical value; observed value and p-value.</li>
+<li>The kind of test, its direction (one or two tails) and the degrees of freedom.</li>
+<li>Not rejected: 1.5 is short of 1.645; and .067 is larger than .05.</li>
+<li>Because each pair is determined by the other: O beyond C means the tail area P is smaller than the area A.</li>
+<li>It moves toward the center, so rejection becomes easier.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=haYzcF3cg70">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=0C4A1j9gDfQ">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../29/">← P-value is Son-in-law Contest</a> <a class="next" href="../39/">Errors of Hypothesis Test is the Princess and the Frog Story →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

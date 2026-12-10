@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Degrees of Freedom is Final Wage Statement with Advance — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Degrees of Freedom is Final Wage Statement with Advance">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 10. The logic of testing</p>
+<h1>Degrees of Freedom is Final Wage Statement with Advance</h1>
+<p class="ep">EP-034</p>
+<section><h2>The image</h2><p>Halfway through the month, an unexpected expense comes up, and you ask your employer for an advance on your wages. When payday arrives, the final statement settles the account: what you were due, minus what you already took. If the month's wage is 10,000 and you took 3,000 in advance, the statement pays 7,000. Nothing is lost; the advance has simply been accounted for. Statistics keeps the same kind of statement. Whenever a calculation uses something it had to work out in advance from the same data, the final count is adjusted for it.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the month's wage = the number of observations, n</li>
+<li>the advance taken before payday = a quantity estimated from the same data before the main calculation (for example the sample mean)</li>
+<li>the final statement, wage minus advance = the degrees of freedom, n minus the number of quantities estimated</li>
+<li>one advance = one estimated quantity, one degree of freedom used</li>
+<li>two advances = two estimated quantities (two sample means, or an intercept and a slope)</li>
+<li>settling the account honestly = dividing by the degrees of freedom, not by n</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Degrees of freedom</strong> is the number of values in a calculation that are free to vary. Take four scores whose mean must be 5. Their sum must then be 20. Pick the first three freely, say 3, 7 and 4; the fourth is no longer free: it must be 6. Four values, one constraint, three degrees of freedom.</p>
+<p>The <strong>sample variance</strong> shows why this matters. Variance measures spread around the population mean, but we rarely know that mean. So we first estimate it with the sample mean, an advance taken from the same data. Deviations from the sample mean always add up to zero, so once n − 1 deviations are known, the last one is fixed. Only n − 1 pieces of information about spread are left, and the sum of squared deviations is divided by n − 1:</p>
+<p>s² = Σ(x − x̄)² / (n − 1)</p>
+<p>Dividing by n would make the estimate too small on average; dividing by n − 1 corrects this, so the sample variance becomes an <strong>unbiased</strong> estimate of the population variance.</p>
+<p>The rule generalizes: start from the number of observations, then subtract one for each quantity estimated in advance.</p>
+<ul>
+<li>Mean: nothing is estimated first, so the sum is divided by n.</li>
+<li>One-sample t-test: one mean estimated, df = n − 1.</li>
+<li>Independent-samples t-test: two means estimated, df = n₁ + n₂ − 2.</li>
+<li>Analysis of variance, between groups: k group means around one estimated grand mean, df = k − 1.</li>
+<li>Simple regression: an intercept and a slope estimated, df = n − 2 for the residuals; with three predictors, n − 4.</li>
+</ul>
+<p>Degrees of freedom also pick the right row of a statistical table. To find a <strong>critical value</strong> you need three things: whether the hypothesis is one- or two-tailed, the significance level α, and the degrees of freedom. The z table needs no degrees of freedom because it assumes, in effect, infinitely many. The t, chi-square and F tables all do.</p>
+<p>Software and textbooks supply the formulas. What is worth understanding is the reason: count what was estimated first, and subtract it.</p></section>
+<section><h2>Where it breaks</h2><p>An advance is money actually taken out. In statistics nothing is removed from the data: every observation stays in the calculation. What is "used up" is freedom, because estimating a quantity from the data ties the values together with a constraint.</p>
+<p>The wage statement is always exact. Degrees of freedom are not always whole numbers. When two groups have unequal variances, the Welch version of the t-test uses an approximate degrees of freedom that can be fractional, such as 23.7.</p>
+<p>The advance also suggests a simple subtraction everywhere. In more complex models, such as mixed models, counting the "advances" is not straightforward, and several competing methods exist for computing degrees of freedom.</p>
+<p>Finally, dividing by n − 1 makes the variance unbiased, but the standard deviation, its square root, is still very slightly biased. The adjustment settles one account, not every account.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Five scores must have a mean of 8. How many of them are free to vary?</li>
+<li>Why does the sample variance divide by n − 1?</li>
+<li>What are the degrees of freedom for an independent-samples t-test with groups of 12 and 15?</li>
+<li>Name the three pieces of information needed to find a critical value in a t table.</li>
+<li>Why does the mean itself divide by n, not n − 1?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Four.</li>
+<li>The sample mean is estimated from the same data first, which uses up one degree of freedom.</li>
+<li>12 + 15 − 2 = 25.</li>
+<li>One- or two-tailed, the significance level α, and the degrees of freedom.</li>
+<li>Nothing is estimated before computing it.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=fOkzVTWd-NU">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=iEK7qiKOKKQ">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../38/">← Effect Size is Unit Price</a> <a class="next" href="../35/">Distribution Table is Vending Machine →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

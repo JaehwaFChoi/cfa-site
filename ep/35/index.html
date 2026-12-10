@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Distribution Table is Vending Machine — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Distribution Table is Vending Machine">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 10. The logic of testing</p>
+<h1>Distribution Table is Vending Machine</h1>
+<p class="ep">EP-035</p>
+<section><h2>The image</h2><p>A vending machine makes life easy. You do not need to know how coffee is brewed or how a soda is bottled. You pay, press the right code, and the product drops out. There are many kinds of vending machine, for snacks, for drinks, for coffee, but in everyday life you use only a few, and each does one job. Feed it the right inputs and it gives you exactly the item you asked for.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the vending machines = the statistical tables at the back of a statistics textbook</li>
+<li>the few machines you actually use = the handful of common tables: z, t, chi-square, F (and sometimes binomial)</li>
+<li>one machine for coffee, one for soda = each table serves its own kind of test</li>
+<li>the money and the code you enter = the inputs: the kind of test, its direction, the significance level α, and the degrees of freedom</li>
+<li>the product that drops out = the critical value (or values)</li>
+<li>you do not need to know how coffee is brewed = you do not need to do the calculus behind the table</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Open almost any statistics textbook at the back and you find a few pages of dense numbers: the <strong>distribution tables</strong>. Students often wonder why they are there. They exist because the areas under these curves require integration, which is hard to do by hand. Before computers, someone worked out the areas for many cut points once and printed them, so everyone else could look them up.</p>
+<p>Each table is a vending machine, and in hypothesis testing its main product is the <strong>critical value</strong>. To get one, you enter:</p>
+<ol>
+<li><strong>The kind of test</strong>, which chooses the machine: the z table for a z-test, the t table for a t-test, and so on.</li>
+<li><strong>The direction</strong>: upper-tailed, lower-tailed or two-tailed.</li>
+<li><strong>The significance level, α</strong>: for example .05 or .01.</li>
+<li><strong>The degrees of freedom</strong>, where the distribution needs them: n − 1 for a one-sample t-test. The z table needs none.</li>
+</ol>
+<p>Out comes the critical value. For a one-sample t-test with n = 12 (11 degrees of freedom), upper-tailed at α = .01, the t table gives 2.718; for the lower tail, −2.718. For a two-tailed test with n = 10 (9 df) at α = .05, it gives ±2.262: a two-tailed test always returns two critical values, one at each end. Then the test statistic from the data is compared with the critical value: if it falls beyond, reject the null hypothesis.</p>
+<p>The z table also works in both directions. Put in a cut point and it gives the percentage below: z = 0.5 has about 69 percent below it, and z = 1 about 84 percent. Put in a percentage and it gives the cut point: 80 percent below corresponds to z ≈ 0.84. Read this way, the z table turns z-scores into percentile ranks and back.</p>
+<p>Most textbooks have only four to six such tables, and they cover nearly every test in a first course. Knowing what goes in and what comes out of each one is more useful than memorizing any of the numbers.</p></section>
+<section><h2>Where it breaks</h2><p>A vending machine gives the same product for the same code every time, but it does not check whether you pressed the right code. Neither does a table. If you enter a two-tailed α when the test is one-tailed, or the wrong degrees of freedom, the table cheerfully hands you the wrong critical value. The decision depends on the inputs you choose.</p>
+<p>The machines also have gaps. Printed tables list only some degrees of freedom and some α levels; between rows you must round conservatively or interpolate. Software, which computes the exact value for any input, has replaced the tables in practice. They remain worth learning for what they show: how the critical value depends on α, direction and degrees of freedom.</p>
+<p>And not every table is read the same way. Some give the area below a cut point, others the area beyond it, others the critical value directly. Before using a table, check which kind of machine it is.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Name the four inputs to a distribution table in hypothesis testing.</li>
+<li>Which common table needs no degrees of freedom?</li>
+<li>One-sample t-test, n = 16, two-tailed, α = .05: how many degrees of freedom, and how many critical values?</li>
+<li>From the z table: about what percentage of scores lie below z = 1?</li>
+<li>Why were distribution tables printed in the first place?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The kind of test, its direction, the significance level α, and the degrees of freedom.</li>
+<li>The z table.</li>
+<li>15 degrees of freedom; two critical values (±2.131).</li>
+<li>About 84 percent.</li>
+<li>Because the areas require integration, which was hard to do by hand; the tables record precomputed values.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=FQDqFSjP1OE">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=V1CfGpCum_w">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../34/">← Degrees of Freedom is Final Wage Statement with Advance</a> <a class="next" href="../32/">z-test is Principal&#x27;s Test →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

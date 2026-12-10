@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Paired Sample t-Test is Before and After Comparison — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Paired Sample t-Test is Before and After Comparison">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 11. The common tests</p>
+<h1>Paired Sample t-Test is Before and After Comparison</h1>
+<p class="ep">EP-036</p>
+<section><h2>The image</h2><p>Advertisements love before-and-after pictures: the same kitchen before and after a renovation, the same lawn before and after a new fertilizer, the same photo before and after editing. What makes the comparison work is that it is the <em>same</em> thing, twice. Nobody compares one person's old kitchen with a stranger's new one. You line each "before" up with its own "after" and look at the change.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the same kitchen photographed twice = the same person measured twice (pretest and posttest)</li>
+<li>lining each "before" up with its own "after" = pairing each case's two scores</li>
+<li>the change you see in each pair = the difference score, D = after − before</li>
+<li>"did things really change?" = is the mean difference score different from zero?</li>
+<li>a gallery of before-and-after pairs = a repeated-measures, or pretest–posttest, design</li>
+<li>the paired-sample t-test = the test of whether the average change is larger than chance</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Most t-tests compare two groups of <em>different</em> people. A <strong>paired-samples t-test</strong> (also called a dependent-samples t-test) compares two sets of scores that belong together in pairs. There are two common kinds of pairs:</p>
+<ul>
+<li><strong>Repeated measures</strong>: the same people measured twice, as in a <strong>pretest–posttest design</strong>: measure, apply a treatment, measure again.</li>
+<li><strong>Matched pairs</strong>: two different people linked by design or nature, such as twins, spouses, or students matched on prior achievement.</li>
+</ul>
+<p>The key step is simple. For each pair, subtract one score from the other to get a <strong>difference score</strong>, D. (This is not a deviation score: a deviation score subtracts the mean; a difference score subtracts the partner's score.) Now the two columns of scores have become one column of differences.</p>
+<p>Then comes a small but important equivalence. Asking "is the average after-score different from the average before-score?" is exactly the same question as asking "is the average difference score different from zero?" So the null hypothesis is μ_D = 0, and the test is just a one-sample t-test on the differences:</p>
+<p>t = (mean of D − 0) / (s_D / √n)</p>
+<p>with n − 1 degrees of freedom, where n is the number of pairs.</p>
+<p>A small example. Five students take a quiz before and after a short lesson: before 10, 12, 9, 14, 11; after 12, 15, 9, 16, 14. The differences are 2, 3, 0, 2, 3, with mean 2 and standard deviation about 1.22. The standard error is 1.22 / √5 ≈ 0.55, so t ≈ 3.65 with 4 df. The two-tailed critical value at α = .05 is 2.78, so the change is significant.</p>
+<p>Pairing is powerful. If the same scores were wrongly treated as two independent groups, t would be only about 1.3, not significant. The students differ a lot from one another, and that spread swamps the change. Taking differences within each pair removes those stable individual differences and leaves just the change.</p></section>
+<section><h2>Where it breaks</h2><p>A before-and-after advertisement invites you to believe the product caused the change. A significant paired t-test does not show that either. It shows that scores changed on average, not why. In a pretest–posttest design without a comparison group, the change might come from practice with the test, from time passing, from other events, or from regression toward the mean when people were selected for low pretest scores.</p>
+<p>The pictures also hide a choice: the photographer picks the best pairs. In a study every pair counts, and a few large changes can drive the mean difference. Look at the distribution of the differences, not only their average.</p>
+<p>Finally, the pairing must be real and decided in advance. Pairing scores that do not truly belong together, or treating paired data as independent, gives the wrong standard error and the wrong answer.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Name the two kinds of paired designs.</li>
+<li>How is a difference score different from a deviation score?</li>
+<li>Rewrite "the pretest and posttest means are equal" as a null hypothesis about difference scores.</li>
+<li>Ten pairs give a mean difference of 4 and s_D = 6. Compute t and its degrees of freedom.</li>
+<li>Why can a paired t-test find a change that an independent-groups t-test misses?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Repeated measures (the same people twice, such as pretest–posttest) and matched pairs.</li>
+<li>A difference score subtracts the partner's score; a deviation score subtracts the mean.</li>
+<li>μ_D = 0.</li>
+<li>SE = 6 / √10 ≈ 1.90; t ≈ 2.11, with 9 df.</li>
+<li>Taking differences within pairs removes stable individual differences, so the standard error is smaller.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=dx6vtdEVhjk">video (en): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../33/">← Z vs T-Distribution is Movie Rental</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

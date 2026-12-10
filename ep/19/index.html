@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Correlation is also an Average — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Correlation is also an Average">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/3/">Part III. Relationships</a> · Chapter 7. Covariance and correlation</p>
+<h1>Correlation is also an Average</h1>
+<p class="ep">EP-019</p>
+<section><h2>The image</h2><p>A house is made of bricks, and statistics is a house made of averages. The variance turned out to be an average. So did the covariance, and the standard deviation is the square root of one. Now open one more door, the one marked "correlation coefficient", and look inside. Behind the long formula is the same old recipe: take some things, add them up, divide by how many there are. Once again, the question that matters is: an average of <em>what</em>?</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the house of averages = statistics built from the same recipe again and again</li>
+<li>the new room = the Pearson correlation coefficient, <em>r</em></li>
+<li>the bricks in this room = the products of paired z-scores, one per case</li>
+<li>adding the bricks = the sum of the products of z-scores</li>
+<li>dividing by how many = dividing by n − 1 (the same divisor used for the standard deviations)</li>
+<li>the finished average = <em>r</em>, a number from −1 to +1</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The <strong>Pearson correlation coefficient</strong>, written <em>r</em>, measures how closely two variables follow a straight-line relationship. Textbooks print it in many forms, and some look frightening. Keep one: <em>r is the average of the products of z-scores.</em></p>
+<p>The recipe has four steps.</p>
+<ol>
+<li><strong>Standardize both variables.</strong> Turn every X score into a z-score (subtract the mean of X, divide by the standard deviation of X), and do the same for Y. Now both variables have mean 0 and standard deviation 1, and both are free of their original units.</li>
+<li><strong>Multiply each pair.</strong> For each case, multiply its z-score on X by its z-score on Y. Cases that are above average on both, or below average on both, give positive products. Cases that are above on one and below on the other give negative products.</li>
+<li><strong>Add the products.</strong></li>
+<li><strong>Divide by how many,</strong> using the same divisor that was used for the standard deviations; for sample data that is n − 1.</li>
+</ol>
+<p>A small example. Three students score 1, 2 and 3 on one quiz and 1, 3 and 2 on another. Both quizzes have mean 2 and sample standard deviation 1, so the z-scores are −1, 0, 1 and −1, 1, 0. The products are 1, 0 and 0. Their sum is 1; divided by n − 1 = 2, it gives <em>r</em> = 0.5. The two quizzes are moderately, positively related.</p>
+<p>There is a second route to the same number, and it is worth knowing too: divide the covariance by the product of the two standard deviations. The two routes agree, because standardizing first and dividing afterwards remove the same units.</p>
+<p>Because the z-scores carry no units, <em>r</em> carries none either. It always lands between −1 and +1. A value of +1 means the points lie exactly on a rising straight line; −1, exactly on a falling one; 0, no straight-line tendency at all. Values in between describe how tightly the cloud of points hugs a line. This is what the covariance could not give: a measure of association whose size can be read on its own.</p></section>
+<section><h2>Where it breaks</h2><p>An average of heights summarizes things you can see and measure. The "things" averaged here, products of z-scores, are not observed anywhere; they are built only to be averaged. The recipe is the same, but the bricks are made in the factory, not found on the ground.</p>
+<p>The divisor must also match. If the standard deviations were computed with n − 1, the sum of products must be divided by n − 1 too; if with n, then by n. Mix them and the result drifts away from the true <em>r</em>. The average here is less forgiving than an ordinary one.</p>
+<p>Like every average, <em>r</em> hides what it summarizes. Very different scatter plots, a tight line, a curve, or a single extreme point dragging a shapeless cloud, can share the same <em>r</em>. Always look at the plot. And a strong correlation says that two variables move together, not that one causes the other.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Of what is the Pearson correlation an average?</li>
+<li>Why are the scores turned into z-scores first?</li>
+<li>A case has z-scores +2 on X and −0.5 on Y. What is its product, and does it push <em>r</em> up or down?</li>
+<li>What is the second route to <em>r</em>, using the covariance?</li>
+<li>Two variables have <em>r</em> = 0. Can they still be related?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The products of the paired z-scores.</li>
+<li>To remove the units and put both variables on the same scale (mean 0, standard deviation 1).</li>
+<li>−1; it pushes <em>r</em> down.</li>
+<li>Covariance divided by the product of the two standard deviations.</li>
+<li>Yes: <em>r</em> = 0 means no straight-line relationship; a curved relationship can still be there.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=bVJidkrZkAA">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=mtQbROaRR5Y">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../18/">← Covariance is Four Kingdoms&#x27; War</a> <a class="next" href="../20/">Pearson Correlation is Standardized Covariance →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part III. Relationships.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

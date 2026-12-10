@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Test Statistic is Department of Education — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Test Statistic is Department of Education">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 10. The logic of testing</p>
+<h1>Test Statistic is Department of Education</h1>
+<p class="ep">EP-028</p>
+<section><h2>The image</h2><p>In the United States, the federal agency for schools is the Department of Education, known by its initials: DoE. Students meet many test statistics in a statistics course, z, t, and later others, and each seems to come with its own formula to memorize. But almost all of them share one shape, and that shape has the same initials. A test statistic is a <strong>D</strong>ifference <strong>o</strong>ver <strong>E</strong>rror. Remember the DoE, and you have the skeleton of nearly every test statistic you will meet.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the Department of Education, DoE = the general form of a test statistic</li>
+<li>D, difference = the numerator: how far the observed result is from what the null hypothesis expects</li>
+<li>o, over = the fraction bar: the difference is divided by the error</li>
+<li>E, error = the denominator: how much the result would wobble by chance alone, its standard error</li>
+<li>the department's many offices = the many tests (z, t and others) that share the same structure</li>
+<li>reading the department's report = reading a test statistic as "how many times larger than the error is the difference?"</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A <strong>test statistic</strong> is a single number computed from the sample that sums up the evidence against the null hypothesis. It is compared with a reference distribution (the z table, the t table) to decide whether to reject.</p>
+<p>Most test statistics are ratios of two numbers:</p>
+<ul>
+<li><strong>On the top, a difference.</strong> Typically, an observed value minus the value the null hypothesis expects: a sample mean minus the hypothesized population mean, or one group's mean minus another's.</li>
+<li><strong>On the bottom, an error.</strong> The amount of difference we would expect from sampling variation alone, the <strong>standard error</strong> of whatever is on the top.</li>
+</ul>
+<p>Difference over Error. For the one-sample z-test, the difference is the sample mean minus μ₀, and the error is σ divided by the square root of n. The t-test has the same form, with the sample standard deviation in place of σ.</p>
+<p>The real gift of this form is that it tells you how to read the number. A test statistic says <strong>how many times larger the difference is than the error</strong>. A value of 0.5 means the difference is only half the size of the error: easily produced by chance. A value of 3 means the difference is three times the error: hard to explain by chance alone. A value near 0.7 is small; a value well above 2 usually catches attention.</p>
+<p>A small example. A class's mean score is 74. The null hypothesis says the population mean is 70, and the standard error is 2. The difference is 4; the error is 2; the test statistic is 4 / 2 = 2. The observed difference is twice the size of what chance alone would typically produce. With α = .05 and a two-tailed z-test, the critical values are ±1.96, so 2 just clears the bar.</p>
+<p>Computers produce the exact values and p-values. But once DoE is in your head, you develop a feel for a statistic at a glance, before you look anything up.</p></section>
+<section><h2>Where it breaks</h2><p>A department is one fixed office. Test statistics are a family, and not every member wears exactly this shape. The chi-square and F statistics, for example, are built from squared differences or ratios of variances. They still weigh a signal against noise, but not as a simple difference divided by a standard error.</p>
+<p>"Error" here is not a mistake. It is the natural scatter of a statistic from sample to sample, the standard error. Nothing has gone wrong when it is large.</p>
+<p>And a big DoE is not the same as a big or important effect. The error shrinks as the sample grows, so a tiny, unimportant difference can produce a large test statistic in a large enough sample. A test statistic measures how clearly a difference stands out from noise, not how much it matters; that question belongs to effect size.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What do the letters DoE stand for in this analogy?</li>
+<li>In a one-sample z-test, what is on the top and what is on the bottom?</li>
+<li>A test statistic equals 0.5. How would you describe it in words?</li>
+<li>Sample mean 52, hypothesized mean 50, standard error 4. What is the test statistic, and is it large?</li>
+<li>Why can a large test statistic come from a trivially small difference?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Difference over Error.</li>
+<li>Top: the sample mean minus the hypothesized mean. Bottom: the standard error (σ / √n).</li>
+<li>The difference is only half the size of the error; it is easily produced by chance.</li>
+<li>(52 − 50) / 4 = 0.5; it is small.</li>
+<li>With a very large sample the standard error becomes tiny, so even a small difference is many times larger than it.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=-FzmhJrWm18">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=Wvsg0-XqXaI">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../27/">← Significance Level is Pardon Error Size for Vaccine</a> <a class="next" href="../29/">P-value is Son-in-law Contest →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

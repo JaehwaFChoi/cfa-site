@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Quartile is 25 Cents — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Quartile is 25 Cents">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/2/">Part II. Describing Data</a> · Chapter 5. Spread</p>
+<h1>Quartile is 25 Cents</h1>
+<p class="ep">EP-010</p>
+<section><h2>The image</h2><p>At a home improvement store, the lumber counter will cut a board for you. Two cuts are free; each extra cut costs 25 cents. You are building a small table and need one long board cut into four equal pieces. How many cuts? One cut makes two pieces, two cuts make three, and three cuts make four. Two cuts are free, so the four pieces cost you exactly 25 cents.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the long board = the whole set of scores, laid out from the minimum to the maximum</li>
+<li>cutting it into four pieces = splitting the ordered scores into four groups of equal size</li>
+<li>the three cuts = the three quartiles, Q1, Q2 and Q3</li>
+<li>the middle cut = Q2, which is the median</li>
+<li>each piece = one quarter (25 percent) of the scores</li>
+<li>25 cents for the extra cut = the 25 percent in each piece, a way to remember "quartile"</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Quartiles</strong> are the three cut points that divide an ordered set of scores into four parts, each holding a quarter of the scores. They are a kind of <strong>quantile</strong>: points that cut a distribution into equal-sized parts.</p>
+<ul>
+<li><strong>Q1</strong>, the first quartile, has about 25 percent of the scores below it and 75 percent above.</li>
+<li><strong>Q2</strong>, the second quartile, has 50 percent below and 50 percent above. It is the <strong>median</strong>.</li>
+<li><strong>Q3</strong>, the third quartile, has about 75 percent below it and 25 percent above.</li>
+</ul>
+<p>The board needs three cuts for four pieces, and the scores need three quartiles for four quarters. People often expect four quartiles because there are four parts; the board shows why there are three.</p>
+<p>Take eight scores in order: 2, 4, 5, 7, 8, 9, 11, 13. The median, Q2, falls halfway between the fourth and fifth scores: 7.5. One common rule finds Q1 as the median of the lower half (2, 4, 5, 7), which is 4.5, and Q3 as the median of the upper half (8, 9, 11, 13), which is 10. Two scores sit in each quarter.</p>
+<p>Percentiles work the same way with a finer saw: 99 cut points divide the scores into a hundred parts. Q1 is the 25th percentile, Q2 the 50th, Q3 the 75th.</p>
+<p>Quartiles are useful because they describe a distribution by position, not by arithmetic. Like the median, they barely move when a few extreme scores change, so they summarize skewed data well. Together with the minimum and maximum they make the <strong>five-number summary</strong> that a box plot draws: the box runs from Q1 to Q3 with a line at the median, and the whiskers reach toward the extremes. The distance from Q1 to Q3, the <strong>interquartile range</strong>, is a measure of spread that ignores the extreme quarters at both ends.</p></section>
+<section><h2>Where it breaks</h2><p>A board is cut by measuring length, so its four pieces are equal in length. Quartiles split the <em>number of scores</em>, not the length of the score scale. If scores bunch up at the low end, the first quarter covers a short stretch of the scale and the last quarter a long one.</p>
+<p>With real data, the cut often falls between two scores, and statistical programs use slightly different rules for where exactly to place it. Q1 and Q3 can therefore differ a little from one program to another, especially in small data sets. The median does not have this problem, apart from the usual halfway rule for an even number of scores.</p>
+<p>Finally, the 25-cent price is a story, not a rule. Stores change their prices, and some will cut for free; the point of the image is the counting, three cuts for four pieces, not the money.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>How many quartiles divide a set of scores into four parts?</li>
+<li>Which quartile is also the median?</li>
+<li>About what share of scores lies above Q3?</li>
+<li>Which percentile is Q1?</li>
+<li>Why can two programs give slightly different values of Q1 for the same small data set?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Three.</li>
+<li>Q2.</li>
+<li>About 25 percent.</li>
+<li>The 25th percentile.</li>
+<li>The cut often falls between two scores, and programs use different rules to place it.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=3TWJdAe5Ke8">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=BH1xTWPKPhU">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../17/">← Normal Distribution is $29.99</a> <a class="next" href="../11/">Inter-Quartile Range is Trimmed Fish Size →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part II. Describing Data.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

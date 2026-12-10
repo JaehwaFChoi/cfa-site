@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Significance Level is Pardon Error Size for Vaccine — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Significance Level is Pardon Error Size for Vaccine">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 10. The logic of testing</p>
+<h1>Significance Level is Pardon Error Size for Vaccine</h1>
+<p class="ep">EP-027</p>
+<section><h2>The image</h2><p>During a pandemic, two products reach the public: a quick diagnostic test and a vaccine. Neither is perfect, and everyone knows it. So before either is released, someone must decide how many mistakes can be pardoned. For the quick test, a fairly generous limit is acceptable: if a result is wrong, you simply take the test again. For the vaccine, the limit must be tiny, because a mistake there cannot be undone with a second try. The same question, "how much error will we pardon?", gets very different answers depending on what is at stake.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the product being judged (test or vaccine) = the statistical test being run</li>
+<li>a mistake the public may pardon = an error the researcher accepts in advance</li>
+<li>a false alarm, such as telling someone they are positive when they are not = a Type I error (false positive): rejecting a true null hypothesis</li>
+<li>a missed case = a Type II error (false negative): retaining a false null hypothesis</li>
+<li>the pardon limit set before release = the significance level, α</li>
+<li>a generous limit for a test you can repeat = α = .10 or .05</li>
+<li>a strict limit for a vaccine = α = .01 or smaller</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Every yes-or-no decision made without perfect information can go wrong in two ways. Pass or fail, promote or not, positive or negative: there is a <strong>false positive</strong>, saying "yes" when the truth is "no", and a <strong>false negative</strong>, saying "no" when the truth is "yes". A pregnancy test that reports a pregnancy when there is none makes a false positive; one that misses a real pregnancy makes a false negative.</p>
+<p>Hypothesis testing has the same two errors. A <strong>Type I error</strong> is a false positive: rejecting the null hypothesis when it is actually true. A <strong>Type II error</strong> is a false negative: retaining the null hypothesis when it is actually false. No test can drive both to zero, so researchers decide in advance how much of the first kind they will tolerate.</p>
+<p>That tolerance is the <strong>significance level</strong>, written <strong>α</strong> (alpha). It is the maximum probability of a Type I error that the researcher is willing to accept: the probability of rejecting the null hypothesis <em>if</em> the null hypothesis is true. Common choices are 10, 5 and 1 percent. And it is chosen <strong>before</strong> the data are analyzed, by the researcher, according to the context.</p>
+<p>Context is the whole point. In exploratory social science, α = .05 or even .10 may be reasonable. In a study deciding whether a vaccine works, wrongly declaring an ineffective vaccine effective is a far more serious error, so a much smaller α, such as .01 or .001, is appropriate. Policy decisions sit somewhere else again. There is no single correct α, only one that fits the cost of being wrong.</p>
+<p>One more distinction causes endless confusion. The significance level is not the <strong>p-value</strong>. α is set before the study, as a limit. The p-value is computed from the data, as a result. The test compares the two: if p is at or below α, reject the null hypothesis.</p></section>
+<section><h2>Where it breaks</h2><p>A pardon is granted after a mistake has happened, to a mistake you can see. α is set before any data exist, and you never see which individual decisions were wrong. It is a limit on the long-run rate of false positives across many tests, not a verdict on any one.</p>
+<p>α also describes only one kind of error. Making the pardon limit stricter, a smaller α, makes false positives rarer but makes false negatives more common, unless the sample grows. A strict vaccine standard with a small study may miss a vaccine that truly works. Choosing α is a trade-off between the two errors, not a free gain in safety.</p>
+<p>Finally, α is a probability <em>given that the null hypothesis is true</em>. It is not the probability that the null hypothesis is true, and not the probability that a rejection is a mistake.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is a Type I error, in words and in terms of the null hypothesis?</li>
+<li>What is the significance level, and when is it set?</li>
+<li>Why might a vaccine study use a smaller α than a classroom study?</li>
+<li>How does the significance level differ from the p-value?</li>
+<li>If α is made smaller and nothing else changes, what happens to the chance of a Type II error?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>A false positive: rejecting the null hypothesis when it is true.</li>
+<li>The maximum probability of a Type I error the researcher accepts; it is set before the analysis.</li>
+<li>Because wrongly rejecting the null hypothesis there (for example, declaring an ineffective vaccine effective) is far more costly.</li>
+<li>α is a limit chosen in advance; the p-value is computed from the data and compared with α.</li>
+<li>It increases.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=ydoMcUUbBCk">video (en): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../26/">← One vs Two-tailed Test is Catching by the Tail</a> <a class="next" href="../28/">Test Statistic is Department of Education →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Standard Score is Boxing Combo — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Standard Score is Boxing Combo">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/2/">Part II. Describing Data</a> · Chapter 6. Relative position</p>
+<h1>Standard Score is Boxing Combo</h1>
+<p class="ep">EP-015</p>
+<section><h2>The image</h2><p>In boxing, a classic combination is a hook followed by an uppercut. The hook comes in from the side and knocks the opponent's center sideways. The uppercut comes from below and changes the opponent's height. Thrown in that order, the two punches leave the opponent in a completely different position. Thrown in the wrong order, or only one of them, the combination does not work.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the opponent standing in place = the original scores, with their own mean and spread</li>
+<li>the hook, shifting the center sideways = subtracting the mean, so the new center is zero</li>
+<li>the uppercut, changing the height = dividing by the standard deviation, so the new spread is one</li>
+<li>the order, hook first, then uppercut = the order of the two steps in computing a z-score</li>
+<li>the opponent's new position = the standard score (z-score): mean 0, standard deviation 1</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A <strong>standard score</strong>, or <strong>z-score</strong>, expresses a score as the number of standard deviations it lies above or below the mean:</p>
+<p>z = (score − mean) ÷ standard deviation</p>
+<p>The formula is short, but students often ask why it has two parts. The boxing combination answers: each part does one job, and together they put every set of scores into the same standard position.</p>
+<p><strong>Step 1, the hook: subtract the mean.</strong> Subtracting the mean from every score gives <strong>deviation scores</strong>. Their mean is always zero, so the whole distribution has been shifted sideways until its center sits at zero. A positive deviation is above average; a negative one is below.</p>
+<p><strong>Step 2, the uppercut: divide by the standard deviation.</strong> Dividing every deviation score by the standard deviation rescales the distribution. Afterward its standard deviation, and therefore its variance, is exactly one. A z-score of 2 now means "two standard deviations above the mean," whatever the original units were.</p>
+<p>Take a test with mean 70 and standard deviation 8. A score of 82 has a deviation score of 12 and a z-score of 12 / 8 = 1.5. A score of 66 has a deviation of −4 and a z-score of −0.5.</p>
+<p>This is what makes z-scores useful for comparison. A student with z = 1.5 on a math test and z = 0.5 on a reading test stands farther above the class average in math, even if the two tests have different scales and different raw-score averages.</p>
+<p>The order matters as written: the mean subtracted is the original mean, and the standard deviation divided by is the original standard deviation. Software does both steps at once, but knowing what each step does is what makes z-scores readable: the sign tells the side of the mean, and the size tells the distance in standard deviations.</p></section>
+<section><h2>Where it breaks</h2><p>A boxer's combination changes the opponent; a z-score transformation does not change the <em>shape</em> of the distribution. Skewed scores stay skewed, and two humps stay two humps. Only the center and the scale move. A z-score is therefore not automatically a "normal" score, even though the transformation is often called standardizing or normalizing.</p>
+<p>Unlike boxing, the order of the two steps does not affect the answer if each step uses the original mean and standard deviation: dividing first and then subtracting the mean divided by the standard deviation gives the same z-score. The real point of the order is conceptual: first locate the score against the center, then measure the distance in standard units.</p>
+<p>Finally, z-scores are only as stable as the mean and standard deviation they use. A different reference group gives different z-scores for the same raw score.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What does a z-score of −2 mean?</li>
+<li>What does subtracting the mean do to a distribution?</li>
+<li>What does dividing by the standard deviation do?</li>
+<li>Mean 50, standard deviation 10. What is the z-score of 65?</li>
+<li>Does converting to z-scores make a skewed distribution normal?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Two standard deviations below the mean.</li>
+<li>It shifts the distribution so that its mean is zero.</li>
+<li>It rescales it so that its standard deviation is one.</li>
+<li>1.5.</li>
+<li>No; the shape stays the same.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=2g2Q0zqdAOE">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=isjPE55PHWA">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../14/">← Percentile Rank is Reverse Rank</a> <a class="next" href="../16/">Standard Score is Metrological Unification →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part II. Describing Data.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

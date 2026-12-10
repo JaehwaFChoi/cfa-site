@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Sum of Squares is SamSung — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Sum of Squares is SamSung">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/2/">Part II. Describing Data</a> · Chapter 5. Spread</p>
+<h1>Sum of Squares is SamSung</h1>
+<p class="ep">EP-012</p>
+<section><h2>The image</h2><p>Open up almost any electronic device, a phone, a laptop, a television, even one sold under another company's name, and you are likely to find parts made by Samsung inside: memory chips, screens, processors, camera sensors. The brand on the outside may be different; the parts on the inside keep turning up. And the company's initials happen to be SS.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the electronic devices = the statistical procedures: variance, correlation, regression, ANOVA and more</li>
+<li>the brand name on the outside = the procedure's name and its final output</li>
+<li>the Samsung parts inside = sums of squares inside the formulas</li>
+<li>opening the device = breaking a formula down step by step</li>
+<li>"SS" for Samsung = "SS," the usual abbreviation for a sum of squares</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A <strong>sum of squares (SS)</strong> is what its name says: take some numbers, square each one, and add the squares. In statistics the numbers being squared are almost always <strong>deviations</strong>, distances of scores from some reference point.</p>
+<p>The most basic case is the sum of squared deviations from the mean. Take four scores: 1, 4, 3, 4. Their mean is 3.</p>
+<table>
+<thead>
+<tr>
+<th>Score</th>
+<th>Deviation from mean</th>
+<th>Squared deviation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>−2</td>
+<td>4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Sum</td>
+<td>0</td>
+<td>6</td>
+</tr>
+</tbody>
+</table>
+<p>The deviations always sum to zero, because the pluses and minuses cancel. Squaring makes every term positive, so the sum of squares, here 6, measures how far the scores lie from their mean in total.</p>
+<p>Once SS is in hand, other statistics follow. Divide it by the number of scores and you get the population <strong>variance</strong>, 6 / 4 = 1.5; divide by one less than the number of scores and you get the sample variance, 6 / 3 = 2. Take a square root and you get a standard deviation.</p>
+<p>That is only the first device. Look inside regression and you find the <strong>residual sum of squares</strong>, the squared distances of the data from the fitted line, which least-squares regression makes as small as possible. Look inside ANOVA and you find the total sum of squares split into a <strong>between-groups SS</strong> and a <strong>within-groups SS</strong>. Covariance and correlation are built from sums of <em>products</em> of deviations, the same part with a small variation. Even many modern machine-learning methods minimize a sum of squared errors.</p>
+<p>So when a new formula appears, two questions open it up: <em>Is there a sum of squares in here?</em> and <em>a sum of squares of what?</em> Deviations from the mean, from a fitted line, from group means? Knowing what is being squared tells you what the procedure is measuring.</p></section>
+<section><h2>Where it breaks</h2><p>Samsung parts are in many devices but not in all, and the parts could be replaced by another supplier's. Sums of squares are built into the mathematics of the procedures that use them, and those procedures could not simply swap them out; but they are not universal either. Medians, ranks and absolute deviations measure center and spread without any squaring, and some methods use them deliberately.</p>
+<p>Squaring also has a cost the image hides: it gives large deviations extra weight. A deviation of 10 counts a hundred times as much as a deviation of 1. Methods built on sums of squares are therefore sensitive to outliers.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is a sum of squares?</li>
+<li>Why do statisticians square deviations instead of just adding them?</li>
+<li>Scores 2, 4, 6. What is the sum of squared deviations from the mean?</li>
+<li>Name two procedures that use a sum of squares inside.</li>
+<li>Why are methods built on sums of squares sensitive to outliers?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The sum of the squares of a set of numbers, usually deviations from a reference point.</li>
+<li>Plain deviations from the mean always add up to zero; squaring makes every term positive.</li>
+<li>8 (the mean is 4; deviations −2, 0, 2; squares 4, 0, 4).</li>
+<li>Any two of: variance, standard deviation, regression, ANOVA.</li>
+<li>Squaring gives large deviations disproportionately large weight.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=CHr6TC39Zj8">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=YYhLzoUECoU">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../11/">← Inter-Quartile Range is Trimmed Fish Size</a> <a class="next" href="../13/">Variance is also an Average →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part II. Describing Data.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

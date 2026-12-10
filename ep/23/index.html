@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Central Limit Theorem is All-You-Can-Eat Buffet — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Central Limit Theorem is All-You-Can-Eat Buffet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 9. From sample to population</p>
+<h1>Central Limit Theorem is All-You-Can-Eat Buffet</h1>
+<p class="ep">EP-023</p>
+<section><h2>The image</h2><p>There are two ways to pay for a meal. At a pay-per-dish restaurant, every plate has its own price: take one more and you pay again. At an all-you-can-eat buffet, you pay once at the entrance, and then you may eat as much as you like. Neither is better in general. But if you plan to eat a lot, the entrance fee is the better deal, as long as you are willing to pay it and follow the house rules.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>a plate of food = one use of the z-table to find a proportion or percentile</li>
+<li>the pay-per-dish price = checking, every time, that the scores X are normally distributed</li>
+<li>the buffet = the central limit theorem</li>
+<li>the entrance fee = three conditions: the question is about a mean, the sample is large enough, and the sample is random</li>
+<li>eating as much as you like = using the z-table again and again for sample means, whatever the shape of X</li>
+<li>the house rules = the conditions must really hold; a ticket for the wrong buffet buys nothing</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The <strong>z-table</strong> is a powerful tool. Turn a score into a <strong>z-score</strong> (subtract the mean, divide by the standard deviation) and the table tells you what proportion of the <strong>standard normal distribution</strong> lies below it. A cut score at z = −0.8, for example, has about 21 percent of examinees below it. The table works for any variable, because z-scores are universal.</p>
+<p>But every plate has a price. The table is correct only if the variable itself is <strong>normally distributed</strong>. A z-score can be computed for any X; the proportions in the table are right only when X is normal. Test anxiety, achievement, teacher quality, job satisfaction: any of these may be skewed or lumpy, and for each new variable the normality has to be checked again. That is pay-per-dish.</p>
+<p>The <strong>central limit theorem</strong> offers a buffet. It says: whatever the shape of the distribution of X, whether skewed, flat as a box, or with several peaks, the distribution of the <strong>sample mean</strong> becomes approximately normal as the sample size grows. The same holds for the sample sum. So when the question is about a mean, the z-table can be used again and again, for final-exam averages, for average employee satisfaction, for almost anything, without checking the shape of X each time.</p>
+<p>The entrance fee has three parts. First, the inference must be about a <strong>mean</strong>, not about individual scores. Second, the sample must be <strong>large enough</strong>; textbooks usually say more than 30 (some say 35). Third, the sample must be <strong>random</strong>, with observations independent of one another. Pay the fee and the buffet is open: the sampling distribution of the mean is close to normal, centered on the population mean, with a spread equal to the standard error.</p>
+<p>This is why the theorem matters so much. It is the ground under the z-test and the t-tests, and under everyday conclusions such as "this school's average is higher than that one's". Without it, every comparison of means would need its own proof that the data were normal.</p></section>
+<section><h2>Where it breaks</h2><p>At a buffet, the fee is paid once, at the door. The conditions of the central limit theorem are not paid once for life: they must hold in each study. A convenience sample does not become random because the last study was random.</p>
+<p>The buffet also suggests "all you can eat" means anything on the table. The theorem feeds only one dish: means (and sums). It says nothing about individual scores. If test anxiety is skewed, the percentage of <em>students</em> above a cut point still cannot be read from the z-table, however large the sample.</p>
+<p>Finally, "n &gt; 30" is a house custom, not a law of nature. For mildly skewed variables a smaller sample may be enough; for very skewed or heavy-tailed variables, 30 may be far too few. The approach to normality is gradual, not a gate that opens at exactly 31.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In the analogy, what is the price of each plate at the pay-per-dish restaurant?</li>
+<li>State the central limit theorem in one sentence.</li>
+<li>Name the three parts of the entrance fee.</li>
+<li>A variable is strongly skewed and n = 200. Can you use the z-table to find the percentage of individuals above a score? Why or why not?</li>
+<li>Why is "n &gt; 30" only a rule of thumb?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Checking that the scores X are normally distributed every time the z-table is used.</li>
+<li>Whatever the distribution of X, the distribution of the sample mean approaches a normal distribution as the sample size grows.</li>
+<li>The inference is about a mean; the sample is large enough (usually n &gt; 30); the sample is random.</li>
+<li>No: the theorem applies to the sample mean, not to individual scores.</li>
+<li>How large n must be depends on the shape of X; very skewed variables need larger samples.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=UlV2ZXck6fA">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=LEUo3H8n4To">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../22/">← Standard Error is also an Average</a> <a class="next" href="../24/">Interval Estimation is Hide and Seek →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

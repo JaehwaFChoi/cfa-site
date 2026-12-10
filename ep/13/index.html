@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Variance is also an Average — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Variance is also an Average">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/2/">Part II. Describing Data</a> · Chapter 5. Spread</p>
+<h1>Variance is also an Average</h1>
+<p class="ep">EP-013</p>
+<section><h2>The image</h2><p>Every average is made the same way: add up the things, then divide by how many things there are. Average height, average score, average price: change the "things" and the recipe stays the same. <em>Statistics is House made of Averages</em> said that most statistics are averages in disguise. The variance is the first one to unmask. Its name sounds technical, but it is an average too; the only question is: an average of <em>what</em>?</p></section>
+<section><h2>Mapping</h2><ul>
+<li>"the things" being averaged = squared deviation scores</li>
+<li>adding them up = the sum of squares</li>
+<li>dividing by how many = dividing by N (or by n − 1 for a sample)</li>
+<li>the average that results = the variance</li>
+<li>a big average = scores spread far from the mean (heterogeneous)</li>
+<li>a small average = scores close to the mean (homogeneous)</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The <strong>variance</strong> measures how spread out scores are around their mean. Its full description is long but exact: <em>the average of the squared deviation scores.</em> Each word is one step.</p>
+<p>Take four scores: 1, 4, 3, 4.</p>
+<ol>
+<li><strong>Mean.</strong> Add them and divide by 4: 12 / 4 = 3.</li>
+<li><strong>Deviation scores.</strong> Subtract the mean from each score: −2, 1, 0, 1. Each says how far, and in which direction, a score lies from the center.</li>
+<li><strong>Why not average these?</strong> Because the average of deviation scores is always zero: the pluses and minuses cancel exactly. One way out is to drop the signs and average the absolute deviations, but that measure is less convenient mathematically. The usual way out is the next step.</li>
+<li><strong>Square them:</strong> 4, 1, 0, 1. Now every term is positive.</li>
+<li><strong>Sum them.</strong> 4 + 1 + 0 + 1 = 6. This is the <strong>sum of squares</strong>.</li>
+<li><strong>Average them.</strong> Divide by the number of scores: 6 / 4 = 1.5. That is the variance.</li>
+</ol>
+<p>The result has a simple reading. If the scores sit close to their mean, the squared deviations are small and so is their average; the group is <strong>homogeneous</strong>. If the scores are scattered, the squared deviations are large and so is the variance; the group is <strong>heterogeneous</strong>.</p>
+<p>One adjustment matters in practice. When the scores are a <em>sample</em> used to estimate the variance of a larger population, statisticians divide by n − 1 instead of n: 6 / 3 = 2. Dividing by n tends to underestimate the population's spread slightly, and n − 1 corrects for it. Software usually reports the sample version.</p>
+<p>Because the deviations were squared, the variance is in squared units: squared points, squared centimeters. Taking its square root brings it back to the original units; that is the <strong>standard deviation</strong>.</p></section>
+<section><h2>Where it breaks</h2><p>The recipe "add and divide" fits only loosely when we divide by n − 1. The sample variance is still an average in spirit, but strictly it is a corrected one.</p>
+<p>The image also suggests that averaging is the only natural way to summarize deviations. It is not. The mean absolute deviation and the median absolute deviation summarize the same distances without squaring, and they react less to extreme scores. The variance is preferred mostly for its mathematical convenience, which pays off in nearly every later procedure, not because it is the only sensible choice.</p>
+<p>Finally, the variance's squared units make it hard to read directly. "The variance of test scores is 64" says little until it is turned into a standard deviation of 8 points.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Of what is the variance an average?</li>
+<li>Why is the average of deviation scores not useful?</li>
+<li>Scores 2, 4, 6. What is the variance, dividing by N?</li>
+<li>When do we divide by n − 1 instead of N?</li>
+<li>How do you get from the variance to the standard deviation?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The squared deviation scores.</li>
+<li>It is always zero, because positive and negative deviations cancel.</li>
+<li>8 / 3, about 2.67 (mean 4; squared deviations 4, 0, 4; sum 8).</li>
+<li>When the scores are a sample used to estimate a population's variance.</li>
+<li>Take its square root.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=ZCffEBHztCo">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=BagGhcPeR-I">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../12/">← Sum of Squares is SamSung</a> <a class="next" href="../14/">Percentile Rank is Reverse Rank →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part II. Describing Data.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

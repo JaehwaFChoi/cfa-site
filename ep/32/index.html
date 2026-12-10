@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>z-test is Principal&#x27;s Test — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="z-test is Principal&#x27;s Test">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 11. The common tests</p>
+<h1>z-test is Principal&#x27;s Test</h1>
+<p class="ep">EP-032</p>
+<section><h2>The image</h2><p>A teacher looks after one classroom of about twenty-something students. A principal looks after a whole school, often several hundred students. Both may want to know whether their students' average differs from some benchmark. But the teacher's number rests on a small group and can swing a lot from year to year, while the principal's rests on hundreds and is far steadier. Some tests suit the teacher's small classroom. The z-test is the principal's test: it belongs to the school-sized world, where the samples are large.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>a classroom of about 20–30 students = a small sample</li>
+<li>a school of several hundred students = a large sample</li>
+<li>the principal's steady school average = a sample mean whose sampling distribution is close to normal</li>
+<li>the principal's test = the z-test</li>
+<li>the teacher's test = the t-test</li>
+<li>the district's long-known spread of scores = a known population standard deviation, σ</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The <strong>z-test</strong> compares a sample mean with a hypothesized population mean. Its test statistic has the familiar Difference over Error shape:</p>
+<p>z = (sample mean − hypothesized mean) / (σ / √n)</p>
+<p>The bottom, σ / √n, is the <strong>standard error of the mean</strong>. The result is compared with the standard normal distribution, the z table: if it falls in the region of rejection, beyond the critical value, the null hypothesis is rejected.</p>
+<p>For this to be correct, the sampling distribution of the mean must really follow the normal curve with that standard error. Two conditions make that safe.</p>
+<ol>
+<li><strong>The population standard deviation σ is known.</strong> If σ is unknown and the sample standard deviation <em>s</em> is used in its place, the statistic follows a t-distribution instead, and the right test is the <strong>t-test</strong>.</li>
+<li><strong>The sample is large enough.</strong> Thanks to the central limit theorem, the sample mean of a large sample is close to normally distributed whatever the shape of the population. And when the sample is large, <em>s</em> is so close to σ that the t-distribution and the normal distribution nearly coincide.</li>
+</ol>
+<p>That is the principal's world. A classroom of 23 is small: the t-distribution with 22 degrees of freedom has noticeably heavier tails than the normal curve, so using the z table would make the test too eager to reject. A school of several hundred is large: the t and z critical values differ only in the second decimal place, and the z-test is reasonable. In practice, researchers almost never know σ, so the t-test is the everyday tool, and the z-test is best thought of as the large-sample limit that the t-test approaches.</p>
+<p>A small example. A school of 400 students has a mean score of 81 on a test whose population standard deviation is known to be 20. The hypothesized mean is 79. The standard error is 20 / √400 = 1, so z = (81 − 79) / 1 = 2.0, beyond the two-tailed critical value of 1.96 at α = .05: reject the null hypothesis.</p></section>
+<section><h2>Where it breaks</h2><p>The picture suggests that size alone decides between the tests. It does not. The defining condition of the z-test is a <strong>known σ</strong>. If σ were truly known and the population normal, a z-test would be correct even for a classroom of 10. If σ is estimated, the t-test is technically correct even for a school of 1,000; it simply gives almost the same answer as z.</p>
+<p>There is also no sharp line where a classroom becomes a school. Some rules of thumb say 30, others 100 or more; how large is "large enough" depends on how skewed the population is and how precise the answer must be.</p>
+<p>Finally, the principal's average is steadier only if the students are a random, independent sample of the population in question. A whole school is often not a random sample of anything; a large but biased sample makes the z-test precise about the wrong thing.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Write the z test statistic for one sample mean.</li>
+<li>What are the two conditions that make the z-test appropriate?</li>
+<li>Why is the t-test used for a classroom-sized sample when σ is unknown?</li>
+<li>n = 100, σ = 15, sample mean 103, hypothesized mean 100. Compute z.</li>
+<li>True or false: with a known σ and a normal population, the z-test cannot be used for a sample of 10.</li>
+</ol><details><summary>Answers</summary><ol>
+<li>z = (sample mean − hypothesized mean) / (σ / √n).</li>
+<li>σ is known, and the sample is large enough for the sample mean to be close to normally distributed.</li>
+<li>Because s replaces σ, which adds uncertainty that the heavier-tailed t-distribution accounts for.</li>
+<li>SE = 15 / 10 = 1.5; z = 3 / 1.5 = 2.0.</li>
+<li>False: with a known σ and a normal population, z is correct at any sample size.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=SPscjeZAh7o">video (en): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../35/">← Distribution Table is Vending Machine</a> <a class="next" href="../31/">Student&#x27;s t-Test is Guinness Test →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

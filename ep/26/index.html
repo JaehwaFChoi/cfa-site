@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>One vs Two-tailed Test is Catching by the Tail — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="One vs Two-tailed Test is Catching by the Tail">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 10. The logic of testing</p>
+<h1>One vs Two-tailed Test is Catching by the Tail</h1>
+<p class="ep">EP-026</p>
+<section><h2>The image</h2><p>Children in many places play a tail-catching game. Each player tucks a fake tail, a strip of cloth or a scarf, into the back of their waistband, and everyone runs around trying to snatch the others' tails. You are out when your tail is caught. The whole game turns on the tail: where it hangs, how long it is, and which way the catcher can reach. Now picture a strange animal with two tails, one on each side. Can it be caught by either tail, or only by one?</p></section>
+<section><h2>In Korea</h2><p>Korean has a proverb, <em>a long tail gets caught</em> (꼬리가 길면 잡힌다): a person who keeps doing wrong will be caught in the end. The Korean recording builds the analogy on this proverb rather than on the children's game, and the Korean video carries it in its title. Both versions arrive at the same place: in hypothesis testing, everything depends on the tail.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the game of catching by the tail = statistical hypothesis testing</li>
+<li>catching the animal = rejecting the null hypothesis</li>
+<li>the tails = the regions of rejection at the ends of the sampling distribution</li>
+<li>an animal that can be caught by either tail = a two-tailed (non-directional) test</li>
+<li>an animal that can be caught only by its right tail = an upper-tailed test</li>
+<li>an animal that can be caught only by its left tail = a lower-tailed test</li>
+<li>a long tail, easy to grab = a large region of rejection on one side</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>When a z-test or t-test is run, the null hypothesis is rejected if the test statistic falls far enough out in a tail of its distribution. The <strong>alternative hypothesis</strong> decides which tails count. There are three cases.</p>
+<ul>
+<li><strong>Two-tailed test.</strong> The alternative says only "not equal" (for example, μ ≠ 70). It is <strong>non-directional</strong>: a very large positive or a very large negative statistic both lead to rejection. The significance level α is split between the two tails, α/2 on each side.</li>
+<li><strong>Upper-tailed test.</strong> The alternative says "greater than" (μ &gt; 70). Only a large positive statistic can reject. All of α sits in the right tail.</li>
+<li><strong>Lower-tailed test.</strong> The alternative says "less than" (μ &lt; 70). Only a large negative statistic can reject. All of α sits in the left tail.</li>
+</ul>
+<p>The last two are <strong>one-tailed</strong>, or <strong>directional</strong>, tests.</p>
+<p>A worked example shows why the choice matters. Take α = .05 and a z-test. In a two-tailed test, each tail holds .025, so the critical values are ±1.96. In an upper-tailed test, the whole .05 sits on the right, so the critical value is 1.645. Now suppose the observed statistic is z = 1.8. Against the two-tailed test, 1.8 is short of 1.96: retain the null hypothesis. Against the upper-tailed test, 1.8 passes 1.645: reject it. The data, the sample and α are identical. Only the form of the hypothesis changed, and the conclusion flipped.</p>
+<p>Holding everything else constant, then, a one-tailed test in the right direction rejects more easily. It has more <strong>statistical power</strong>, and it is the more liberal choice. The two-tailed test is the more conservative one. That is why the two-tailed test is the default in most software and journals: nobody wants to win the game simply by choosing a longer tail.</p></section>
+<section><h2>Where it breaks</h2><p>In the game, a player can decide which tail to grab in the middle of the chase. In a test, that is exactly what is forbidden. The direction must be fixed before the data are seen, from the research question. Looking at the data first and then choosing the tail that happens to fit quietly doubles the real error rate. That is not a smarter catch; it is cheating.</p>
+<p>A one-sided animal also has a blind side. If you set up an upper-tailed test and the statistic comes out hugely negative, you still cannot reject the null hypothesis, however extreme the value. The tail you did not choose does not count, even if it is long.</p>
+<p>Finally, the analogy's tails have length; statistical tails have area. What makes a tail "longer" in a test is how much of α sits in it, and α in total never changes between the designs.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In the analogy, what does catching the animal stand for?</li>
+<li>Write the alternative hypothesis for a two-tailed test and for an upper-tailed test about a mean of 70.</li>
+<li>With α = .05, what are the z critical values for a two-tailed test and for an upper-tailed test?</li>
+<li>An observed z is 1.8. What is the conclusion under each test in question 3?</li>
+<li>Why must the direction of a one-tailed test be chosen before the data are seen?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Rejecting the null hypothesis.</li>
+<li>Two-tailed: μ ≠ 70. Upper-tailed: μ &gt; 70.</li>
+<li>±1.96 for two-tailed; 1.645 for upper-tailed.</li>
+<li>Two-tailed: retain the null. Upper-tailed: reject the null.</li>
+<li>Choosing the tail after seeing the data inflates the real chance of a Type I error; the direction must come from the research question.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=X98y19g462M">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=LpSXwxNonIg">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../25/">← Hypothesis Testing is Marriage Proposal</a> <a class="next" href="../27/">Significance Level is Pardon Error Size for Vaccine →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

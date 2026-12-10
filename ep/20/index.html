@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Pearson Correlation is Standardized Covariance — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Pearson Correlation is Standardized Covariance">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/3/">Part III. Relationships</a> · Chapter 7. Covariance and correlation</p>
+<h1>Pearson Correlation is Standardized Covariance</h1>
+<p class="ep">EP-020</p>
+<section><h2>The image</h2><p>Two earlier stories meet here. In the Four Kingdoms' War, every point on a scatter plot joins one of two diagonal alliances, and the covariance tells which alliance wins. In the boxing combo, a hook (subtract the mean) and an uppercut (divide by the standard deviation) knock any score into standard units. Now put every soldier through the combo before the war begins. The war is fought the same way, but every army is counted in the same units, so for the first time we can say not only who won, but by how much.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the Four Kingdoms' War = the covariance: the average of the products of deviation scores</li>
+<li>the boxing combo applied to every soldier = standardizing X and Y into z-scores</li>
+<li>the war fought with standardized soldiers = the covariance of the z-scores</li>
+<li>the result of that war = the Pearson correlation coefficient, <em>r</em></li>
+<li>a common unit for every army = standard-deviation units, the same for X and Y</li>
+<li>a score from −1 to +1 = a victory whose size can be read on its own</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The covariance had one bad habit. Its sign is clear, but its size depends on the units of measurement. Take twelve days of temperature (in Celsius) and ice-cream sales (in dollars). Their covariance is about 405. Record the same temperatures in Fahrenheit and nothing about the relationship changes, yet the covariance becomes about 729. Record sales in cents and it grows a hundredfold. A number that changes when you change rulers cannot tell you how strong a relationship is.</p>
+<p>Karl Pearson, building on an idea of Francis Galton, removed the rulers. The fix is the boxing combo. Turn every X into a z-score: subtract the mean of X, divide by the standard deviation of X. Do the same for Y. Now both variables are measured in standard deviations, and their original units are gone. Then compute the covariance exactly as before, but on the z-scores: multiply each pair, add up the products, divide by how many. The result is the <strong>Pearson correlation coefficient</strong>, <em>r</em>. In one line: <strong>the correlation is the covariance of the standardized scores.</strong></p>
+<p>There is an equivalent shortcut: compute the ordinary covariance, then divide it by the standard deviation of X times the standard deviation of Y. Standardizing first or dividing afterwards removes the same units, so the two routes give the same <em>r</em>, as long as the same divisor (n or n − 1) is used throughout.</p>
+<p>For the ice-cream data, the products of z-scores average to about 0.97. Unlike the covariance, this number has a fixed scale. A correlation always lies between −1 and +1. At +1 the points sit exactly on a rising straight line; at −1, exactly on a falling one; near 0, they show no straight-line tendency. A value of 0.97 says that warmer days and higher sales line up almost perfectly. And it stays 0.97 whether the temperature is in Celsius or Fahrenheit, the sales in dollars or cents.</p></section>
+<section><h2>Where it breaks</h2><p>In the boxing story the combo is a knockout: one blow, and the score is transformed. Standardizing in a correlation is quieter than that. It changes the units of every soldier, but it changes nothing else. The shape of the cloud, the alliances, and the winner all stay exactly as they were. The sign of <em>r</em> is always the sign of the covariance.</p>
+<p>"Standardized" can also suggest that the correlation is now fair and complete. It is not. Standardizing removes the units, not the limits of the covariance. <em>r</em> still sees only straight lines: a perfect U-shaped relationship can give <em>r</em> = 0. A single extreme point can still pull <em>r</em> far up or down. And standardizing is done within this sample. The same two variables measured in a group with a narrower range will usually show a smaller <em>r</em>, even if the underlying relationship is the same.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What bad habit of the covariance does the correlation fix?</li>
+<li>Describe the first route to <em>r</em> in one sentence.</li>
+<li>Describe the second, equivalent route.</li>
+<li>A covariance is −12. Without more information, what can you say about <em>r</em>?</li>
+<li>Why does the correlation stay the same when temperature is changed from Celsius to Fahrenheit?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Its size depends on the units of measurement, so it cannot show strength.</li>
+<li>Standardize X and Y into z-scores, then take the average of their products (the covariance of the z-scores).</li>
+<li>Divide the covariance by the product of the standard deviations of X and Y.</li>
+<li>Only that it is negative; its size is unknown.</li>
+<li>The z-scores are the same in either unit, so their covariance is the same.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=PZDwcmQxZ6I">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=QPDslbc7ISg">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../19/">← Correlation is also an Average</a> <a class="next" href="../5/">Random Sampling is the Business of the Office of Registrar →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part III. Relationships.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>
