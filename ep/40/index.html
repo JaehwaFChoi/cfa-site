@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Statistical Power is a Police Robot&#x27;s Judgement — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Statistical Power is a Police Robot&#x27;s Judgement">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 10. The logic of testing</p>
+<h1>Statistical Power is a Police Robot&#x27;s Judgement</h1>
+<p class="ep">EP-040</p>
+<section><h2>The image</h2><p>Imagine designing a police robot: a police officer rebuilt as a machine. A combat robot is called powerful if it is strong, hard to destroy and deadly. A police robot is different. It works in ordinary streets, keeping order among ordinary people, and before a suspect it must decide: act, or hold back? It will sometimes be wrong. If it lets a guilty suspect go, the police can catch that person later. If it harms an innocent person, the harm cannot be undone. So a good police robot is designed around one rule first, the presumption of innocence, and judged on a second question: when the suspect really is guilty, how reliably does it act?</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the suspect = the case being tested</li>
+<li>the presumption of innocence = the null hypothesis, H₀ ("the suspect is innocent"; "no effect")</li>
+<li>acting against the suspect = rejecting the null hypothesis</li>
+<li>holding back = retaining the null hypothesis</li>
+<li>acting against an innocent person = a Type I error, rate α</li>
+<li>letting a guilty suspect go = a Type II error, rate β</li>
+<li>acting when the suspect really is guilty = a correct rejection; its probability is statistical power, 1 − β</li>
+<li>keeping the harm to innocent people rare, then making the robot as good as possible at catching the guilty = fixing α first, then maximizing power</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Statistical power</strong> is the probability that a test rejects the null hypothesis when the null hypothesis is in fact false. It is 1 − β, where β is the probability of a Type II error (EP-039). Power runs from 0 to 1; the higher it is, the less likely the test is to miss a real effect.</p>
+<p>Hypothesis testing treats the two errors differently, just as the police robot does. The researcher first fixes α, the risk of a Type I error, at a small value such as .05: the presumption of innocence comes first. Only then does the question of power arise: given that limit, how good is the test at detecting an effect that is really there? A test with power .80 detects a real effect 80 times in 100; a test with power .30 misses it most of the time.</p>
+<p>Four things raise the power of a test:</p>
+<ul>
+<li><strong>A larger effect.</strong> A suspect with a weapon in hand is easier to recognize than one with a weapon hidden. Large effects are easier to detect.</li>
+<li><strong>A larger sample.</strong> More observations, like better sensors, reduce uncertainty. This is the factor researchers control most directly.</li>
+<li><strong>Less noise.</strong> Precise measurement and well-controlled conditions make the signal clearer.</li>
+<li><strong>A higher α.</strong> A robot with a looser trigger acts more often and catches more guilty suspects, but harms more innocent ones too. Raising α buys power at the price of more Type I errors, which is why it is rarely the right choice.</li>
+</ul>
+<p>Because of this, power is planned before a study. A <strong>power analysis</strong> asks: for the effect we expect, at our chosen α, how many participants do we need to reach adequate power? A common target is .80. A study with low power is like a robot that hardly ever acts: it rarely harms the innocent, but it fails at its job.</p></section>
+<section><h2>Where it breaks</h2><p>The decision about a suspect is made once and is right or wrong. Power is not about one decision. It is the long-run probability, over many repetitions, that the test rejects a null hypothesis that is false, and it depends on how large the real effect is. A test has many powers: high for large effects, low for small ones.</p>
+<p>The Korean recording describes the police robot's power as the probability that the person it acts against really is guilty. That is a different quantity. Power is the probability of acting <em>given that</em> the suspect is guilty. The probability that a suspect <em>is</em> guilty given that the robot acted depends also on how many suspects are guilty in the first place. The two are easily confused; the card follows the standard definition.</p>
+<p>Finally, a robot that harms an innocent person causes grave and lasting harm. A Type I error in research is serious, a false finding that others may build on, but it can be corrected by replication. The image makes the asymmetry between the two errors vivid; in research, both errors have costs, and the balance between them is a judgement made for each study.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In the image, what corresponds to the null hypothesis?</li>
+<li>Define statistical power in terms of β.</li>
+<li>Which error does the researcher limit first, and how?</li>
+<li>Name two ways to increase power without raising α.</li>
+<li>A study has power .40 for the expected effect. What does that mean?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The presumption of innocence: "the suspect is innocent", or "no effect".</li>
+<li>Power = 1 − β, the probability of rejecting a false null hypothesis.</li>
+<li>The Type I error, by fixing α (for example .05) before the test.</li>
+<li>A larger sample; less measurement noise (a larger true effect also helps but is not under the researcher's control).</li>
+<li>If the expected effect is real, the study will detect it only 40 times in 100.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=mquoen5LFN4">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=NEz4GDKIOKs">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../39/">← Errors of Hypothesis Test is the Princess and the Frog Story</a> <a class="next" href="../37/">Effect Size is Department of Transportation →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>
