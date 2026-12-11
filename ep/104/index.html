@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Exam Leak in AIG promotes Learning — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Exam Leak in AIG promotes Learning">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/9/">Part IX. Automatic Item Generation</a> · Chapter 26. AIG in practice</p>
+<h1>Exam Leak in AIG promotes Learning</h1>
+<p class="ep">EP-104</p>
+<section><h2>The image</h2><p>Every year, somewhere, an exam leaks. Questions are photographed, sold, posted online. Testing agencies build stronger locks; people who want the questions find better tools to break them. It is an arms race with no end, fought because a leaked question gives some test takers an unfair advantage and makes everyone's scores less accurate.</p>
+<p>Now imagine an exam whose questions are published in advance, all of them, on purpose. Students study every one until they can solve it. On exam day, each student gets a random handful. Nobody has an advantage, because everyone had the same access, and anyone who has mastered all the published questions has simply mastered the subject. The leak has become a textbook.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the leaked questions = exposed items</li>
+<li>the arms race of locks and lock-picks = test security against ever-better leaking technology</li>
+<li>an unfair advantage from a leak = the threat exposure poses to fairness and score accuracy</li>
+<li>publishing every question in advance = releasing the item pool generated from item models</li>
+<li>a random handful on exam day = each student's test drawn at random from a very large pool</li>
+<li>studying all the questions until you can solve them = learning the domain itself</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Item exposure</strong> is the degree to which test items have been seen before a test. In traditional testing, it is a threat: an exposed item no longer measures what it was meant to, because some students know the answer without the skill. So items are guarded, retired after use, and replaced at great cost.</p>
+<p><strong>Automatic item generation</strong> (AIG) changes the arithmetic. If item models (EP-100) covering the whole domain can generate a very large pool, exposure stops mattering. Suppose the pool holds 400,000 items and each student's test draws 40 at random. The chance that any one released item appears on a given student's test is 40 ÷ 400,000 = 0.0001. A student who memorizes 1,000 released items can expect about 0.1 of them on the test, essentially none. The only way to prepare is to learn to solve the kinds of problems the items represent.</p>
+<p>That reverses the meaning of a leak. The released items become <strong>learning resources</strong>, used by teachers and students before the exam. The authority need only state that the exam is drawn from them. Guessing-the-questions tutoring loses its point, and the effort once spent on predicting and protecting items can go into learning. Practising on such items is itself good for learning: retrieving and applying knowledge strengthens it, the <strong>testing effect</strong>.</p>
+<p>The idea is older than computers. In 1968, a "universe-defined" system of arithmetic tests already proposed defining the whole domain of tasks and sampling tests from it, so that what is learned and what is assessed are the same (EP-102). AIG makes it practical at scale.</p></section>
+<section><h2>Where it breaks</h2><p>A published textbook can be finished in a semester. A pool of 400,000 items exists only if the item models are built first: a large, well-designed item model bank covering the entire domain, with known relations among models. That takes time and money, which must be weighed against the social cost of leaks.</p>
+<p>Releasing items is harmless only if each student's test is drawn from a pool much larger than anyone could memorize, and if items from the same model are truly equivalent (EP-101). If instances vary widely in difficulty, students who meet easier ones gain an advantage; if the pool is small, memorizing works again.</p>
+<p>Finally, some domains cannot be generated: an essay prompt or a performance task cannot be produced by the hundred thousand. For those, the old logic of protecting items still applies.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Why is item exposure a threat in traditional testing?</li>
+<li>A pool has 200,000 items; each test draws 50. What is the chance that a given released item appears on one student's test?</li>
+<li>Why does memorizing released items not help in a well-built AIG system?</li>
+<li>What is the testing effect?</li>
+<li>Name two conditions for releasing items safely.</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Exposed items can be answered without the skill, harming fairness and score accuracy.</li>
+<li>50 ÷ 200,000 = 0.00025.</li>
+<li>The pool is too large to memorize, so the only effective preparation is learning the domain.</li>
+<li>The finding that practising retrieval and application of knowledge strengthens learning.</li>
+<li>Any two of: a very large pool, item models covering the whole domain, equivalent instances within each model.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=JfVZATcdoIM">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=yGA4ol_raYM">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../124/">← AIG is GoD</a> <a class="next" href="../118/">AIG is Relief Pitcher for Computer Adaptive Test →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part IX. Automatic Item Generation.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Best Fitting Line is Military Demarcation Line — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Best Fitting Line is Military Demarcation Line">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 12. Simple regression</p>
+<h1>Best Fitting Line is Military Demarcation Line</h1>
+<p class="ep">EP-048</p>
+<section><h2>The image</h2><p>On 27 July 1953, an armistice agreement stopped the heavy fighting of the Korean War. It drew a line across the peninsula: the Military Demarcation Line, with a demilitarized zone on either side. The parties could not each have what they wanted. Many lives had been lost, and the line divided one country in two. What they agreed on was a single line that no side found perfect but all sides could accept, the line that left the least conflict among all the claims.</p></section>
+<section><h2>In Korea</h2><p>For Koreans the line is not an abstraction. Families were separated by it, and places such as Panmunjom and the 38th parallel are known to everyone. The author says in the Korean recording that using the line as an analogy hurts a little. The card uses it with that weight in mind: as a picture of one line drawn to settle many competing claims, not as a judgement on the history.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the many parties with competing claims = the many data points</li>
+<li>the one agreed line = the best fitting line</li>
+<li>no party fully satisfied = no data point need lie on the line</li>
+<li>the least conflict among all claims = the smallest total misfit, under a stated criterion</li>
+<li>the rule for what counts as an acceptable settlement = the fit criterion (least squares or maximum likelihood)</li>
+<li>the line dividing the land in two = a line through a scatter of points, with points on both sides</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Regression analysis has two steps. First, find the <strong>best fitting line</strong> for the data. Second, interpret it, above all its <strong>slope</strong>: how much the outcome changes, on average, for each one-unit change in the predictor. The slope is what regression adds beyond correlation: a correlation tells you how closely two variables go together, but not how steeply one changes with the other.</p>
+<p>Picture a scatter of points. Through it you could draw a red line, a green line, an orange line, millions of lines. Why is one of them the best? Not by eye. You need a <strong>criterion</strong>, a stated rule for what "best" means, just as a contest needs judging rules before anyone can win.</p>
+<p>There are two classic criteria.</p>
+<ul>
+<li><strong>Least squares</strong>: the best line makes the sum of squared vertical distances from the points to the line as small as possible (EP-047).</li>
+<li><strong>Maximum likelihood</strong>: the best line makes the observed data as probable as possible, given a model for how the points scatter around the line.</li>
+</ul>
+<p>For ordinary linear regression with normally scattered errors, the two give the same line. Many variations exist, such as weighted least squares, but nearly every statistical model, up to the largest machine-learning models, is fitted by minimizing or maximizing some such target function. Before any model can be estimated, someone has to define what "best fit" means.</p>
+<p>That is the lesson of the simplest case. A straight line is easy to draw, but the question it raises, <em>best by what rule?</em>, is the starting point of every model, linear or not.</p></section>
+<section><h2>Where it breaks</h2><p>A best fitting line is computed from a rule stated in advance. The demarcation line was not. It largely followed the front line where the fighting stood when the armistice was signed, and it was settled by negotiation among the parties, under the pressure of war. Calling it the line of "least conflict" is the analogy's image, not a historical finding.</p>
+<p>The parties to the agreement were also not all the people affected. The armistice was signed by the commanders of the United Nations Command and of the North Korean and Chinese forces; South Korea did not sign it. In regression, every point in the data counts, by the criterion's rule. Who gets a voice is not negotiated.</p>
+<p>A demarcation line is meant to stay put. A best fitting line changes as soon as the data change: add new points, and the line is recomputed. It is a summary of the current data, not a border.</p>
+<p>Finally, the line divides the land into two sides; a regression line does not divide the points into groups. Points above and below it are not on opposite sides of anything. They are simply where the model's prediction was too low or too high.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What are the two steps of regression analysis?</li>
+<li>Why do we need a fit criterion before choosing a line?</li>
+<li>Name the two classic fit criteria.</li>
+<li>What does the slope of a regression line tell you that a correlation does not?</li>
+<li>Does the best fitting line have to pass through any data point?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Find the best fitting line; then interpret it, especially its slope.</li>
+<li>Without a stated rule, "best" has no meaning, and different people would pick different lines.</li>
+<li>Least squares and maximum likelihood.</li>
+<li>How much the outcome changes, on average, for a one-unit change in the predictor.</li>
+<li>No; it may pass through none of them.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=h5Ag941l5sA">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=0bk9idYNZ4s">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../45/">← Regression Modeling is Salmon Run</a> <a class="next" href="../47/">Least Square Method is Strategy for Reducing Tax →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

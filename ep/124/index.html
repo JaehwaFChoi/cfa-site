@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>AIG is GoD — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="AIG is GoD">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/9/">Part IX. Automatic Item Generation</a> · Chapter 26. AIG in practice</p>
+<h1>AIG is GoD</h1>
+<p class="ep">EP-124</p>
+<section><h2>The image</h2><p>Not long ago, a family that loved films kept a shelf of discs. Every film they might want to watch had to be bought, stored, dusted and kept track of; the shelf grew, and a burglar could carry the whole collection away in one bag. Then came <strong>video on demand</strong>. Nothing is kept at home. When you want a film, it is delivered to you; when it ends, nothing piles up.</p>
+<p>Automatic item generation can work the same way. The author's name for it is a deliberate play on letters: <strong>GoD</strong>, Generation on Demand.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the shelf of discs = a bank of saved items, generated in advance and stored</li>
+<li>buying and storing every film = generating instances ahead of time and keeping them in a database</li>
+<li>video on demand = generation on demand: an item instance created only when a test taker needs it</li>
+<li>the streaming service's catalogue and player = the item model bank and the generator program</li>
+<li>nothing piling up at home = instances used once and discarded, not saved</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>In AIG, items are generated from <strong>item models</strong>. One option is to generate many instances in advance and save them in an item bank, as a traditional program would. <strong>Generation on Demand</strong> (GoD), also called <strong>on-the-fly generation</strong>, takes another path: develop the item models, keep them in an <strong>item model bank</strong>, and generate an instance only at the moment it is needed. The instance is used, and then thrown away (EP-123).</p>
+<p>This has two main benefits.</p>
+<p><strong>Security.</strong> A saved instance bank is a single target: if it is hacked, every item is exposed at once. With GoD there is no instance bank to steal. Because generation includes a random component, nobody, not even someone who knows the item model, knows exactly which instance will appear next. Item models are finite, a program may have a couple of thousand, but the instances they can produce are close to unlimited. Even stealing the item model bank is not enough; one would also need the generator and its library programs to produce items. And because the same instance is unlikely to recur, a learner who copies an item gains little: to answer the next one, they must learn the principle behind it (EP-104, EP-114). The system can also track which instances a person has seen so that none is repeated, which controls carry-over effects.</p>
+<p><strong>Management cost.</strong> A large bank of saved instances keeps growing, with storage and upkeep costs. And when a flaw is found, every affected item must be found and fixed one by one. With GoD, the fix is made once, in the item model's rules, and every future instance is corrected. Assessments are managed at the level of item models, not items.</p>
+<p>There is a cost on the other side. AIG is expensive at the start: like building roads and factories before cars can run, the item models, the generator and the people who build them must come first (EP-126). Whether GoD pays off depends on weighing that start-up cost against the program's costs in item writing, test security and maintenance.</p></section>
+<section><h2>Where it breaks</h2><p>A streaming service delivers the same film to everyone who asks. GoD delivers a different instance each time, and those instances are not guaranteed to be equal; their difficulty varies within an item model. Security is bought with variation, which must be controlled psychometrically (EP-115, EP-116).</p>
+<p>Nothing is stored at home, but something must be stored somewhere. Without saved instances, a program must still be able to reconstruct what each test taker saw, for scoring, appeals and research. GoD needs logging, not just generation.</p>
+<p>And the acronym should not be over-read. GoD is powerful within the domains its item models cover, and powerless outside them.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is Generation on Demand?</li>
+<li>Why is GoD more secure than a saved instance bank?</li>
+<li>Why is stealing the item model bank not enough to reproduce items?</li>
+<li>How does GoD lower management cost?</li>
+<li>What cost must be weighed against GoD's benefits?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Generating an item instance from an item model only when it is needed, and not saving instances in advance.</li>
+<li>There is no instance bank to steal, and random generation means no one knows the next instance.</li>
+<li>Because the generator and its library programs are also needed to produce items.</li>
+<li>A flaw is fixed once in the item model's rules, and no growing bank of instances must be stored and maintained.</li>
+<li>The start-up cost of building item models, the generator and the expertise.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=B6Wa9PzhKbI">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=9CVIPXJtch4">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../96/">← Adapting AIG is Coffee Business Restructuring</a> <a class="next" href="../104/">Exam Leak in AIG promotes Learning →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part IX. Automatic Item Generation.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

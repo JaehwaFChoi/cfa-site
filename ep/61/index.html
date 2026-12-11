@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Logistic Equation is Growth Model — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Logistic Equation is Growth Model">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 15. Beyond the straight line</p>
+<h1>Logistic Equation is Growth Model</h1>
+<p class="ep">EP-061</p>
+<section><h2>The image</h2><p>Put a few rabbits on an island with plenty of grass. At first their number grows slowly, because there are few of them. Then it grows fast: more rabbits, more young. But the island is not endless. As food and space run short, the growth slows, and the population levels off near the largest number the island can support. Drawn over time, the population traces an S: slow, steep, then flat.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>time = the input, x, which can run over any value</li>
+<li>the population as a share of what the island can support = the output, between 0 and 1</li>
+<li>the slow start, the steep middle and the levelling off = the S-shaped logistic curve</li>
+<li>the island's limit = the upper bound, 1</li>
+<li>the middle of the steep part = the point where the curve passes 0.5</li>
+<li>many other things that rise in an S (adoption of a new tool, a skill being learned) = other uses of the same curve</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The <strong>logistic function</strong> turns any number into a number between 0 and 1:</p>
+<p>f(x) = 1 / (1 + e^−x)</p>
+<p>When x is very negative, f(x) is close to 0; when x is very positive, it is close to 1; at x = 0, it is exactly 0.5. For example, f(2) ≈ 0.88 and f(−2) ≈ 0.12. The input can be anything; the output is always bounded.</p>
+<p>The equation first arose as a <strong>growth model</strong>. In the nineteenth century, the Belgian mathematician Pierre-François Verhulst proposed that a population grows in proportion to its size, but that growth slows as the population approaches a limit set by its environment. The solution of his equation is the S-shaped logistic curve. He named it "logistic".</p>
+<p>The same curve now appears across many fields: biology and chemistry, demography, economics, linguistics, and, in statistics, wherever a probability must be modelled from a predictor.</p>
+<ul>
+<li>In <strong>logistic regression</strong> (EP-060), f(b₀ + b₁X) gives the probability that a case falls in category 1. The linear part can take any value; the logistic function keeps the result between 0 and 1.</li>
+<li>In <strong>item response theory</strong>, the probability that a test taker answers an item correctly rises along a logistic curve as ability increases. The item's difficulty shifts the curve left or right; its discrimination makes it steeper or flatter.</li>
+<li>In machine learning, the same function (often called the sigmoid) is used to turn a score into a probability.</li>
+</ul>
+<p>The logistic curve looks much like the cumulative normal curve, the S that appears when percentile ranks are plotted (EP-014). It is simpler to compute, and that is one reason it became so widely used. Multiplying x by about 1.7 makes the two curves nearly identical.</p></section>
+<section><h2>Where it breaks</h2><p>Real populations rarely follow a smooth S. They overshoot their limit, crash, oscillate with predators and seasons, or keep changing as the environment changes. Verhulst's model is a useful idealization, not a law of nature.</p>
+<p>In statistics, the curve has nothing to do with time or growth. In logistic regression, x is a combination of predictors, and the output is a probability, not a share of a limit. The growth story explains the shape; it does not describe what the numbers mean in a regression.</p>
+<p>The island also has a lower limit of zero rabbits that is reached only by extinction. In the logistic function, 0 and 1 are never reached at all: the curve approaches them forever. That is why logistic regression gives probabilities near 0 or 1 but never exactly either.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What range of values can the logistic function produce?</li>
+<li>What is f(0)?</li>
+<li>What was the logistic equation first developed to model?</li>
+<li>In item response theory, what does the logistic curve describe?</li>
+<li>Why is the logistic function useful in logistic regression?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Values strictly between 0 and 1.</li>
+<li>0.5.</li>
+<li>Population growth that slows as it approaches a limit.</li>
+<li>The probability of a correct answer to an item as ability increases.</li>
+<li>It turns a linear combination of predictors, which can take any value, into a probability between 0 and 1.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=pl-sa6Twtxc">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=yFYPI2tRDWo">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../60/">← Logistic Regression is Chicken Sexing Model</a> <a class="next" href="../63/">Maximum Likelihood Estimation is Sherpa →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

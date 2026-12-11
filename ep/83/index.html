@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Standard Error of Measurement is also an Average — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Standard Error of Measurement is also an Average">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/8/">Part VIII. Measurement and Psychometrics</a> · Chapter 19. What a test is</p>
+<h1>Standard Error of Measurement is also an Average</h1>
+<p class="ep">EP-083</p>
+<section><h2>The image</h2><p>Measure a short stick with a ruler. You read 4.21 cm. Measure again: 4.3 cm. Again: 4.2 cm and a hair more. The stick has not changed; your readings have. Or drop a ball from a desk and time its fall five times with a stopwatch: five slightly different times. Each reading is the true value plus a little error, sometimes up, sometimes down, sometimes big, sometimes small.</p>
+<p>Now ask a simple question: <em>on average, how far off is a reading?</em> That average size of the error is the <strong>standard error of measurement</strong>. Like the mean, the variance and the standard deviation before it (EP-001, EP-013), it is one more average in the house of statistics.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the stick's real length = a person's true score</li>
+<li>each reading = one observed score</li>
+<li>the gap between a reading and the real length = measurement error for that reading</li>
+<li>readings going up and down around the real length = errors scattered around the true score</li>
+<li>the typical size of the gap, over many readings = the standard error of measurement (SEM)</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>In classical test theory (EP-085), an observed score X is a true score T plus an error E:</p>
+<p>X = T + E</p>
+<p>The error for one occasion is E = X − T. Over imagined repetitions, errors go up and down around zero, so their plain mean is zero. That is why we do not average the errors themselves; we average their <em>size</em>, the same way the standard deviation averages distances from the mean (EP-013): square the errors, average the squares, take the square root.</p>
+<p>The <strong>standard error of measurement</strong> is the standard deviation of one person's observed scores over many repeated, independent administrations of the same test, or of parallel forms, under the same conditions. Nobody can test a person a hundred times without the person changing, so the SEM is estimated from group data:</p>
+<p>SEM = SD × √(1 − reliability)</p>
+<p>Suppose a test has a standard deviation of 10 and reliability 0.91. Then SEM = 10 × √0.09 = 10 × 0.3 = 3 points.</p>
+<p>The SEM tells us how much to trust one person's score. If a student scores 72, a band of ±1 SEM, 69 to 75, would contain the true score about two times in three; ±2 SEM, 66 to 78, about 95 times in 100. Scores of 72 and 74 are therefore not meaningfully different on this test.</p>
+<p>Notice the link to reliability (EP-081). If reliability were 1, the SEM would be 0: no error. If reliability were 0, the SEM would equal the SD: the scores would be all error.</p></section>
+<section><h2>Where it breaks</h2><p>"Average" here is a root-mean-square average: the square root of the average squared error, not the plain mean of the errors, which is zero. The analogy holds only for this kind of average.</p>
+<p>The stick has one true length that never changes. A person's true score is defined as the long-run average of their observed scores under identical conditions, which can never actually be collected. The SEM is an estimate built on assumptions, such as errors being random and unrelated to the true score.</p>
+<p>The classical formula gives one SEM for everyone. In reality a test measures some people more precisely than others: a test full of middle-difficulty items measures students in the middle well and students at the extremes poorly. Item response theory replaces the single SEM with a standard error that depends on the score level (conditional SEM).</p>
+<p>Finally, the SEM is easily confused with the standard error of the mean (EP-022). The standard error of the mean describes how a sample <em>mean</em> varies across samples of people; the SEM describes how one <em>person's</em> score varies across repeated measurement.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In X = T + E, what does E stand for?</li>
+<li>Why don't we use the plain mean of the errors?</li>
+<li>A test has SD 15 and reliability 0.84. What is the SEM?</li>
+<li>With that SEM, what is a rough 95% band around an observed score of 100?</li>
+<li>What happens to the SEM as reliability rises?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The measurement error on one occasion: observed score minus true score.</li>
+<li>Errors go up and down around zero, so their mean is zero.</li>
+<li>15 × √0.16 = 15 × 0.4 = 6.</li>
+<li>About 100 ± 12, that is, 88 to 112.</li>
+<li>It gets smaller.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=SYvzqhQm3m0">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=uN9k-4Tb7NI">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../85/">← X = T + E is Job Experience Dilemma</a> <a class="next" href="../82/">Reliability Analysis is Shot Group Analysis →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VIII. Measurement and Psychometrics.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Multilevel Model is Trouble-solver for Regression Model — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Multilevel Model is Trouble-solver for Regression Model">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 16. Nested data and change over time</p>
+<h1>Multilevel Model is Trouble-solver for Regression Model</h1>
+<p class="ep">EP-064</p>
+<section><h2>The image</h2><p>A small business has a string of troubles: deliveries late, customers complaining, costs rising, and no fix seems to last. A troubleshooter is called in. Instead of patching each symptom, she asks why they all happened at once, and finds a single cause: the business has quietly grown into three branches that work in very different ways, but it is still run as if it were one shop. Once each branch is managed as a branch, within one company, most of the troubles go away together.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the business run as one shop = a single-level (uni-level) regression on pooled data</li>
+<li>the separate troubles = violated regression assumptions and misleading results</li>
+<li>patching each symptom = transforming variables case by case</li>
+<li>the hidden branches = groups in the data: students in schools, patients in hospitals, employees in teams</li>
+<li>managing each branch within one company = a multilevel model, which models individuals within groups</li>
+<li>the troubleshooter = the multilevel model, called in when pooled regression misbehaves</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Ordinary regression assumes, among other things, that residuals are normally distributed, that the relationship is linear, that the residual variance is constant (homoscedasticity, EP-055), and that the observations are independent. When an assumption fails, the usual remedies, such as transforming a variable, are limited, and the better question is <em>why</em> it failed.</p>
+<p>A common reason is that the data come from <strong>heterogeneous subpopulations</strong> that the model ignores. Students are <strong>nested</strong> in classes and schools; students in the same school share teachers, resources and neighbourhoods, so they resemble each other. Pooling them as if they were independent individuals causes several kinds of trouble at once:</p>
+<ul>
+<li><strong>Heteroscedasticity.</strong> Within each school the residuals may be well behaved, but schools with different spreads, mixed together, produce a residual plot that fans out.</li>
+<li><strong>Apparent nonlinearity.</strong> Straight lines in each group, at different levels, can combine into a curved cloud.</li>
+<li><strong>Biased relationships.</strong> No relationship within groups can look like a strong one in the pooled data, and a real relationship within groups can vanish or reverse when they are pooled (Simpson's paradox, EP-065).</li>
+<li><strong>Wrong standard errors.</strong> Treating similar students as independent overstates the information in the data, so standard errors are too small and tests too optimistic.</li>
+</ul>
+<p>How strongly individuals resemble others in their group is measured by the <strong>intraclass correlation</strong> (ICC): the share of the total variance that lies between groups. If the variance between schools is 20 and within schools 80, ICC = 20 / 100 = 0.20. With 25 students per school, the <strong>design effect</strong> is 1 + (25 − 1) × 0.20 = 5.8: the sampling variance of an estimate is nearly six times what a naive analysis assumes, and its standard error about 2.4 times larger.</p>
+<p>A <strong>multilevel model</strong> (also called a hierarchical linear model or mixed-effects model) fixes these problems together. It lets each group have its own intercept, and if needed its own slope (EP-066), while estimating how much these vary across groups and how group-level variables explain that variation. Individual-level and group-level questions are answered in one model, with correct standard errors.</p></section>
+<section><h2>Where it breaks</h2><p>The troubleshooter in the story finds one cause for every problem. A multilevel model is not a cure for every violated assumption. Non-normal residuals or a truly curved relationship within groups can remain after the nesting is modelled. Before reaching for the troubleshooter, check that grouping is really the cause.</p>
+<p>The troubleshooter can work with three branches. A multilevel model needs enough groups to estimate how groups vary: with only a handful of schools, the between-school variance is poorly estimated. Thirty or more groups is a common rule of thumb, more for random slopes.</p>
+<p>Finally, the troubleshooter knows where the branches are. In data, the grouping must be known and recorded. If students were sampled without noting their schools, no model can recover the structure.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Give two problems that ignoring nested data can cause.</li>
+<li>Between-group variance is 10 and within-group variance 90. What is the ICC?</li>
+<li>With ICC = 0.10 and 21 people per group, what is the design effect?</li>
+<li>What does a multilevel model allow that a single-level regression does not?</li>
+<li>Does a multilevel model fix every violation of regression assumptions?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Any two of: heteroscedasticity, apparent nonlinearity, biased relationships, standard errors that are too small.</li>
+<li>10 / 100 = 0.10.</li>
+<li>1 + 20 × 0.10 = 3.0.</li>
+<li>Group-specific intercepts (and slopes), with their variation estimated, and correct standard errors for nested data.</li>
+<li>No; only those caused by ignoring the group structure.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=7MHQC0PWu-k">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=bsbkHzPf13I">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../63/">← Maximum Likelihood Estimation is Sherpa</a> <a class="next" href="../65/">Simpson&#x27;s Paradox is The Strike Back of Average →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>
