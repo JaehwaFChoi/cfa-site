@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Standard Deviation is a Knockoff Average — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Standard Deviation is a Knockoff Average">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/2/">Part II. Describing Data</a> · Chapter 5. Spread</p>
+<h1>Standard Deviation is a Knockoff Average</h1>
+<p class="ep">EP-143</p>
+<section><h2>The image</h2><p>A knockoff handbag looks like the real one from across the room. It has the shape, the colour, even something like the logo. Up close it is not the same thing; it was made a different way, because the real one could not be had. And since it cannot honestly carry the real name, it is sold under a name of its own.</p>
+<p>The <strong>standard deviation</strong>, one of the most important numbers in statistics, is such a knockoff. What people wanted was a plain <strong>average of the deviations</strong>. What they got looks like it and is used like it, but was made a different way, and it carries a different name.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the real handbag = the average distance of scores from the mean, which is what we wanted</li>
+<li>the obstacle to getting it = deviations that cancel to zero, and absolute values that are awkward to compute with</li>
+<li>the different way of making it = squaring the deviations, averaging, then taking the square root</li>
+<li>the knockoff = the standard deviation: conceptually an average of deviations, but not literally one</li>
+<li>the new name on the label = "standard" deviation</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>After the mean and the median tell us where the centre of the scores is, the next question is <strong>how spread out</strong> they are. The natural idea is this: each score's distance from the mean is its <strong>deviation</strong> (EP-142). There are many deviations, so take their average. That average distance would be the spread.</p>
+<p>It does not work directly. Some deviations are positive and some negative, and added together they always cancel to <strong>zero</strong> (EP-141). The average of the deviations is always zero, whatever the data.</p>
+<p>So the signs must go. There are two ways.</p>
+<ol>
+<li><strong>Absolute values.</strong> Drop the minus signs and average the distances. This gives the <strong>mean absolute deviation</strong>, the true "average distance". But absolute values are awkward in algebra and calculus, and the measure has inconvenient mathematical properties, so it never became the standard tool.</li>
+<li><strong>Squares.</strong> Square each deviation, which makes every value positive. Add the squares and average them. This is the <strong>variance</strong> (EP-013). It is very important, but it is in squared units, not the original ones. To come back to the original units, take the <strong>square root</strong> of the variance. The result is the <strong>standard deviation</strong>.</li>
+</ol>
+<p>Conceptually, the standard deviation is the average of the deviations. Literally, it is not: it is the square root of the average squared deviation. It is a knockoff. And because it could not honestly be called the "average deviation", it was given a name of its own: the <strong>standard</strong> deviation, a name that has since become very standard indeed.</p>
+<p>An example makes the difference visible. For the scores 2, 4, 6, 8 and 15, the mean is 7 and the deviations are −5, −3, −1, +1 and +8.</p>
+<ul>
+<li>Mean absolute deviation: (5 + 3 + 1 + 1 + 8) / 5 = 18 / 5 = <strong>3.6</strong>.</li>
+<li>Variance: (25 + 9 + 1 + 1 + 64) / 5 = 100 / 5 = 20. Standard deviation: √20 ≈ <strong>4.47</strong>.</li>
+</ul>
+<p>The knockoff is close to the original, but not the same, and squaring makes it weigh the large deviation (+8) more heavily.</p></section>
+<section><h2>Where it breaks</h2><p>A knockoff is inferior to the original. The standard deviation is not: its mathematical properties make it the better tool for most of statistics, from the normal distribution to standard scores and regression. The original lost on usefulness, not authenticity.</p>
+<p>A knockoff imitates something that exists. Here the "original", the mean absolute deviation, also exists and is sometimes used, especially when outliers are a concern.</p>
+<p>Finally, the analogy explains the name and the idea, not the divisor. Samples often divide by n − 1 rather than n when estimating the population's variance; that is a separate story.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Why can't spread be measured by averaging the deviations directly?</li>
+<li>What is the mean absolute deviation?</li>
+<li>How is the variance computed?</li>
+<li>How is the standard deviation obtained from the variance?</li>
+<li>In what sense is the standard deviation a "knockoff"?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Because the deviations from the mean always sum to zero, so their average is always zero.</li>
+<li>The average of the deviations' absolute values: the average distance from the mean.</li>
+<li>Square each deviation, add the squares and average them.</li>
+<li>By taking the square root of the variance.</li>
+<li>It plays the role of the average deviation, but it is computed differently (through squares and a square root), so it is not literally that average.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=D4jteAWQ960">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../13/">← Variance is also an Average</a> <a class="next" href="../80/">Outlier is the Odd Month on a Household Budget →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part II. Describing Data.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

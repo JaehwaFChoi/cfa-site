@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Machine Metacognition — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Machine Metacognition">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/10/">Part X. Assessment Engineering and Learning</a> · Chapter 28. Data, analytics and machine metacognition</p>
+<h1>Machine Metacognition</h1>
+<p class="ep">EP-130</p>
+<section><h2>The image</h2><p>"Know yourself." The words were carved at the temple of Delphi in ancient Greece and are tied above all to Socrates, who held that wisdom begins with knowing what you do not know. A man who thinks he knows everything cannot learn; a man who knows where his knowledge ends can.</p>
+<p>Psychologists call this ability <strong>metacognition</strong>: thinking about one's own thinking, knowing what one knows and what one does not. Machines that are meant to help people learn need it too.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the person who knows himself = an intelligent learning system that knows the state of its own knowledge</li>
+<li>what I know = elements of the learner's profile the system has estimated well</li>
+<li>what I do not know = elements the system has little or uncertain information on</li>
+<li>knowing the difference = machine metacognition</li>
+<li>examining oneself again and again = recomputing what is known and unknown each time new data arrive</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>An intelligent learning system, of the kind learning analytics aims to build, should get smarter from data on its own. For a learner it must answer two questions:</p>
+<ol>
+<li><strong>What</strong> should the learner study now?</li>
+<li><strong>How</strong> should the learner study it?</li>
+</ol>
+<p>"What" means choosing. There are many things to learn and no single fixed sequence, so the system must choose among them and recommend. To choose well, it must know the learner's <strong>portfolio</strong> in detail: how the learner is doing in each area and each fine-grained skill.</p>
+<p>Here is the subtle point. It is not enough for the system to have estimates. It must also know <strong>how good its own estimates are</strong>. Suppose the system has much evidence on a learner's mathematics and can say with confidence how well the learner does. On science it has seen only two responses. A naive system treats both estimates alike. A metacognitive system knows: "I know this learner's mathematics; I do not know this learner's science." That knowledge changes the recommendation. It may be wiser to give a science task, not because science is weak, but because the system needs to find out.</p>
+<p>Break the portfolio into fine elements, say around a thousand, and the task becomes concrete. For each element, the system computes whether it knows or does not know the learner's standing. This is the machine's "know yourself", and it is the first step toward an intelligent system. It is not done once: every time new data come in, the calculation is repeated, so the machine's self-knowledge stays current.</p>
+<p>The second question, how to study, and the actual calculation methods of machine metacognition are separate topics.</p></section>
+<section><h2>Where it breaks</h2><p>Socrates' self-knowledge was reflective and moral: knowing one's ignorance as a matter of character. A machine's "knowing what it does not know" is a calculation, typically the uncertainty of an estimate such as a standard error (EP-083). It involves no reflection; calling it metacognition is itself an analogy.</p>
+<p>A person who knows his ignorance can decide to ask a question. A system knows its uncertainty only for the elements it was built to track; it cannot notice a skill that is missing from its model.</p>
+<p>Finally, uncertainty can be wrong. If the model's assumptions are wrong, a system can be confidently mistaken, the very fault Socrates warned against.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is metacognition in people?</li>
+<li>What two questions must an intelligent learning system answer for a learner?</li>
+<li>What does it mean for a machine to "know what it does not know"?</li>
+<li>How can knowing its own uncertainty change a system's recommendation?</li>
+<li>Why must the calculation be repeated?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Knowing what one knows and what one does not know; thinking about one's own thinking.</li>
+<li>What to study, and how to study it.</li>
+<li>For each element of the learner's profile, it knows whether its estimate is well supported or uncertain.</li>
+<li>It may choose a task in an area it knows little about, to gather information, rather than treating all estimates as equally sure.</li>
+<li>Because new data keep arriving and change what the system knows.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=ibrAia_P7eo">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../152/">← Learning Analytics Model is a Weather Forecast</a> <a class="next" href="../131/">CAFA is Machine Metacognition →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part X. Assessment Engineering and Learning.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

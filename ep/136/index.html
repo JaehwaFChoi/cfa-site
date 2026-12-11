@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Item Modeling is Thermostat — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Item Modeling is Thermostat">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/9/">Part IX. Automatic Item Generation</a> · Chapter 25. Item models</p>
+<h1>Item Modeling is Thermostat</h1>
+<p class="ep">EP-136</p>
+<section><h2>The image</h2><p>A <strong>thermometer</strong> tells you the temperature. A <strong>thermostat</strong> sets it. Both measure, but only one acts on what it measures: when the room drifts from the setting, the thermostat switches the heating or cooling on until the room comes back.</p>
+<p>A thermostat contains a thermometer; it has to know the temperature before it can regulate it. But no one would call a thermostat "just a thermometer". The difference is control.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the thermometer = traditional item analysis: difficulty found after the fact</li>
+<li>reading the thermometer = calibrating items from response data once they have been given</li>
+<li>the thermostat = item modeling: designing items so their difficulty is specified and predicted in advance</li>
+<li>the setting on the dial = the target difficulty of the items an item model will generate</li>
+<li>the thermostat still containing a thermometer = item modeling still needs response data to check and correct its predictions</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>In traditional item writing, an item is written, tried out, and then <strong>calibrated</strong>: response data from a pilot test tell us how difficult the item turned out to be. Item analysis reports the item's characteristics <strong>post hoc</strong>, after the fact. It is a thermometer. It tells us the temperature of each item, but it does not set it; if an item comes out too hard, the writer starts again.</p>
+<p>In automatic item generation (AIG), an <strong>item model</strong> is a computer program, usually written with logical expressions and equations, that includes one or more varying elements together with fixed elements. It is a computerized representation of an item's design. <strong>Item modeling</strong> is the psychometric activity of building such models so that the characteristics of the items they generate are easier to understand, specify and predict. In other words, item modeling tries to control difficulty while making items, the way a thermostat controls temperature.</p>
+<p>How can difficulty be controlled? By learning which features of an item model drive difficulty (the size of the numbers, the number of steps, the familiarity of the context) and building a <strong>predictive model</strong> of difficulty from those features. Once such a model exists, the difficulty of a newly generated item can be predicted before anyone answers it.</p>
+<p>The practical payoff is large. Pilot testing to establish item difficulty may need hundreds or thousands of test takers per form. If a predictive model is good, far fewer responses may be needed to confirm and adjust its predictions, perhaps a fraction of the usual sample. How far sample sizes can be reduced, and how precise the predictions can be, are questions for simulation and empirical studies.</p></section>
+<section><h2>Where it breaks</h2><p>A thermostat controls temperature almost exactly. Item modeling cannot control difficulty exactly. Like a regression slope, which never fits the data 100%, a difficulty model explains only part of the variation; instances of one model still differ (EP-115, EP-116). The thermostat holds the room near the setting; item modeling aims the items near it.</p>
+<p>A thermostat acts on a physical system that obeys simple laws. Item difficulty depends on people: on what they have been taught, on their language and on their test-wiseness. The same item model can be harder in one population than another, so the "setting" must be checked in each.</p>
+<p>Finally, a thermostat does not need the thermometer's history. Item modeling does: its predictions are only as good as the response data used to build and check them.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is the difference between a thermometer and a thermostat?</li>
+<li>In traditional item writing, when is an item's difficulty known?</li>
+<li>What is an item model?</li>
+<li>What does item modeling aim to do that traditional item analysis does not?</li>
+<li>Why can item modeling reduce pilot test sample sizes, and why not to zero?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>A thermometer measures temperature; a thermostat measures and regulates it.</li>
+<li>After the fact, from response data in calibration.</li>
+<li>A computer program with varying and fixed elements, representing an item's design, from which items are generated.</li>
+<li>Specify and predict item characteristics such as difficulty in advance, so they can be controlled while making items.</li>
+<li>A predictive model of difficulty supplies much of the information in advance; but predictions are never exact and must be checked with data.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=0unDS-CA_OY">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../116/">← Item Modeling is Multilevel Modeling</a> <a class="next" href="../134/">Difficulty Modeling is Home Ground Advantage →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part IX. Automatic Item Generation.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

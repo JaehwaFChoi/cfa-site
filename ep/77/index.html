@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Monte Carlo Method is &quot;Have You Tried It?&quot; — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Monte Carlo Method is &quot;Have You Tried It?&quot;">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/7/">Part VII. Bayesian Statistics</a> · Chapter 18. Bayesian inference</p>
+<h1>Monte Carlo Method is &quot;Have You Tried It?&quot;</h1>
+<p class="ep">EP-077</p>
+<section><h2>The image</h2><p>A famous story is told of a founder who built a business empire from nothing. When his managers came to him with careful explanations of why a project could not be done, he would answer with one short question: "Hey, have you tried it?" Do not argue it out on paper, he meant; go and try it, many times if needed, and see what happens.</p>
+<p>The <strong>Monte Carlo method</strong> is statistics asking the same question. When a problem is too hard to solve by formula, try it: simulate it thousands of times with random numbers, and see what comes out.</p></section>
+<section><h2>In Korea</h2><p>"이봐, 해봤어?" ("Hey, have you tried it?") is one of the best-known sayings in modern Korean business. It is widely attributed to Chung Ju-yung, the founder of Hyundai, and is quoted as the spirit of a generation that rebuilt the economy by doing what experts said could not be done. Korean readers hear in it boldness and trial by doing. English readers can think of "just try it and see".</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the founder's question = the Monte Carlo approach: try instead of deriving</li>
+<li>trying many times = drawing many random samples</li>
+<li>seeing what happens = summarizing the simulated results</li>
+<li>the careful explanation on paper = an analytic solution by formula, which may not exist</li>
+<li>climbing step by step toward an answer = gradient methods, which Monte Carlo is contrasted with</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Some quantities are hard or impossible to calculate exactly: the probability of a complex event, an area under a strange curve, the shape of a posterior distribution with many parameters. <strong>Monte Carlo methods</strong> estimate such quantities by repeated <strong>random sampling</strong>. Generate many random cases, compute the result for each, and summarize. As the number of trials grows, the summary approaches the true value.</p>
+<p>A simple example: to estimate the chance of getting at least one six in four rolls of a die, simulate four rolls a hundred thousand times and count. No formula is needed.</p>
+<p>It helps to contrast two ways of finding an answer:</p>
+<ul>
+<li><strong>Step-by-step optimization</strong>, such as <strong>gradient descent</strong>, moves from a starting point in the direction that improves the result most, one step at a time, like a climber feeling for the slope (EP-063). It finds a single best point.</li>
+<li><strong>Monte Carlo</strong> tries many points at random and looks at all of them. It describes a whole distribution, not just its peak.</li>
+</ul>
+<p>The method's history follows computing. Before computers, such calculations were done by hand and were painfully slow. In the 1940s, with the first electronic computers, scientists working on the atomic bomb used random simulation to study neutron behaviour that could not be solved by formula. The method was named after the Monte Carlo casino, for its reliance on chance.</p>
+<p>In Bayesian statistics, Monte Carlo is essential. The posterior distribution often cannot be written down (EP-072). <strong>Markov chain Monte Carlo</strong> (MCMC) draws random samples from it anyway, even when its cumulative distribution function is unknown, by building a chain of samples that settles into the posterior. Thousands of draws then give the posterior's mean, spread and intervals directly (EP-074, EP-075). Later refinements, such as Hamiltonian Monte Carlo, make the sampling more efficient.</p></section>
+<section><h2>Where it breaks</h2><p>"Have you tried it?" suggests that trying is enough. Monte Carlo results are approximations with their own error; too few trials, or a chain that has not settled, give confident but wrong answers. Trying must be checked.</p>
+<p>The founder's trials were real projects with real costs. Monte Carlo trials are cheap simulations, but they rest on a model: if the model is wrong, a million trials only repeat its mistake.</p>
+<p>Finally, the saying celebrates boldness. Good simulation is careful: seeds, convergence checks and diagnostics are part of the method.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What does the Monte Carlo method do?</li>
+<li>How does it differ from gradient descent?</li>
+<li>In what historical project was it first used at scale?</li>
+<li>Why is Monte Carlo essential in Bayesian statistics?</li>
+<li>Name one way Monte Carlo results can mislead.</li>
+</ol><details><summary>Answers</summary><ol>
+<li>It estimates hard-to-calculate quantities by repeated random sampling.</li>
+<li>Gradient descent steps toward a single best point; Monte Carlo samples many points and describes a whole distribution.</li>
+<li>The atomic bomb project of the 1940s.</li>
+<li>Because posteriors often cannot be written down, and MCMC can sample from them anyway.</li>
+<li>Too few trials, or a chain that has not converged, or a wrong model.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=zhRCwtOO3Fg">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../76/">← Markov Chain is &quot;Live Nice&quot;</a> <a class="next" href="../90/">Psychometrics is Psychometry →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VII. Bayesian Statistics.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

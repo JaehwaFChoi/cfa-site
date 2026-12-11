@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>T Score is &quot;How Many out of 100?&quot; — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="T Score is &quot;How Many out of 100?&quot;">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/2/">Part II. Describing Data</a> · Chapter 6. Relative position</p>
+<h1>T Score is &quot;How Many out of 100?&quot;</h1>
+<p class="ep">EP-144</p>
+<section><h2>The image</h2><p>When a child brings home a test, the first question many parents ask is: "How many out of 100?" A score out of 100 needs no explanation. Ninety is good, fifty is middling, and a child who brings home 100 on every subject has a story the family will tell for years.</p>
+<p>Now imagine the report card says the child scored −0.8. The parents stare at it. Below zero? Did she fail? What does a negative score even mean?</p>
+<p>The <strong>T score</strong> was made to turn the second kind of number into something that feels like the first.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>"how many out of 100" = a scale whose numbers look like familiar marks out of 100</li>
+<li>the confusing −0.8 = a z score, a standard score that is negative for everyone below average</li>
+<li>converting the report = rescaling the z score: multiply by 10, add 50</li>
+<li>50 out of 100 = exactly average</li>
+<li>an unusually high mark = a T score far above 50, which locates the student in the top few percent</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Raw scores are hard to compare. One test is out of 40, another out of 100, and a percentage correct says how much of a test a student answered, not how the student did relative to others. For relative interpretation, statistics uses <strong>standard scores</strong>.</p>
+<p>The basic standard score is the <strong>z score</strong>: the deviation from the mean divided by the standard deviation (EP-142, EP-143). A z score has a mean of 0 and a standard deviation of 1. It is precise, but it has two problems for everyday use: about half of all students get <strong>negative</strong> scores, and the numbers are small decimals. Parents reading a report card cannot make sense of them, and many teachers find them hard to explain.</p>
+<p>The <strong>T score</strong> fixes this with a simple linear change:</p>
+<p>T = 10 × z + 50</p>
+<p>So T scores have a mean of <strong>50</strong> and a standard deviation of <strong>10</strong>. A student at the mean gets 50. One standard deviation above is 60; one below is 40. The numbers now look like marks out of 100, and almost no one gets a negative score. In the United States, many standardized test results are reported this way, and important decisions rest on them.</p>
+<p>Reading T scores, with scores roughly normal:</p>
+<ul>
+<li><strong>50</strong>: average.</li>
+<li><strong>60</strong>: one standard deviation above; better than about 84% of the group.</li>
+<li><strong>70</strong>: two standard deviations above; about the top 2%.</li>
+<li><strong>80</strong>: three standard deviations above; about the top 0.13%, very outstanding.</li>
+<li>The same pattern holds below 50.</li>
+</ul>
+<p>Here is the surprise that the analogy exposes. A T score is not a mark out of 100. A student with a perfect raw score on an easy test may get a T score of only 70 or 80, because many others also did well. And a T score can, in principle, fall below 0 or exceed 100, though the chance is tiny. The T score borrows the look of "out of 100" while keeping the meaning of <strong>relative position</strong>.</p>
+<p>Computers do the calculation. The expert's job is to interpret T scores correctly and to explain them to students, parents and teachers.</p></section>
+<section><h2>Where it breaks</h2><p>"Out of 100" is absolute: 90 means 90% of the test was right. A T score of 90 means four standard deviations above the mean, an extremely rare position, not 90% correct. The familiar look invites exactly the misreading the scale was meant to avoid.</p>
+<p>The percent readings (top 2%, top 0.13%) hold only if scores are close to normally distributed. With skewed scores, a T score of 70 can mean a different percentile.</p>
+<p>And a T score is relative to its reference group. The same performance gives a different T score in a stronger or weaker group.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is the formula for the T score?</li>
+<li>What are the mean and standard deviation of T scores?</li>
+<li>Why are T scores easier to report than z scores?</li>
+<li>About what proportion of a normal group scores above T = 70?</li>
+<li>Why can a perfect raw score give a T score of only 80?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>T = 10z + 50.</li>
+<li>Mean 50, standard deviation 10.</li>
+<li>They have no negative values in practice and look like familiar marks out of 100.</li>
+<li>About 2%.</li>
+<li>Because T scores show position relative to the group; if many others also scored high, a perfect score is only a few standard deviations above the mean.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=wPd-nm4qTlM">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../16/">← Standard Score is Metrological Unification</a> <a class="next" href="../145/">Stanine Score is Combat Rations →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part II. Describing Data.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

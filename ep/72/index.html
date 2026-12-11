@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Posterior Distribution is Seasoning Kimchi Fried Rice — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Posterior Distribution is Seasoning Kimchi Fried Rice">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/7/">Part VII. Bayesian Statistics</a> · Chapter 18. Bayesian inference</p>
+<h1>Posterior Distribution is Seasoning Kimchi Fried Rice</h1>
+<p class="ep">EP-072</p>
+<section><h2>The image</h2><p>Kimchi fried rice is the simplest of dishes: kimchi, rice and a splash of soy sauce, stirred together in a hot pan. Yet anyone who cooks it often knows the hard part is the seasoning. How much soy sauce?</p>
+<p>If you fried plain rice alone, you would know how much soy sauce it needs. If you fried kimchi alone, you would know that too; kimchi is already salty and needs much less. But kimchi fried rice is neither. The right amount of soy sauce depends on the mix: lots of kimchi and a little rice pulls the seasoning toward what kimchi needs; lots of rice and a little kimchi pulls it toward what rice needs. A good cook tastes the mixture and adjusts.</p>
+<p>Bayesian statistics seasons its estimates in exactly this way.</p></section>
+<section><h2>In Korea</h2><p>Kimchi fried rice (김치볶음밥) is one of the most common home dishes in Korea, the thing a parent makes from leftover rice and well-fermented kimchi. Popular television cooks have taught a generation to make it, and every family argues about how much seasoning it needs. English readers who have never cooked it can picture any fried rice whose main ingredient is already salty.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the kimchi = the prior distribution: what we believed about the parameter before the data</li>
+<li>the rice = the data, summarized by the likelihood</li>
+<li>the soy sauce to be decided = the parameter to be estimated</li>
+<li>the mixed fried rice = the posterior distribution: belief after combining prior and data</li>
+<li>lots of kimchi = a strong prior, pulling the result toward prior belief</li>
+<li>lots of rice = a large amount of data, pulling the result toward what the data say</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>In traditional (frequentist) estimation, a parameter is estimated from the data alone, as if seasoning only the rice. In <strong>Bayesian</strong> estimation there are two ingredients:</p>
+<ul>
+<li>The <strong>prior distribution</strong>: what is believed about the parameter before seeing the data, for example from earlier studies or expert judgment.</li>
+<li>The <strong>likelihood</strong>: what the observed data say about each possible value of the parameter.</li>
+</ul>
+<p>Bayes' theorem mixes them. The result is the <strong>posterior distribution</strong>:</p>
+<p>posterior ∝ prior × likelihood</p>
+<p>The posterior is a whole distribution of plausible values, not a single number, and it is a compromise between the two ingredients. How much each one counts depends on how much there is of it:</p>
+<ul>
+<li>With <strong>little data</strong>, the likelihood is weak and the posterior stays close to the prior: lots of kimchi, little rice.</li>
+<li>With <strong>much data</strong>, the likelihood dominates and the posterior moves toward what the data say, almost regardless of the prior: lots of rice.</li>
+<li>A <strong>vague</strong> prior adds little flavour of its own, and the result is close to the data-only estimate.</li>
+</ul>
+<p>From the posterior, a single estimate can be taken: its peak (the MAP estimate, EP-074) or its mean (the EAP estimate, EP-075). Its spread shows how uncertain the estimate is.</p></section>
+<section><h2>Where it breaks</h2><p>Kimchi and rice can be weighed. Prior and likelihood have no common scale of "amount"; their relative influence comes from how concentrated each one is, which is not always easy to see.</p>
+<p>A cook adjusts by taste. In Bayesian analysis, nothing is adjusted after looking at the result; the prior must be chosen before the data are seen, or the analysis loses its honesty.</p>
+<p>Finally, real Bayesian mixing is often not a simple stir. With many parameters, the posterior cannot be written down and must be approximated by simulation (EP-077).</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What are the two ingredients of the posterior distribution?</li>
+<li>Write the relationship between prior, likelihood and posterior.</li>
+<li>What happens to the posterior when there is a lot of data?</li>
+<li>What happens when there is little data?</li>
+<li>Name two single estimates that can be taken from the posterior.</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The prior distribution and the likelihood of the data.</li>
+<li>Posterior is proportional to prior times likelihood.</li>
+<li>It moves toward what the data say; the prior matters little.</li>
+<li>It stays close to the prior.</li>
+<li>The posterior mode (MAP) and the posterior mean (EAP).</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=03SufsRx52Y">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../73/">← Prior Probability is the Amazons</a> <a class="next" href="../74/">MAP Estimate is Basic Statistics →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VII. Bayesian Statistics.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

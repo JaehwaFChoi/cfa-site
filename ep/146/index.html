@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Covariance is Also an Average — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Covariance is Also an Average">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/3/">Part III. Relationships</a> · Chapter 7. Covariance and correlation</p>
+<h1>Covariance is Also an Average</h1>
+<p class="ep">EP-146</p>
+<section><h2>The image</h2><p>Statistics, an earlier episode said, is a house made of averages (EP-001). Walk through the house and you keep finding the same thing in new rooms. The mean is an average of scores. The variance turned out to be an average too: an average of squared deviations (EP-013). Correlation is also an average (EP-019).</p>
+<p>This episode opens one more door in the same house. <strong>Covariance</strong>, which can sound forbidding, is also just an average. Once you see what is being averaged, it stops being mysterious.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the house made of averages = statistics, built from repeated averaging</li>
+<li>a new room = a new statistic: covariance</li>
+<li>the familiar furniture in it = the same operation as before: sum, then divide</li>
+<li>what is being averaged here = the products of two variables' deviations</li>
+<li>a room that connects two others = a statistic that relates two variables instead of describing one</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Covariance describes how two variables, X and Y, <strong>vary together</strong>. Do people with high X tend to have high Y? Then the variables covary positively. Do high X go with low Y? Then negatively.</p>
+<p>It is built in the same way as the variance, step by step, in a table with five columns:</p>
+<ol>
+<li>Column 1: the X scores.</li>
+<li>Column 2: the Y scores.</li>
+<li>Column 3: each X's <strong>deviation</strong> from the mean of X.</li>
+<li>Column 4: each Y's deviation from the mean of Y.</li>
+<li>Column 5: the <strong>product</strong> of the two deviations for each person, the <strong>cross-product</strong>.</li>
+</ol>
+<p>Then sum column 5 and <strong>average</strong> it. That average is the covariance.</p>
+<p>Why does this work? When a person is above average on both X and Y, both deviations are positive and the product is positive. When a person is below average on both, both are negative, and the product is again positive. Only when one is above and the other below is the product negative. So the average of the cross-products is large and positive when the variables move together, large and negative when they move in opposite directions, and near zero when there is no pattern.</p>
+<p>An example. Five people have X = 2, 4, 6, 8, 10 (mean 6) and Y = 1, 3, 2, 5, 4 (mean 3).</p>
+<table>
+<thead>
+<tr>
+<th>X</th>
+<th>Y</th>
+<th>X − 6</th>
+<th>Y − 3</th>
+<th>product</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>1</td>
+<td>−4</td>
+<td>−2</td>
+<td>8</td>
+</tr>
+<tr>
+<td>4</td>
+<td>3</td>
+<td>−2</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>6</td>
+<td>2</td>
+<td>0</td>
+<td>−1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>8</td>
+<td>5</td>
+<td>2</td>
+<td>2</td>
+<td>4</td>
+</tr>
+<tr>
+<td>10</td>
+<td>4</td>
+<td>4</td>
+<td>1</td>
+<td>4</td>
+</tr>
+</tbody>
+</table>
+<p>The products sum to 16. Averaged over the five people, the covariance is 16 / 5 = 3.2: positive, so X and Y tend to rise together. When estimating a population's covariance from a sample, the sum is usually divided by n − 1 instead, giving 16 / 4 = 4.</p>
+<p>Compare the variance: it is the average of each deviation multiplied by <strong>itself</strong>. Covariance is the average of a deviation multiplied by <strong>another variable's</strong> deviation. The variance is the covariance of a variable with itself.</p></section>
+<section><h2>Where it breaks</h2><p>The other averages in the house are easy to read: a mean of 6 is a score of 6. A covariance of 3.2 is in the units of X times the units of Y, and its size depends on those units. It shows direction but not strength. That is why it is standardized into the correlation (EP-020).</p>
+<p>An average describes a typical value. There is no "typical cross-product" in any useful sense; the covariance is a summary of agreement, not a value any person has.</p>
+<p>Finally, which average? Dividing by n or by n − 1 gives two different numbers, and both are called covariance. The house has two doors into this room.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What does covariance describe?</li>
+<li>What is averaged to get the covariance?</li>
+<li>Why is the cross-product positive when a person is below average on both variables?</li>
+<li>How is the variance related to the covariance?</li>
+<li>Why is covariance hard to interpret by its size alone?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>How two variables vary together.</li>
+<li>The products of the two variables' deviations from their means.</li>
+<li>Because both deviations are negative, and a negative times a negative is positive.</li>
+<li>The variance is the covariance of a variable with itself.</li>
+<li>Its size depends on the units of both variables; it shows direction, not strength.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=UF828gDwJ7c">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../18/">← Covariance is Four Kingdoms&#x27; War</a> <a class="next" href="../19/">Correlation is also an Average →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part III. Relationships.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

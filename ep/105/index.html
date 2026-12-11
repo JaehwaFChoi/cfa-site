@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>AIG is Prep Test Maker — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="AIG is Prep Test Maker">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/9/">Part IX. Automatic Item Generation</a> · Chapter 26. AIG in practice</p>
+<h1>AIG is Prep Test Maker</h1>
+<p class="ep">EP-105</p>
+<section><h2>The image</h2><p>Before a driving test, learners practise on quiet streets, then on the same kind of roads the examiner will use. A good practice route is like the real one, so the learner is not surprised on the day. But if a learner practised on the <em>exact</em> route, turn for turn, the test would show only that they memorized the route, not that they can drive.</p>
+<p>A good practice test sits in the same place: close enough to the real thing to prepare you, never so close that it gives the test away.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the practice route = a prep test or interim assessment</li>
+<li>the real driving test = the operational (real) test</li>
+<li>a route too unlike the real one = a prep test that does not prepare</li>
+<li>practising the exact route = a prep test with the real items: the real test is compromised</li>
+<li>a route of the same kind, different turns = items from the same item model, not the same items</li>
+<li>driving many practice routes = using generated items as practice</li>
+<li>what the instructor learns from practice drives = data from prep tests used to calibrate item models</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Students and teachers need <strong>prep tests</strong> and <strong>interim assessments</strong> for good reasons. Teachers use them to check progress and monitor teaching. Students need to become familiar with a test's format, time limits and accommodations; unfamiliarity alone can lower scores. In some places, providing practice materials is a legal or policy requirement.</p>
+<p>Making good prep tests is hard. A prep test too unlike the real test misleads; one too like it threatens security and makes real scores mean less. Writing new, comparable prep tests every year is slow and expensive. Retired items from past tests are often used instead, but they bring a dilemma: if past items might reappear, preparing with them gives an unfair edge; if they never reappear, the real test must keep needing new items.</p>
+<p><strong>Automatic item generation</strong> (AIG) resolves this. Items from the same item model (EP-100) are similar but not identical. A programme can release some instances of each model as practice material and keep others for the real test, so practice is genuinely like the real test without giving any real item away.</p>
+<p>There is a bonus. Responses to prep and interim tests are data. They can update the difficulty estimates of item models, especially new ones, so that real-test scores are estimated more accurately. Suppose a new model is predicted to have a mean proportion correct of 0.70, and 2,000 practice responses show 0.62: the model's difficulty is revised before it counts.</p>
+<p>All of this rests on a large, high-quality <strong>item model bank</strong>, built first. AIG is not a magic box; it needs investment. Once built, though, prep tests no longer have to be written anew each year, and money and effort can move from making tests to supporting learning.</p></section>
+<section><h2>Where it breaks</h2><p>A practice route of the same kind is nearly as good as the real route. Item instances from one model are similar, but some may be easier or harder (EP-101). If practice instances happen to be easier than real ones, students may feel more ready than they are.</p>
+<p>Driving practice is low stakes. As stakes rise, prep tests attract their own problems: tip-giving, a commercial prep-test business, and studying <em>from</em> the test instead of <em>for</em> the skill. AIG reduces the leaking of real items but does not remove these pressures.</p>
+<p>Finally, practice data are not real-test data. Students may try less hard, or use help, on a practice test, so calibration from practice needs care.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Give two reasons prep or interim tests are needed.</li>
+<li>Why is a prep test that uses the real items a problem?</li>
+<li>How does AIG let practice be like the real test without giving it away?</li>
+<li>A model is predicted at 0.75 correct; practice data show 0.68. What should happen?</li>
+<li>Name one limit of using practice data for calibration.</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Any two of: monitoring progress, familiarity with format and time, accommodations, policy requirements.</li>
+<li>The real test is compromised and its scores mean less.</li>
+<li>Release some instances of each item model for practice and keep others for the real test.</li>
+<li>The model's difficulty estimate should be revised toward the data.</li>
+<li>Students may behave differently on practice tests (less effort, outside help).</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=JXV5R_cZgCA">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=PPq4K3swiQU">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../104/">← Exam Leak in AIG promotes Learning</a> <a class="next" href="../118/">AIG is Relief Pitcher for Computer Adaptive Test →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part IX. Automatic Item Generation.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

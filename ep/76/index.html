@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Markov Chain is &quot;Live Nice&quot; — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Markov Chain is &quot;Live Nice&quot;">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/7/">Part VII. Bayesian Statistics</a> · Chapter 18. Bayesian inference</p>
+<h1>Markov Chain is &quot;Live Nice&quot;</h1>
+<p class="ep">EP-076</p>
+<section><h2>The image</h2><p>Many legal systems hold that a person cannot be tried twice for the same offence; many religions offer absolution, after which past wrongs are not counted again. In both, what has been settled is settled. The question from now on is only: what will you do next, starting from where you stand today? Live well from here, and the past is not asked again.</p></section>
+<section><h2>In Korea</h2><p>The Korean title borrows 착하게 살자, "live nice", a phrase that became a popular joke in Korea through films and comedy, where it appears as a slogan of characters who have turned over a new leaf. The recording ties it to 일사부재리, the legal principle that a settled case is not tried again. Readers of other languages can take the image as a "clean slate" or "fresh start".</p></section>
+<section><h2>Mapping</h2><ul>
+<li>a person's situation today = the current state of the process</li>
+<li>the next step in life = the next state</li>
+<li>"the past is not asked; only where you stand now matters" = the Markov property: the next state depends only on the current state</li>
+<li>the many paths that led to today = the history the chain forgets</li>
+<li>the odds of each next step from where you stand = transition probabilities</li>
+<li>living one day after another = the chain moving step by step</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A <strong>Markov chain</strong> is a process that moves from one state to another in steps. Its defining feature, the <strong>Markov property</strong>, is that the probability of the next state depends only on the current state, not on the sequence of states that came before.</p>
+<p>Take the weather, simplified to two states. If today is sunny, tomorrow is sunny with probability 0.8 and rainy with 0.2. If today is rainy, tomorrow is sunny with 0.4 and rainy with 0.6. These are the <strong>transition probabilities</strong>. To predict tomorrow, you need only today; whether last week was dry or wet does not enter.</p>
+<p>Two steps ahead is still easy. From a sunny day, the chance of sun the day after tomorrow is 0.8 × 0.8 + 0.2 × 0.4 = 0.72.</p>
+<p>Run the chain long enough and something remarkable happens: the proportion of time spent in each state settles down, whatever the starting state. Here it settles at two sunny days in three (0.4 ÷ (0.2 + 0.4) = 2/3). This long-run pattern is the <strong>stationary distribution</strong>.</p>
+<p>Why is this so useful? Tracking every past value of every variable would be far too costly. The Markov property reduces each step to a small, local calculation, which makes very complicated models computable. That is why Markov chains appear in fields from economics and finance to physics and language models.</p>
+<p>In statistics, the most important use is <strong>Markov chain Monte Carlo</strong> (MCMC). When a posterior distribution (EP-072) is too complicated to work out directly, we build a Markov chain whose stationary distribution <em>is</em> that posterior, run it for many steps, and use the values it visits as a sample. Monte Carlo methods (EP-077) supply the random draws; the Markov chain supplies the walk. This episode takes the first half of that name.</p></section>
+<section><h2>Where it breaks</h2><p>People are shaped by their history, and wise judges and confessors know it. A Markov chain is not; only its current state counts. The analogy holds only for the mathematics.</p>
+<p>Even in a Markov chain, the past is not erased: its effects are carried in the current state. A chain that reached today through a long rainy spell is just as likely to see sun tomorrow as one that got here after a dry month, but only because both are in the same state today. Many real processes are not Markov with their obvious states, because longer memory matters; they can sometimes be made Markov by putting more information into the state, such as today <em>and</em> yesterday.</p>
+<p>Finally, absolution is immediate. A Markov chain used for MCMC needs time to "forget" its starting point; the early steps are usually discarded (burn-in) before its values are treated as a sample from the stationary distribution.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is the Markov property?</li>
+<li>With the weather probabilities above, what is the chance of rain tomorrow if today is sunny?</li>
+<li>From a rainy day, what is the chance of sun two days later?</li>
+<li>What is a stationary distribution?</li>
+<li>How does MCMC use a Markov chain?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The next state depends only on the current state, not on earlier states.</li>
+<li>0.2.</li>
+<li>0.4 × 0.8 + 0.6 × 0.4 = 0.32 + 0.24 = 0.56.</li>
+<li>The long-run share of time the chain spends in each state, regardless of the starting state.</li>
+<li>It builds a chain whose stationary distribution is the target distribution and uses the values visited as a sample from it.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=soyoJqIbW-A">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../75/">← EAP Estimate is Return of the Mean</a> <a class="next" href="../77/">Monte Carlo Method is &quot;Have You Tried It?&quot; →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VII. Bayesian Statistics.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

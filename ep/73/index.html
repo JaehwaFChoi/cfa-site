@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Prior Probability is the Amazons — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Prior Probability is the Amazons">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/7/">Part VII. Bayesian Statistics</a> · Chapter 18. Bayesian inference</p>
+<h1>Prior Probability is the Amazons</h1>
+<p class="ep">EP-073</p>
+<section><h2>The image</h2><p>In Greek legend, the Amazons were a nation of women warriors, and their society was organized around the mother. Many real societies, past and present, are <strong>matrilineal</strong> too: a child's family and inheritance are traced through the mother, not the father. Who the mother is decides who the child is.</p>
+<p>Most of us learn statistics in a "patrilineal" way, where the data are the head of the family and everything is traced through them. Bayesian statistics turns the line around. It asks first who the mother is, the prior.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the mother = the prior distribution</li>
+<li>the father = the likelihood, from the data</li>
+<li>the child = the posterior distribution</li>
+<li>a matrilineal society = an analysis organized around the choice of prior</li>
+<li>a mother whose children are always of her family = a conjugate prior, which gives a posterior of the same family</li>
+<li>generations passing = sequential updating, where today's posterior becomes tomorrow's prior</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Introductory statistics courses centre on one traditional approach, in which parameters are estimated from the data alone. Seen from there, the <strong>prior</strong> looks like an extra, something added later to the "real" analysis. Bayesian statistics sees it the other way: the prior is the starting point, and the data update it.</p>
+<p>In the kimchi fried rice picture (EP-072), the data are the rice and the prior is the kimchi. A kimchi-centred view sees every kimchi dish, kimchi stew or kimchi fried rice, as a kimchi dish first. That is the matrilineal view of Bayesian analysis.</p>
+<p>Why does the choice of mother matter so much? Because mixing two distributions is hard, especially when there are many parameters. Usually the posterior cannot be written as a known formula. But for certain pairings it can. If the prior is chosen to match the likelihood, the posterior belongs to the <strong>same family as the prior</strong>, and its shape is known in advance. Such a prior is called a <strong>conjugate prior</strong>. Examples:</p>
+<ul>
+<li>a <strong>normal</strong> prior for a mean, with normal data, gives a normal posterior;</li>
+<li>a <strong>beta</strong> prior for a proportion, with binomial data (successes and failures), gives a beta posterior.</li>
+</ul>
+<p>Like children who always belong to the mother's family, the posterior keeps the prior's form. This makes analysis simple and fast.</p>
+<p>Where does a prior come from? From earlier studies, from experts, or from deliberately vague choices that let the data speak. A careful analyst tries several priors and checks how much the conclusions change, analysing each case in detail.</p>
+<p>Priors also make two things possible. Bayesian estimation can give a solution where other estimation fails, for example with very little data or extreme response patterns. And it supports <strong>sequential updating</strong>, used widely in machine learning: the posterior from past data becomes the prior for new data, and so on, generation after generation.</p></section>
+<section><h2>Where it breaks</h2><p>In a matrilineal society, the father still matters biologically as much as the mother. In Bayesian analysis, influence is not fixed at half and half: with enough data, the likelihood dominates and the prior's influence fades (EP-072).</p>
+<p>Lineage is a fact. A prior is a choice, and two analysts may choose different mothers. That is a strength (assumptions are made explicit) and a weakness (results can depend on them).</p>
+<p>Finally, conjugacy is convenient, not necessary. Modern Bayesian analysis often uses non-conjugate priors and simulation (EP-077).</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In the analogy, who are the mother, father and child?</li>
+<li>Why do traditional courses treat the prior as an add-on?</li>
+<li>What is a conjugate prior?</li>
+<li>Give one conjugate pair.</li>
+<li>What is sequential updating?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The prior, the likelihood and the posterior.</li>
+<li>Because they centre on estimation from the data alone.</li>
+<li>A prior that, combined with a given likelihood, gives a posterior in the same family as the prior.</li>
+<li>For example, a beta prior with binomial data gives a beta posterior; or a normal prior with normal data.</li>
+<li>Using the posterior from past data as the prior for new data, repeatedly.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=9oGfzHQDbJ0">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../71/">← Bayesian Inference is Finding the Father</a> <a class="next" href="../72/">Posterior Distribution is Seasoning Kimchi Fried Rice →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VII. Bayesian Statistics.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>
