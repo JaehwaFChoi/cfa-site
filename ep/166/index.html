@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Chi-Square Test is Checking a Bag of Candy Against Its Label — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Chi-Square Test is Checking a Bag of Candy Against Its Label">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 11. The common tests</p>
+<h1>Chi-Square Test is Checking a Bag of Candy Against Its Label</h1>
+<p class="ep">EP-166</p>
+<section><h2>The image</h2><p>A bag of coloured candies says on its label that the five colours come in equal shares. You open a bag of 200 and sort them into piles: more red than you expected, fewer green. Is the label wrong, or is this just how one bag can turn out?</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the label's equal shares = the null hypothesis</li>
+<li>the counts the label promises (40 of each colour) = the expected counts</li>
+<li>the piles you actually count = the observed counts in each category</li>
+<li>observed minus expected for each colour = the gap in each category</li>
+<li>squaring each gap, dividing by its expected count, and adding over colours = the chi-square statistic</li>
+<li>"just how one bag turns out" = sampling variation</li>
+<li>deciding the label is wrong = rejecting the null hypothesis</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The <strong>chi-square test</strong> compares counts in categories with the counts a hypothesis predicts. The version in this image is the <strong>goodness-of-fit</strong> test: does one set of counts fit a stated pattern?</p>
+<p>Start from the label. With 200 candies and five equal shares, you expect 40 of each colour. Now count. Suppose the bag holds</p>
+<table>
+<thead>
+<tr>
+<th>colour</th>
+<th>observed</th>
+<th>expected</th>
+<th>gap</th>
+<th>gap² / expected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>red</td>
+<td>52</td>
+<td>40</td>
+<td>+12</td>
+<td>3.600</td>
+</tr>
+<tr>
+<td>orange</td>
+<td>38</td>
+<td>40</td>
+<td>−2</td>
+<td>0.100</td>
+</tr>
+<tr>
+<td>yellow</td>
+<td>41</td>
+<td>40</td>
+<td>+1</td>
+<td>0.025</td>
+</tr>
+<tr>
+<td>green</td>
+<td>29</td>
+<td>40</td>
+<td>−11</td>
+<td>3.025</td>
+</tr>
+<tr>
+<td>blue</td>
+<td>40</td>
+<td>40</td>
+<td>0</td>
+<td>0.000</td>
+</tr>
+</tbody>
+</table>
+<p>The chi-square statistic is the sum of the last column:</p>
+<p>χ² = 3.600 + 0.100 + 0.025 + 3.025 + 0.000 = 6.75</p>
+<p>Squaring the gaps makes surplus and shortage count alike. Dividing by the expected count scales each gap: being 12 over on an expected 40 matters more than being 12 over on an expected 400.</p>
+<p>How big must χ² be before you blame the label? The answer depends on the <strong>degrees of freedom</strong>, here the number of colours minus one: 5 − 1 = 4. Once four colour counts and the total are known, the fifth count is fixed. For 4 degrees of freedom at the .05 level, the critical value is about 9.49. Our 6.75 is below it. Twelve extra reds and eleven missing greens look suspicious to the eye, but bags this size vary this much often enough. The label survives.</p></section>
+<section><h2>Where it breaks</h2><p>The test works with counts, not percentages. Suppose a giant bag of 2,000 candies showed exactly the same shares: 26 percent red, 14.5 percent green and so on. Every gap would be ten times larger, every expected count ten times larger, and χ² would be ten times larger: 67.5, far beyond 9.49. The same proportions that passed in a small bag fail in a large one. With enough data, small departures become significant, so a significant result should be followed by a look at how large the departures actually are.</p>
+<p>The test also needs enough candies in each colour. A common guide is an expected count of at least 5 in every category. With a tiny bag of 15 candies, the expected 3 per colour is too few, and the chi-square approximation is unreliable.</p>
+<p>Each candy must be counted once and independently. If the candies came stuck together in clumps of the same colour, the counts would swing more than the test assumes.</p>
+<p>And a significant result says only that the bag does not fit the label overall. It does not say which colour is off. For that, look at the gaps colour by colour.</p>
+<p>The same statistic also tests whether two categorical variables are related, such as day of the week and the dish ordered, using a table of counts. The logic is the same: expected counts from the null hypothesis, observed counts from the data, and the sum of scaled squared gaps.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In a bag of 300 candies with five equal shares, what is the expected count for each colour?</li>
+<li>Why are the gaps squared?</li>
+<li>What are the degrees of freedom for a label with six colours?</li>
+<li>A bag gives χ² = 11.2 for five colours. At the .05 level, what do you conclude?</li>
+<li>Does a significant result tell you which colour is off?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>60.</li>
+<li>So that surpluses and shortages do not cancel each other out.</li>
+<li>5.</li>
+<li>11.2 exceeds 9.49, so reject the null hypothesis: the bag does not fit the label.</li>
+<li>No; it says the overall fit is poor. Inspect the gaps for each colour.</li>
+</ol></details></section>
+<nav class="prevnext"><a href="../159/">← ANOVA is Tasting Three Branches of One Franchise</a> <a class="next" href="../45/">Regression Modeling is Salmon Run →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

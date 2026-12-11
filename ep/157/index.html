@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Median is the Middle Child — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Median is the Middle Child">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/2/">Part II. Describing Data</a> · Chapter 4. The centre</p>
+<h1>Median is the Middle Child</h1>
+<p class="ep">EP-157</p>
+<section><h2>The image</h2><p>Five siblings line up for a family photo, from the youngest to the eldest. The one standing in the third place, with two younger on one side and two older on the other, is the middle child. Years go by and the eldest grows much older than the rest, but when the family lines up again, the same sibling is still standing in the middle.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the siblings = the scores in a data set</li>
+<li>lining up by age = sorting the scores from lowest to highest</li>
+<li>the middle child = the median, the score with as many scores below it as above it</li>
+<li>the eldest growing much older = one extreme score, an outlier</li>
+<li>the middle child staying the same = the median's resistance to extreme scores</li>
+<li>the family's average age jumping when the eldest ages = the mean being pulled by an outlier</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The <strong>median</strong> is the middle score once the scores are put in order. Half of the scores are at or below it, and half are at or above it.</p>
+<p>To find it, sort the scores. With an odd number of scores, the median is the one in the middle position. With an even number, there are two middle scores, and the median is the point halfway between them.</p>
+<p>Take five siblings aged 6, 9, 12, 15 and 18. The median age is 12, and so is the mean, because the ages are evenly spread. Now replace 18 with 40. The median is still 12: the same sibling is in the middle. But the mean rises from 12 to 16.4, because the mean adds up every value and the eldest's extra years are now in the sum.</p>
+<p>This is why the median is called <strong>resistant</strong>. A single extreme score can move the mean a long way but barely moves the median. When a distribution is skewed, with a long tail on one side, the mean is pulled toward the tail and the median stays with the bulk of the scores. Household incomes and house prices are often reported as medians for this reason: a few very large values would make the mean describe almost nobody.</p>
+<p>The mean is not worse; it answers a different question. The mean uses every score's size, so it is the right choice when the total matters, such as total cost shared equally. The median uses only the order, so it is the better summary of a typical case when extremes are present. Reporting both, and noticing when they differ, says something about the shape of the data.</p></section>
+<section><h2>Where it breaks</h2><p>With an even number of siblings there is no single middle child. The median is then the halfway point between the two middle ones, a value that may belong to nobody: for siblings aged 4, 6, 9, 12, 15 and 18, the median age is 10.5.</p>
+<p>The middle child also stays exactly the same only when the change happens at one end. If a younger sibling became older than the middle one, the order would change and so would the median. The median is resistant, not fixed: enough changes near the middle will move it.</p>
+<p>Finally, the middle child tells us nothing about how far apart the siblings are. Two families can share the same middle age, one with siblings a year apart and one with siblings decades apart. The median describes the center only; spread needs its own measure, such as the interquartile range.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What are the two steps for finding a median?</li>
+<li>Scores: 3, 7, 8, 10, 52. What are the median and the mean?</li>
+<li>Why do reports of household income often use the median?</li>
+<li>Scores: 2, 4, 6, 8. What is the median?</li>
+<li>Can changing one score ever change the median? When?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Sort the scores; take the middle one (or the halfway point of the two middle ones).</li>
+<li>Median 8; mean 16.</li>
+<li>A few very large incomes pull the mean up, so the median better describes a typical household.</li>
+<li>5, halfway between 4 and 6.</li>
+<li>Yes, when the change moves a score across the middle of the order.</li>
+</ol></details></section>
+<nav class="prevnext"><a href="../17/">← Normal Distribution is $29.99</a> <a class="next" href="../10/">Quartile is 25 Cents →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part II. Describing Data.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

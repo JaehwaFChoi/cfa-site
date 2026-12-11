@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Independent-Samples t-Test is a Blind Taste Test with Two Panels — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Independent-Samples t-Test is a Blind Taste Test with Two Panels">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 11. The common tests</p>
+<h1>Independent-Samples t-Test is a Blind Taste Test with Two Panels</h1>
+<p class="ep">EP-165</p>
+<section><h2>The image</h2><p>A café wants to know which of two coffee blends its customers like more. It invites forty people, and a coin toss decides who tastes which blend: twenty taste blend A, twenty taste blend B, and nobody tastes both. The cups are unmarked. Each person rates the coffee from 1 to 10. Then the café compares the two panels' average ratings and asks whether the gap is real or just the luck of who ended up in which panel.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the two panels = two independent groups</li>
+<li>each taster's rating = one observation</li>
+<li>nobody tasting both blends = independent samples (no person appears in both groups)</li>
+<li>the coin deciding the panel = random assignment</li>
+<li>the panels' average ratings = the two group means</li>
+<li>how much ratings differ inside a panel = within-group variability, the noise</li>
+<li>"is the gap bigger than the noise would produce?" = the t statistic</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The <strong>independent-samples t-test</strong> asks whether two separate groups differ in their means by more than chance would explain.</p>
+<p>Some people love every coffee and some find every coffee bitter. Within each panel, ratings scatter. Because each panel is a different set of people, part of any gap between the panel means comes from who happened to be in each panel. The test measures the gap against that noise:</p>
+<p>t = (mean A − mean B) / standard error of the difference</p>
+<p>The standard error grows when ratings scatter widely within the panels and shrinks when the panels are larger. With equal panel sizes it can be computed as</p>
+<p>SE = √(s_A² / n_A + s_B² / n_B)</p>
+<p>Suppose panel A averages 7.2 with a standard deviation of 1.5, and panel B averages 6.1 with a standard deviation of 1.6, twenty tasters in each. Then</p>
+<p>SE = √(1.5²/20 + 1.6²/20) = √(0.1125 + 0.128) ≈ 0.49
+t ≈ 1.1 / 0.49 ≈ 2.24</p>
+<p>The degrees of freedom are 20 + 20 − 2 = 38. At the .05 level, two-tailed, the critical value is about 2.02. Because 2.24 is larger, the café rejects the null hypothesis that the two blends are liked equally on average.</p>
+<p>The coin toss matters as much as the arithmetic. Because chance, not the café, decided who tasted what, the two panels should be alike on average before tasting, in their taste for coffee and everything else. So a difference in ratings can be credited to the blends.</p></section>
+<section><h2>Where it breaks</h2><p>If every person had tasted both blends, the right test would be different. The <strong>paired-samples t-test</strong> (EP-036) compares each person with themselves, so a person's general fondness for coffee cancels out. With separate panels, those differences between people stay in the noise. That is why, for the same number of tasters, a paired design often detects a difference that two panels miss. Two panels are still the right choice when tasting one blend would spoil the other, or when nobody can be measured twice.</p>
+<p>Ratings from 1 to 10 are ordinal at heart: the step from 3 to 4 may not feel the same as the step from 8 to 9. Treating them as interval scores, as the t-test does, is an assumption worth stating.</p>
+<p>The test also assumes the two groups have roughly similar spread. When they do not, especially with unequal group sizes, the Welch version of the test, which does not pool the variances, is safer.</p>
+<p>And a blind cup removes only one bias. If panel A tasted in the morning and panel B in the afternoon, the time of day travels with the blend. A significant t says the means differ; it does not say how big the difference is in practical terms. That needs an effect size (EP-038).</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Why is this design "independent" samples?</li>
+<li>What does the denominator of the t statistic measure?</li>
+<li>If each panel had 80 tasters with the same means and standard deviations, would t be larger or smaller?</li>
+<li>When should the café use the paired-samples t-test instead?</li>
+<li>What does the coin toss protect against?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>No taster is in both panels; each rating comes from a different person.</li>
+<li>The standard error of the difference between the means: how much the gap would vary from chance alone.</li>
+<li>Larger; the standard error shrinks as the panels grow (it halves when each panel is four times as large).</li>
+<li>When every taster rates both blends.</li>
+<li>Panels that differ before tasting because of who chose, or was chosen, for each blend.</li>
+</ol></details></section>
+<nav class="prevnext"><a href="../36/">← Paired Sample t-Test is Before and After Comparison</a> <a class="next" href="../159/">ANOVA is Tasting Three Branches of One Franchise →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

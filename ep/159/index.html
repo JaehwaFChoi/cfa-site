@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>ANOVA is Tasting Three Branches of One Franchise — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="ANOVA is Tasting Three Branches of One Franchise">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. Statistical Inference</a> · Chapter 11. The common tests</p>
+<h1>ANOVA is Tasting Three Branches of One Franchise</h1>
+<p class="ep">EP-159</p>
+<section><h2>The image</h2><p>A fried-chicken franchise has three branches in town, and friends argue about whether they really taste different. One branch seems saltier, another crispier. But even a single branch is not the same every night: one order is perfect, the next a little dry. To settle the argument fairly, you would order several times from each branch and ask whether the differences <em>between</em> branches are larger than the ordinary ups and downs <em>within</em> each branch.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the three branches = three groups (for example, three teaching methods)</li>
+<li>each order = one observation</li>
+<li>each branch's average taste = a group mean</li>
+<li>differences among the branch averages = between-group variation</li>
+<li>order-to-order differences within one branch = within-group variation, the background noise</li>
+<li>"the branches differ by more than the nightly wobble" = a large <em>F</em> ratio</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Analysis of variance (ANOVA)</strong> asks whether the means of three or more groups differ by more than chance would explain. A typical question: students taught by three different methods take the same test; do the methods lead to different average scores?</p>
+<p>The name sounds odd, since the question is about means. The answer is found by comparing two kinds of variation.</p>
+<ul>
+<li><strong>Between-group variation</strong>: how far the group means are from the overall mean. If the methods make a difference, the group means spread apart.</li>
+<li><strong>Within-group variation</strong>: how far individual scores are from their own group's mean. This is the natural spread among students who were taught the same way, and it exists whether or not the methods matter.</li>
+</ul>
+<p>ANOVA turns each into a variance-like average (a <em>mean square</em>) and divides one by the other:</p>
+<p><em>F</em> = between-group mean square ÷ within-group mean square</p>
+<p>If the methods make no difference, the group means differ only by chance, and <em>F</em> tends to be near 1. If the methods do differ, the between-group variation grows and <em>F</em> becomes large. How large is large enough depends on the number of groups and the number of observations, and the <em>F</em> distribution gives the probability of seeing an <em>F</em> at least that large when the true means are equal.</p>
+<p>Why not simply run <em>t</em> tests on every pair of groups? With three groups there are three pairs, with five groups ten. Each test carries its own chance of a false alarm, and the chances add up. ANOVA asks one question first: is there any difference at all among the means?</p>
+<p>Back at the franchise: suppose the three branches average 7.1, 7.3 and 7.2 on a ten-point taste scale, but single orders from the same branch range from 5 to 9. Nobody could claim the branches differ. Suppose instead they average 5.5, 7.5 and 8.5, and orders from each branch stay within half a point of their branch's average. Now the case is clear. ANOVA puts that judgment into one number.</p></section>
+<section><h2>Where it breaks</h2><p>A significant <em>F</em> says that at least one branch differs, not which one. To find out where the differences lie, further <strong>post hoc comparisons</strong> are needed, with adjustments for testing several pairs.</p>
+<p>ANOVA also assumes that each group varies about as much as the others, that observations are independent, and that scores within each group are roughly normal. A branch that is wildly inconsistent breaks the first assumption.</p>
+<p>Finally, tasting tells us only that the branches differ, not why. In research the same is true: if the groups were not formed by random assignment, a large <em>F</em> may reflect who was in each group rather than what was done to them.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What question does a one-way ANOVA answer?</li>
+<li>What two kinds of variation does ANOVA compare?</li>
+<li>If the group means are truly equal, about what value should <em>F</em> take?</li>
+<li>Why not run a <em>t</em> test on every pair of groups instead?</li>
+<li>A one-way ANOVA gives a significant <em>F</em>. What do you still not know?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Whether the means of three or more groups differ by more than chance would explain.</li>
+<li>Variation between group means and variation within groups.</li>
+<li>About 1.</li>
+<li>Many tests raise the overall chance of a false alarm.</li>
+<li>Which groups differ from which; that needs post hoc comparisons.</li>
+</ol></details></section>
+<nav class="prevnext"><a href="../165/">← Independent-Samples t-Test is a Blind Taste Test with Two Panels</a> <a class="next" href="../166/">Chi-Square Test is Checking a Bag of Candy Against Its Label →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part V. Statistical Inference.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>
