@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Confounding Variable is the Tutor Who Came with the New Textbook — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Confounding Variable is the Tutor Who Came with the New Textbook">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/4/">Part IV. Research Design</a> · Chapter 8. Sampling, assignment and control</p>
+<h1>Confounding Variable is the Tutor Who Came with the New Textbook</h1>
+<p class="ep">EP-170</p>
+<section><h2>The image</h2><p>A school adopts a new mathematics textbook. The same year, it also hires after-school tutors. At the end of the year the average mathematics score is up, from 68 to 76. At the board meeting, the principal credits the new textbook. A teacher at the back raises a hand: "The tutors came the same year. How do we know it was the book?"</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the new textbook = the independent variable of interest</li>
+<li>the mathematics scores = the outcome (dependent variable)</li>
+<li>the tutors who arrived the same year = the confounding variable</li>
+<li>the tutors arriving with the textbook = the confounder is tied to the independent variable</li>
+<li>the tutors also raising scores = the confounder affects the outcome</li>
+<li>being unable to say which one did it = the two effects are confounded</li>
+<li>the teacher's question = the habit of asking "what else changed?"</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A <strong>confounding variable</strong> is a third variable that is related to the independent variable and also affects the outcome. Because it travels with the independent variable, its effect gets mixed into the apparent effect of the variable you care about. The two are <strong>confounded</strong>: from these data alone, they cannot be pulled apart.</p>
+<p>Both conditions matter. The tutors confound the textbook's effect because they arrived <em>with</em> the textbook and because they <em>also</em> raise scores. A new cafeteria menu that arrived the same year but has nothing to do with mathematics scores would not confound anything. And tutors who had been at the school for ten years, before and after the book, would not confound the comparison either, because they did not change with the book.</p>
+<p>The eight-point gain might be all textbook, all tutors, or any mix. Different designs untangle it in different ways.</p>
+<p><strong>Statistical control.</strong> Suppose some classes used the new book without tutors and others had both. If the book-only classes rose 2 points and the classes with both rose 9, the comparison suggests the tutors carried most of the gain. Statistical control, for example adding tutoring as a predictor in a regression, works this way: it compares like with like on the confounder.</p>
+<p><strong>Random assignment.</strong> Better still, the school could assign the new textbook to classes by lot, with tutors available to all or none. Then the tutors could not travel with the book, and neither could anything else (EP-168). This is the only design that protects against confounders nobody thought of.</p></section>
+<section><h2>Where it breaks</h2><p>In this story the confounder is easy to see: the tutors were hired in a board meeting. In real studies the confounder is often invisible. Families who choose a school with a new programme may differ in ways no one recorded. You cannot adjust for a variable you did not measure.</p>
+<p>Statistical control also works only as well as the confounder is measured. "Had a tutor: yes or no" misses how many hours and how good the tutor was. A crudely measured confounder leaves some of its effect behind in the comparison.</p>
+<p>And not every other cause of the outcome is a confounder. A student's sleep affects scores, but if sleep did not change with the textbook, it adds noise, not confounding. The test is always the two-part one: tied to the independent variable, and affecting the outcome.</p>
+<p>Finally, controlling for the wrong variable can create trouble. If the new textbook works partly <em>by</em> making students more willing to attend tutoring, then tutoring attendance is part of the book's effect, a <strong>mediator</strong>, not a confounder. Controlling for it would hide some of the book's real effect.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What two conditions make a variable a confounder?</li>
+<li>The school also repainted its gym that year. Is the paint a confounder for the mathematics result?</li>
+<li>Why does random assignment protect against unknown confounders while statistical control does not?</li>
+<li>A study finds that students who eat breakfast score higher. Name a possible confounder.</li>
+<li>If the textbook works by getting students to attend tutoring, should tutoring be controlled for when estimating the book's total effect?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>It is related to the independent variable, and it affects the outcome.</li>
+<li>Probably not; it changed at the same time but is unlikely to affect mathematics scores.</li>
+<li>Chance decides who gets the treatment, so no variable, known or unknown, can travel with it; statistical control adjusts only for what was measured.</li>
+<li>Family income or home routines, which can affect both breakfast and scores (other answers are possible).</li>
+<li>No; tutoring would then be a mediator, part of the book's effect.</li>
+</ol></details></section>
+<nav class="prevnext"><a href="../41/">← Quasi-Experiment is Collusion with Kidnapper</a> <a class="next" href="../172/">Internal and External Validity is a Car Tested on the Track and on the Road →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part IV. Research Design.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

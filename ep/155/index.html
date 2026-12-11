@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Parameter and Statistic is the Election Result and the Exit Poll — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Parameter and Statistic is the Election Result and the Exit Poll">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/1/">Part I. Foundations: Why Statistics, and What We Measure</a> · Chapter 1. The big picture</p>
+<h1>Parameter and Statistic is the Election Result and the Exit Poll</h1>
+<p class="ep">EP-155</p>
+<section><h2>The image</h2><p>On election night, the polls close at eight. A minute later, a news channel shows an exit poll: Candidate A, 52 percent. Hours later, after every ballot is counted, the official result comes in: Candidate A, 50.4 percent. The exit poll was an estimate made from a few thousand voters. The official count was the real number for everyone who voted.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>everyone who voted = the population</li>
+<li>the voters interviewed leaving the polling place = the sample</li>
+<li>the official vote share = the parameter: one fixed value, unknown until counted</li>
+<li>the exit-poll share = the statistic: computed from the sample, different with every sample</li>
+<li>the gap between 52 and 50.4 = estimation error</li>
+<li>a second exit poll by another channel giving 51 percent = another sample, another statistic, the same parameter</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A <strong>parameter</strong> is a number that describes a population: the proportion of all voters who chose A, the mean reading score of all fifth graders in a state, the correlation between two traits in everyone. It is fixed. It does not change because we look at it, but we usually do not know it.</p>
+<p>A <strong>statistic</strong> is a number computed from a sample: the proportion in the exit poll, the mean score of the 400 students tested, the correlation in our data. It is known as soon as the data are in, but it changes from sample to sample.</p>
+<p>Most of statistics lives in the space between the two. We compute a statistic because we want the parameter, and we ask how far the statistic is likely to be from it. That is why results are given with a margin: "52 percent, plus or minus 2 points" says that the parameter is probably within a band around the statistic.</p>
+<p>A habit of notation helps keep them apart. Parameters are usually written with Greek letters: μ (mu) for a population mean, σ (sigma) for a population standard deviation, ρ (rho) for a population correlation. Statistics are written with Latin letters: x̄ for a sample mean, <em>s</em> for a sample standard deviation, <em>r</em> for a sample correlation. When a formula mixes the two, it is usually saying how a statistic relates to the parameter it estimates.</p>
+<p>A good statistic is one that lands near the parameter on average and does not wobble too much from sample to sample. The sample mean is such a statistic for the population mean, which is one reason it is used so widely.</p></section>
+<section><h2>Where it breaks</h2><p>Election night is the rare case where the parameter is revealed. In research it almost never is; there is no official count of every student's true ability. The statistic, with its margin, is all we ever see.</p>
+<p>Exit polls also go wrong for reasons that have nothing to do with chance: some voters refuse to answer, some answer untruthfully, some vote early by mail and never pass the pollster. These are biases, and the margin of error does not cover them. The margin describes only the random wobble of sampling.</p>
+<p>Finally, a vote share is a simple proportion. Many parameters, such as a population's variance or a regression slope, are not things that could ever be counted; they exist only as properties of a model of the population.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Which is fixed and usually unknown: a parameter or a statistic?</li>
+<li>A study tests 300 students and finds a mean score of 71. Is 71 a parameter or a statistic?</li>
+<li>Why do two exit polls of the same election give different numbers?</li>
+<li>What does a margin of error describe, and what does it not describe?</li>
+<li>Which symbol usually stands for a population mean, and which for a sample mean?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>A parameter.</li>
+<li>A statistic, because it comes from a sample.</li>
+<li>Each interviews a different sample of voters.</li>
+<li>It describes random sampling variation; it does not cover bias such as refusals or untruthful answers.</li>
+<li>μ for the population mean; x̄ for the sample mean.</li>
+</ol></details></section>
+<nav class="prevnext"><a href="../154/">← Population and Sample is a Spoonful of Kimchi Jjigae</a> <a class="next" href="../158/">Probability is the 70% Chance of Rain →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part I. Foundations: Why Statistics, and What We Measure.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

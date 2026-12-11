@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Residual is the Gap Between the Navigation App&#x27;s Arrival Time and Yours — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Residual is the Gap Between the Navigation App&#x27;s Arrival Time and Yours">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 12. Simple regression</p>
+<h1>Residual is the Gap Between the Navigation App&#x27;s Arrival Time and Yours</h1>
+<p class="ep">EP-167</p>
+<section><h2>The image</h2><p>A navigation app predicts that you will arrive at 6:40. You arrive at 6:47. The app built its prediction from the distance, the speed limits and the usual traffic at that hour, but your trip had a slow truck ahead and a long red light. Over many trips you keep a little record: some days early, some days late. One day you notice something odd in it. On Fridays you are almost always late.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the app's predicted arrival = the predicted value from the model</li>
+<li>your actual arrival = the observed value</li>
+<li>actual minus predicted (7 minutes late) = the residual</li>
+<li>distance, speed limits and usual traffic = the predictors the model uses</li>
+<li>the slow truck and the red light = what the model leaves out</li>
+<li>your record of early and late arrivals = the set of residuals, to be checked for patterns</li>
+<li>always being late on Fridays = a pattern in the residuals: a sign that the model is missing something</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A <strong>residual</strong> is the part of an observation that the model did not predict:</p>
+<p>residual = observed value − predicted value</p>
+<p>If the app says 6:40 and you arrive at 6:47, the residual is +7 minutes. Arriving at 6:36 would give −4 minutes. A positive residual means the outcome was higher than predicted; a negative one means it was lower.</p>
+<p>In regression, every case has a residual. Draw a regression line through a scatter of points, and each point's residual is its vertical distance from the line: how far above or below the line the point sits, in the units of the outcome. The least-squares line is the line that makes the sum of the squared residuals as small as possible.</p>
+<p>Residuals do two jobs.</p>
+<p>First, they measure <strong>fit</strong>. If the residuals are small, the model's predictions are close; if they are large, the predictions are rough. The spread of the residuals, summarised as the standard error of the estimate, tells you how far off a typical prediction is.</p>
+<p>Second, and less obviously, they are a <strong>diagnostic</strong>. A good model leaves residuals that look like noise: scattered above and below zero with no pattern. Your Friday record breaks that rule. Suppose your last five Friday trips had residuals of +7, +4, +6, +5 and +3 minutes. Their average is +5. Bad luck would not be late every single Friday. Something systematic is going on, perhaps Friday traffic is heavier than the app's "usual traffic", and the model is missing it. The fix is to improve the model (add a day-of-week predictor), not to blame the trips.</p>
+<p>The same reasoning works on a regression of reading scores on hours of study. If the residuals are mostly positive for one school and mostly negative for another, the model is leaving out something about schools.</p></section>
+<section><h2>Where it breaks</h2><p>For a least-squares line fitted to the data, the residuals always add up to exactly zero: the line sits in the middle of the cloud, so the points above it balance the points below. An app's errors need not do this. If the app is badly calibrated, you might be late on average every day of the week. In regression, a constant bias of that kind is absorbed into the intercept.</p>
+<p>A residual is measured straight up and down, along the outcome's axis, not as the shortest distance to the line. That is because the model predicts the outcome from the predictor, and the miss is a miss in the outcome.</p>
+<p>The app also predicts trips it did not learn from. A regression line is fitted to the very points whose residuals we then inspect. Because the line has already bent toward those points, residuals tend to be slightly smaller than the errors the model would make on new cases.</p>
+<p>And a residual is not the same as an error in the sense of a mistake. A large residual may mark an unusual but perfectly accurate case: a trip with a detour, a student who studied little and scored very high. Such cases are worth a look, not deletion.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>The app predicts 7:15 and you arrive at 7:09. What is the residual?</li>
+<li>What does a positive residual mean?</li>
+<li>For a least-squares regression line, what is the sum of the residuals?</li>
+<li>Your residuals are mostly positive in winter and mostly negative in summer. What does that suggest?</li>
+<li>Should a case with a large residual be removed from the data?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>−6 minutes (6 minutes early).</li>
+<li>The observed value was higher than predicted.</li>
+<li>Zero.</li>
+<li>The model is missing something related to season; it needs another predictor.</li>
+<li>Not automatically; check it first. It may be a real and informative case.</li>
+</ol></details></section>
+<nav class="prevnext"><a href="../47/">← Least Square Method is Strategy for Reducing Tax</a> <a class="next" href="../49/">Explained Variance is Proportion of Pizza Eaten →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>
