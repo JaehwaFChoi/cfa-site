@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>MAP Estimate is Basic Statistics — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="MAP Estimate is Basic Statistics">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/7/">Part VII. Bayesian Statistics</a> · Chapter 18. Bayesian inference</p>
+<h1>MAP Estimate is Basic Statistics</h1>
+<p class="ep">EP-074</p>
+<section><h2>The image</h2><p>Back at the stove with kimchi fried rice (EP-072). The cook tastes, adds soy sauce, tastes again. Somewhere there is a seasoning at which the dish tastes best: not too bland, not too salty. Find that point, and you have your answer.</p>
+<p>In the first weeks of statistics, every student learns three measures of centre: the mean, the median and the <strong>mode</strong>, the most frequent value, the peak of the distribution. The mode can seem the least important of the three. In Bayesian statistics it comes back as the best-tasting point of the posterior, and it gets a grand name: the <strong>MAP estimate</strong>.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the range of possible seasonings = the possible values of the parameter</li>
+<li>how good each seasoning tastes = the height of the posterior distribution at each value</li>
+<li>the best-tasting seasoning = the peak of the posterior: its mode</li>
+<li>the mode from basic statistics = the MAP (maximum a posteriori) estimate</li>
+<li>finding the peak by tasting = finding the maximum of the posterior</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Bayesian analysis produces a <strong>posterior distribution</strong>: a whole distribution of plausible values for a parameter (EP-072). To report a single estimate, we need one point from it. Basic statistics already offers three:</p>
+<ul>
+<li>the <strong>mode</strong>: the highest point of the posterior. This is the <strong>MAP estimate</strong>, for "maximum a posteriori".</li>
+<li>the <strong>mean</strong> of the posterior: the <strong>EAP estimate</strong>, "expected a posteriori" (EP-075).</li>
+<li>the <strong>median</strong> of the posterior.</li>
+</ul>
+<p>For a <strong>symmetric, single-peaked</strong> posterior, such as a normal one, the three coincide: mean = median = mode. Then the choice does not matter. For a skewed posterior they differ, and the choice matters (EP-008).</p>
+<p>The MAP estimate has a close link to the method many learn first. If the prior is flat, giving every value equal weight, the posterior has the same shape as the likelihood, and its peak is exactly the <strong>maximum likelihood estimate</strong> (EP-063). So MAP can be seen as maximum likelihood with a prior added. With an informative prior, MAP is pulled toward the prior.</p>
+<p>In practice, finding the maximum can be harder than it sounds. Like a climber searching for the summit in fog (EP-063), an algorithm can get stuck on a lower peak or fail when the posterior is flat or oddly shaped. When the posterior is approximated by simulation (EP-077), the mode of thousands of simulated values is hard to pin down, while their mean is easy: just average them. For these reasons many applications, including much of item response theory, report the <strong>posterior mean</strong> (EAP) instead of MAP.</p>
+<p>This is why basic statistics matters: the humble mode, mean and median of the first chapters are exactly the tools used to summarize a posterior.</p></section>
+<section><h2>Where it breaks</h2><p>Seasoning has one best point for a given cook. A posterior can have more than one peak, and then "the" mode is ambiguous, and a single estimate may misrepresent it.</p>
+<p>Taste is subjective. The posterior is not: given a prior and data, it is determined, and so is its mode. The subjectivity sits in the choice of prior, not in finding the peak.</p>
+<p>Finally, the best-tasting point says nothing about how sure we are. The MAP estimate alone hides the posterior's spread; an honest report gives an interval as well (EP-024).</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is the MAP estimate?</li>
+<li>What is the EAP estimate?</li>
+<li>When do MAP, EAP and the posterior median coincide?</li>
+<li>How is MAP related to maximum likelihood estimation?</li>
+<li>Why is EAP often used instead of MAP in practice?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The mode of the posterior distribution: its highest point.</li>
+<li>The mean of the posterior distribution.</li>
+<li>When the posterior is symmetric and single-peaked.</li>
+<li>With a flat prior, MAP equals the maximum likelihood estimate.</li>
+<li>The maximum can be hard to find, especially from simulated posteriors, while the mean is easy to compute.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=2EkgSDO1TvE">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../72/">← Posterior Distribution is Seasoning Kimchi Fried Rice</a> <a class="next" href="../75/">EAP Estimate is Return of the Mean →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VII. Bayesian Statistics.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

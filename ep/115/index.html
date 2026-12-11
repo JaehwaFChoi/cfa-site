@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Isomorphism is a Daughter Who Takes After Her Father — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Isomorphism is a Daughter Who Takes After Her Father">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/9/">Part IX. Automatic Item Generation</a> · Chapter 25. Item models</p>
+<h1>Isomorphism is a Daughter Who Takes After Her Father</h1>
+<p class="ep">EP-115</p>
+<section><h2>The image</h2><p>A father checks his daughter's arithmetic homework. She has solved the hard problems perfectly, 7 + 8, 9 + 6, but made a slip on 2 + 1. He starts to scold her, then stops and laughs: he did exactly the same thing at her age, rushing the easy ones. "That's my girl." She is his child, unmistakably like him, and yet not exactly the same as him.</p>
+<p>The same is true of items from one item model: unmistakably family, never exactly the same.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the father = the item model</li>
+<li>the daughter = an item instance generated from it</li>
+<li>"unmistakably like him" = instances sharing the model's structure</li>
+<li>"not exactly the same" = instances differing somewhat in difficulty and other characteristics</li>
+<li>the hard sums she gets right and the easy one she slips on = difficulty varying across instances, not always in the expected order</li>
+<li>how strongly a family resembles itself compared with other families = the intra-model isomorphism coefficient</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Suppose we build one of the simplest item models: "add two whole numbers with a sum within 20." Every instance, from 1 + 1 to 7 + 8, has the same structure. That is what <strong>isomorphic</strong> means: the structure is preserved because the instances come from one model (EP-101).</p>
+<p>But are their characteristics all the same? Clearly not. 1 + 1 is easier than 7 + 8, which needs crossing ten. At least at the design stage, we cannot claim that instances of one model share exactly the same difficulty. Something in an item's context can matter too: changing the sport named in a word problem can make it more or less familiar.</p>
+<p>So we need to measure <em>how</em> isomorphic a model's instances are. The natural expectation is:</p>
+<ul>
+<li>instances from the <strong>same</strong> model are similar: <strong>within-model homogeneity</strong>;</li>
+<li>instances from <strong>different</strong> models differ: <strong>between-model heterogeneity</strong>.</li>
+</ul>
+<p>The author defines an <strong>intra-model isomorphism coefficient</strong> (IMIC) for this. Each instance's characteristic, say its difficulty, is written as an overall mean, plus a random effect shared by all instances of its model, plus noise. The IMIC is the share of the total variance in difficulty that is due to differences <em>between</em> models:</p>
+<p>IMIC = between-model variance ÷ (between-model variance + within-model variance)</p>
+<p>It is the same idea as the intraclass correlation in multilevel models (EP-064, EP-116). Suppose the difficulty variance between models is 0.04 and within models is 0.01. Then IMIC = 0.04 ÷ 0.05 = 0.80: four-fifths of the variation in difficulty is explained by which model an item came from, and instances within each model are close relatives. An IMIC near 0 would mean the models tell us almost nothing about their instances' difficulty.</p>
+<p>Estimating each model's difficulty distribution, its mean and spread, is therefore a fundamental step in item model analysis, not an afterthought.</p></section>
+<section><h2>Where it breaks</h2><p>A child resembles a parent through inheritance nobody designed. Instances resemble their model by design; how alike they are is the modeller's responsibility, and a low IMIC is a design problem to fix.</p>
+<p>The story is about one child. The IMIC describes a whole collection of models and instances. A high IMIC overall can hide one model whose instances vary widely, so models should also be inspected one by one.</p>
+<p>Finally, the father recognizes his daughter at once. Difficulty is not seen; it is estimated from responses, with error. The IMIC itself must be estimated, and small numbers of instances or responses make the estimate uncertain.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What does "isomorphic" preserve?</li>
+<li>Why can't all instances of one model be assumed to have the same difficulty?</li>
+<li>Define within-model homogeneity and between-model heterogeneity.</li>
+<li>Between-model variance is 0.03 and within-model variance is 0.03. What is the IMIC?</li>
+<li>What does a low IMIC tell an item modeller?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The structure of the item.</li>
+<li>Variations in numbers or context can change what the item demands.</li>
+<li>Instances of one model are similar; instances of different models differ.</li>
+<li>0.03 ÷ 0.06 = 0.50.</li>
+<li>The model's instances vary too much in difficulty; the model needs redesign or tighter constraints.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=NroKYQwW2lI">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=OZeCXVTBBmE">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../101/">← Isomorphic Instances are Twins</a> <a class="next" href="../116/">Item Modeling is Multilevel Modeling →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part IX. Automatic Item Generation.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

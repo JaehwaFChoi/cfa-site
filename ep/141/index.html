@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Mean is the Middle Way — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Mean is the Middle Way">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/2/">Part II. Describing Data</a> · Chapter 4. The centre</p>
+<h1>Mean is the Middle Way</h1>
+<p class="ep">EP-141</p>
+<section><h2>The image</h2><p>Many traditions praise a <strong>middle way</strong>. Confucian teaching calls it the Doctrine of the Mean: the virtue of keeping to the centre, leaning neither too far one way nor the other. Greek philosophy speaks of the golden mean, where courage sits between cowardice and recklessness. Religious teachers, too, have urged a balance free from attachment to either extreme. In every version the idea is the same: the middle way is not a weak compromise but a point of balance, <strong>without bias</strong>.</p>
+<p>The arithmetic mean, the most important single number in introductory statistics, is exactly such a point.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the middle way = the mean of a set of numbers</li>
+<li>the extremes on either side = values above and below the mean</li>
+<li>keeping to the centre without leaning = the mean balancing the distances on both sides</li>
+<li>leaning to one side = a point that is not the mean</li>
+<li>the virtue that is easy to state and hard to live = a statistic that is easy to compute and easy to misuse</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>To compute the <strong>mean</strong>, add all the numbers and divide by how many there are. For 2, 4, 6, 8 and 15, the sum is 35 and the count is 5, so the mean is 7. It is simple to compute, simple to explain and simple to program, which is why it is used everywhere and why so much of statistics is built on it (EP-001).</p>
+<p>But the procedure hides what the mean really is. Look at each number's distance from the mean, its <strong>deviation</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Value</th>
+<th>Deviation from 7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>−5</td>
+</tr>
+<tr>
+<td>4</td>
+<td>−3</td>
+</tr>
+<tr>
+<td>6</td>
+<td>−1</td>
+</tr>
+<tr>
+<td>8</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>15</td>
+<td>+8</td>
+</tr>
+</tbody>
+</table>
+<p>Some numbers lie above the mean, some below, and a number could lie exactly on it. Add the deviations: −5 − 3 − 1 + 1 + 8 = 0. The distances below the mean exactly balance the distances above it. This is true of every set of numbers: <strong>the mean is the one point at which the deviations on the two sides cancel.</strong></p>
+<p>Picture the numbers as weights on a seesaw. The mean is where the fulcrum must go for the board to balance. Put it anywhere else and the board tips; a point that leans to one side is, by definition, not the mean. That is the middle way: not the middle in count, but the point without bias.</p>
+<p>Holding on to this picture pays off later. Deviations are the raw material of variance and standard deviation (EP-013), of standard scores, and of much of measurement. Because they always sum to zero, statistics squares them before adding, and that step, and everything built on it, makes sense once the mean is seen as a balance point.</p></section>
+<section><h2>Where it breaks</h2><p>The virtue of the middle way is chosen and judged. The mean is not chosen; it is computed, and it balances whatever numbers it is given, sensible or not.</p>
+<p>The middle way avoids extremes. The mean does not: it is pulled toward them. In the example, the single value 15 drags the mean up to 7, above four of the five numbers. A balance point is not a typical value, and with skewed data the median (EP-157) may describe the centre better.</p>
+<p>Finally, "without bias" here is a fact of arithmetic, not of fairness. A mean computed from a biased sample balances that sample perfectly and still misrepresents the population.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>How is the mean computed?</li>
+<li>What is a deviation?</li>
+<li>What is always true of the deviations from the mean?</li>
+<li>Why is the mean called a balance point?</li>
+<li>In what way does the mean fail to be a "middle way" between extremes?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Add all the values and divide by their number.</li>
+<li>A value's distance from the mean: the value minus the mean.</li>
+<li>They sum to zero.</li>
+<li>Because the distances above it exactly balance the distances below it, like weights on a seesaw at its fulcrum.</li>
+<li>It is pulled toward extreme values, so it can sit far from most of the data.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=GvmCB2hki6U">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../147/">← Asymptote is a Monster Rat with an Endless Tail</a> <a class="next" href="../157/">Median is the Middle Child →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part II. Describing Data.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

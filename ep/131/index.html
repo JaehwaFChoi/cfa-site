@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>CAFA is Machine Metacognition — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="CAFA is Machine Metacognition">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/10/">Part X. Assessment Engineering and Learning</a> · Chapter 28. Data, analytics and machine metacognition</p>
+<h1>CAFA is Machine Metacognition</h1>
+<p class="ep">EP-131</p>
+<section><h2>The image</h2><p>A good tutor sitting with a student does more than ask questions. After each answer, the tutor quietly asks herself: "Do I now know whether this student understands fractions? Am I sure, or am I guessing?" If she is sure the student understands, she moves on. If she is sure the student does not, she teaches. If she cannot tell, she asks another question, chosen to find out.</p>
+<p>That inner check, knowing how well one knows, is <strong>metacognition</strong>: thinking about one's own thinking (EP-130). The author's adaptive assessment framework, CAFA (Computer Adaptive Formative Assessment), is meant to give a machine the same inner check.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the tutor = the adaptive assessment system</li>
+<li>the student's knowledge = the test taker's ability or mastery</li>
+<li>"I am sure she knows" = the machine is confident the test taker has mastered the skill</li>
+<li>"I am sure she does not" = the machine is confident the test taker has not</li>
+<li>"I cannot tell yet" = the machine's estimate is still uncertain</li>
+<li>choosing the next question to find out = adaptive item selection</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>In <strong>computerized adaptive testing</strong>, each item is chosen in response to the previous answers. After every response, the system updates its estimate of what the test taker knows, and picks the next item that will be most informative.</p>
+<p>Behind that process is a question that is easy to overlook. The machine must not only estimate what the test taker knows; it must know <strong>how surely</strong> it knows it. For each skill, it should be able to place the test taker in one of three states:</p>
+<ul>
+<li>it <strong>surely knows</strong> that the test taker has the skill;</li>
+<li>it <strong>surely knows</strong> that the test taker does not;</li>
+<li>it <strong>cannot tell</strong> yet.</li>
+</ul>
+<p>That is machine metacognition. The certainty is measured statistically, for example by the standard error of an ability estimate or the posterior probability of mastery (EP-083, EP-072). Adaptive assessment plays the core role, because adaptivity is what lets the machine act on its self-knowledge: it spends its questions on the "cannot tell" skills, and stops asking about the ones it already knows well.</p>
+<p>An example: after five answers on fractions, the machine may be quite sure a learner can add fractions with like denominators, quite sure she cannot yet divide them, and unsure about comparing them. A machine without metacognition might keep asking about addition, which it already knows. A metacognitive machine asks about comparison next, because that is where a single answer changes its knowledge most.</p>
+<p>With this inner check in place, the machine can decide intelligently what to do next: which item to ask, when to stop, and, in a learning setting, what to teach. CAFA is the author's name for building this into computer-based assessment for learning.</p></section>
+<section><h2>Where it breaks</h2><p>A tutor's metacognition draws on everything: tone, hesitation, the look on a face. A machine's draws only on responses to the items it has, through a model. If the model is wrong, the machine can be confidently mistaken.</p>
+<p>A tutor knows when a question was badly worded. A machine assumes its items behave as calibrated; its "certainty" is only as good as its item parameters (EP-136).</p>
+<p>And "metacognition" in people is reflective and partly conscious. In a machine it is a calculation. The word is an analogy, not a claim about machine minds.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is metacognition?</li>
+<li>What must an adaptive system know besides its estimate of the test taker?</li>
+<li>Name the three states a machine can place a test taker in for a skill.</li>
+<li>Why does adaptivity matter for machine metacognition?</li>
+<li>Why can a machine be "confidently mistaken"?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Thinking about one's own thinking; knowing how well one knows.</li>
+<li>How certain that estimate is.</li>
+<li>Surely knows the skill; surely does not; cannot tell yet.</li>
+<li>It lets the machine choose items that resolve its uncertainty and stop asking where it is already certain.</li>
+<li>Because its certainty comes from a model and item parameters that may be wrong.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=HnNbEAnkTsY">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../130/">← Machine Metacognition</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part X. Assessment Engineering and Learning.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

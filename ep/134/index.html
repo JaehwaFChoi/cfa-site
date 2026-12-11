@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Difficulty Modeling is Home Ground Advantage — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Difficulty Modeling is Home Ground Advantage">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/9/">Part IX. Automatic Item Generation</a> · Chapter 25. Item models</p>
+<h1>Difficulty Modeling is Home Ground Advantage</h1>
+<p class="ep">EP-134</p>
+<section><h2>The image</h2><p>In sport, the home team has an advantage. It knows its own pitch: the slope of the ground, the way the wind blows, the bounce of the ball, the crowd behind it. Visitors may be just as skilled, but on someone else's turf they play at a disadvantage.</p>
+<p>In automatic item generation (AIG), many people can make the generator run. Programmers, content experts and machine-learning engineers can all produce items. But one part of the work is home ground for psychometricians: <strong>modeling the difficulty</strong> of the items. On that ground they have the advantage.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the home team = psychometricians, specialists in measurement</li>
+<li>the visiting teams = programmers, content experts and data scientists working on AIG</li>
+<li>the home ground = item calibration and difficulty modeling</li>
+<li>knowing the pitch = knowing how item features, responses and test takers interact statistically</li>
+<li>playing away = generating items without knowing how they will behave</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>AIG is not only about generating items. Swapping numbers and words in a template is just software programming; anyone can do it. The harder question is <strong>validation</strong>: do the generated items work as intended? Above all, how difficult is each one?</p>
+<p>In traditional testing, each item's difficulty is learned by <strong>calibration</strong>: giving it to a sample of test takers and estimating its parameters with a psychometric model. That has always been the psychometrician's role. In AIG it becomes a new kind of problem, because one item model can generate thousands or millions of items. They cannot all be pretested.</p>
+<p><strong>Difficulty modeling</strong> is the answer. Instead of calibrating each item, the psychometrician builds a model that <strong>predicts</strong> an item's difficulty from the features that the item model specifies: the variables in its stem, the sizes of numbers, the number of steps, the kind of distractor (EP-136, EP-160). Because items are nested within item models, multilevel models fit naturally (EP-116): some variation is between item models, some within them.</p>
+<p>Two developments add to this home ground. <strong>Big data</strong>: when generated items are used at scale, response data accumulate quickly, and calibration models can be built from samples of those data and updated continuously. And <strong>machine learning</strong>: newer methods can find patterns in item features and responses that traditional models miss. Each has a drawback: big data can be messy and biased, and machine-learning predictions can be hard to interpret. Combining them with psychometric models is where the remedy lies.</p>
+<p>Consider a subtraction item model with two numbers and an option for borrowing. A programmer can make it generate a million items in a minute. A psychometrician asks: is an item with borrowing harder than one without, and by how much? Does a three-digit number add more difficulty than a borrow? Answering such questions, and turning the answers into a model that predicts the difficulty of items no one has seen, is the home game.</p>
+<p>The conclusion is the home advantage itself. Difficulty modeling is impossible without people trained in measurement, who know both the statistics and the meaning of item difficulty.</p></section>
+<section><h2>Where it breaks</h2><p>Home advantage in sport is about familiarity, not superior skill. In difficulty modeling the advantage is real expertise; it is not simply that psychometricians were there first.</p>
+<p>Home ground can be a closed shop. AIG needs programmers, content experts and psychometricians together (EP-138); an attitude of guarding one's turf would hurt the work.</p>
+<p>And the home team can still lose. Difficulty models are often imperfect: they explain part of the variation in difficulty, and predicted difficulties must be checked against data.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Why is swapping elements in a template not enough for AIG?</li>
+<li>What is calibration?</li>
+<li>Why can't every generated item be calibrated by pretesting?</li>
+<li>What does a difficulty model predict, and from what?</li>
+<li>Name two developments that add to difficulty modeling, and one drawback of each.</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Because the generated items must be validated; in particular, their difficulty must be known.</li>
+<li>Estimating an item's parameters, such as difficulty, from test takers' responses with a psychometric model.</li>
+<li>Because one item model can generate far too many items.</li>
+<li>An item's difficulty, from the features the item model specifies.</li>
+<li>Big data (messy or biased) and machine learning (hard to interpret).</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=eer5qK80pMM">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../136/">← Item Modeling is Thermostat</a> <a class="next" href="../108/">Item Modeling for Multiple-Choice Items is Distractor Modeling →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part IX. Automatic Item Generation.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

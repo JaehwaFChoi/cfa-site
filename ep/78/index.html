@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Growth Curve Modeling is &quot;How tall am I?&quot; Story — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Growth Curve Modeling is &quot;How tall am I?&quot; Story">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 16. Nested data and change over time</p>
+<h1>Growth Curve Modeling is &quot;How tall am I?&quot; Story</h1>
+<p class="ep">EP-078</p>
+<section><h2>The image</h2><p>A child asks a parent, "How tall am I?" There is no tape measure at hand, but a large toy rabbit stands in the corner of the room. "You are as tall as the rabbit," says the parent. A year later the child asks again. Now the child is a little taller than the rabbit, by about the height of a tissue box. The next year, the rabbit plus two tissue boxes; the year after, three. Every child in the neighbourhood could be described the same way, but each would have their own rabbit, taller or shorter, and their own box, bigger or smaller. The author learned this story from his doctoral advisor at the University of Maryland, Gregory R. Hancock.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>each child = one person followed over time</li>
+<li>the child's height at each yearly visit = the repeated measurements</li>
+<li>the rabbit = the person's starting level: the intercept</li>
+<li>the tissue box = the person's growth per year: the slope</li>
+<li>one box per year, every year = linear growth: a constant rate of change</li>
+<li>each child having their own rabbit and box = individual intercepts and slopes</li>
+<li>the typical rabbit and box in the neighbourhood, and how much they vary = the average and variance of intercepts and slopes</li>
+<li>asking why some children have taller rabbits or bigger boxes = explaining growth with person-level predictors</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A <strong>growth curve model</strong> describes how something changes over time for each person, and how people differ in that change. The data are repeated measurements of the same people: reading scores each semester, heights each year, symptoms each month.</p>
+<p>For each person, the simplest model is a straight line over time:</p>
+<p>score = intercept + slope × time</p>
+<p>The <strong>intercept</strong> is the person's level at the starting point (the rabbit). The <strong>slope</strong> is the change per unit of time (the box). If the box is the same size every year, growth is <strong>linear</strong>.</p>
+<p>Suppose a child is 100 cm tall at the first visit and grows 8 cm a year: 100, 108, 116, 124 over four visits. Another child starts at 95 cm and grows 6 cm a year. Each child has an own line.</p>
+<p>Fitting one line per person would describe each child but not the group. A growth curve model does both at once. It estimates:</p>
+<ul>
+<li>the <strong>average intercept</strong> and <strong>average slope</strong> (the typical rabbit and box), for example 105 cm and 7 cm per year;</li>
+<li>the <strong>variance</strong> of intercepts and slopes across people (how much rabbits and boxes differ), for example standard deviations of 6 cm and 1.5 cm;</li>
+<li>the <strong>covariance</strong> between intercepts and slopes: do children who start taller also grow faster?</li>
+</ul>
+<p>Then the next question becomes possible: <em>why</em> do people differ? Adding person-level predictors, such as nutrition or exercise, can explain some of the variation in starting levels and growth rates.</p>
+<p>Statistically, this is a multilevel model (EP-064) with measurements nested within persons: level 1 is the measurement occasion, level 2 is the person, and the intercepts and slopes are random coefficients (EP-066). The same model can be written as a latent variable model, with the intercept and slope as latent factors (EP-068).</p></section>
+<section><h2>Where it breaks</h2><p>A rabbit and a box are fixed objects; a child's growth is not exactly linear. Real growth often speeds up or slows down. Growth curve models can include curves (quadratic or other nonlinear forms, EP-061), but a straight line is a choice that must be checked against the data.</p>
+<p>In the story, height is measured exactly. Most things researchers track, such as reading ability or anxiety, are measured with error. Part of each person's apparent ups and downs is measurement noise, not growth. Separating the two needs more than one measure at each time (EP-079).</p>
+<p>Finally, the story measures each child every year without fail. Real studies have missed visits and unequal intervals. Growth curve models can handle these well, which is one of their strengths, but a model is only as good as the reasons behind the missing data: if children who grow slowly are the ones who stop coming, the average growth will look too fast.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In a growth curve model, what does the intercept represent?</li>
+<li>A child measures 120, 125, 130 and 135 cm at yearly visits. What are the intercept and slope?</li>
+<li>What does a large variance of slopes tell you?</li>
+<li>What does a positive covariance between intercepts and slopes mean?</li>
+<li>Why is a growth curve model a kind of multilevel model?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The person's level at the starting time point.</li>
+<li>Intercept 120 cm; slope 5 cm per year.</li>
+<li>People differ a lot in how fast they change.</li>
+<li>People who start higher tend to grow faster.</li>
+<li>Repeated measurements are nested within persons, with each person having own intercept and slope.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=SjQEy0nTYgA">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=pXvXYbVwV_w">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../66/">← Random Coefficient Model is Bascule Bridge</a> <a class="next" href="../149/">Growth Curve Modeling is a Video →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

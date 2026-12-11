@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Big Data for Learning Analytics is 6 Dimensions — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Big Data for Learning Analytics is 6 Dimensions">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/10/">Part X. Assessment Engineering and Learning</a> · Chapter 28. Data, analytics and machine metacognition</p>
+<h1>Big Data for Learning Analytics is 6 Dimensions</h1>
+<p class="ep">EP-127</p>
+<section><h2>The image</h2><p>We live in three dimensions of space, and we add a fourth, time, whenever we ask how something moves or grows. Stories about strange worlds of four or more dimensions fascinate children because they stretch an idea we already have: a flat drawing has two dimensions, a box has three, and a box that changes over time has four.</p>
+<p>Data have dimensions too. The data that learning analytics needs are not a flat sheet but a world of six.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>a flat sheet of item data = items (rows) by item characteristics (columns): two dimensions</li>
+<li>a flat sheet of person data = persons (rows) by person characteristics (columns): two dimensions</li>
+<li>adding time to each sheet = recording how item and person characteristics change: each becomes three-dimensional</li>
+<li>the two three-dimensional blocks, linked by responses = the six-dimensional structure of learning-analytic data</li>
+<li>a world with more dimensions = more that can be seen, but more that must be designed</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>In a traditional test, the data are a flat table: persons by items, with a response in each cell. From it psychometric models estimate two kinds of characteristic: <strong>item characteristics</strong> (such as difficulty and discrimination; the slide calls them iota) and <strong>person characteristics</strong> (ability; theta).</p>
+<p>Learning analytics asks a harder question: not only where an item or a learner stands, but <strong>how they change over time</strong>. To answer it, the data structure has to be expanded:</p>
+<ul>
+<li><strong>Item data</strong>: items by item characteristics, a two-dimensional table, plus a <strong>time series</strong> dimension that records how each item's characteristics change. Three dimensions.</li>
+<li><strong>Person data</strong>: persons by person characteristics, also two-dimensional, plus a time series dimension that records each learner's change. Three dimensions.</li>
+</ul>
+<p>Two three-dimensional blocks: six dimensions in all, linked through the responses persons give to items.</p>
+<p>Why go to this trouble? Because of a basic dilemma of measurement, the <strong>indeterminacy</strong> of estimating item and person characteristics at the same time. To know a learner's ability we need to know the items' difficulty; to know an item's difficulty we need to know the learners' abilities. Traditional testing breaks the circle with <strong>calibration</strong>: pilot tests on large samples before items are used, which is slow and costly. In <strong>assessments on the internet</strong> (AoI), data arrive continuously, from many learners, on many items, over time. If the structure keeps item and person histories separately and in time order, each side can be updated using what is already known about the other, and the dilemma can be eased step by step instead of by a separate pilot study.</p>
+<p>The practical lesson is about order of work: <strong>design the data structure first.</strong> If data are collected without this structure, even huge volumes of big data may end up unusable for learning analytics, more waste than resource.</p></section>
+<section><h2>Where it breaks</h2><p>Physical dimensions are independent directions of space. The six "dimensions" here are not of the same kind: some are entities (items, persons), some are attributes (characteristics), one is time, counted twice. The number six is a way of organizing a design, not a geometry.</p>
+<p>The image suggests that adding dimensions adds only information. It also adds missing data: most learners never see most items, and time series are irregular. A six-dimensional structure is mostly empty, and models must cope with that.</p>
+<p>Finally, change over time is not automatically interpretable. An item that becomes easier may reflect better teaching, leaked content or a changed population. The structure makes the change visible; it does not explain it.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What are the two two-dimensional tables in the basic structure?</li>
+<li>What dimension is added to each, and why?</li>
+<li>What is the indeterminacy problem?</li>
+<li>How does traditional testing deal with it, and at what cost?</li>
+<li>Why should the data structure be designed before collecting big data?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Items by item characteristics, and persons by person characteristics.</li>
+<li>A time-series dimension, to analyse how item and person characteristics change over time.</li>
+<li>Item and person characteristics must be estimated together, each depending on the other.</li>
+<li>By calibrating items in pilot tests on large samples, which is slow and costly.</li>
+<li>Because data collected without the right structure may not support learning analytics at all, however large.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=9zKYrfm3yas">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../132/">← Digital Assessment is a Computer-Animated Film</a> <a class="next" href="../128/">Big Data is Thick and Fat Beefsteak →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part X. Assessment Engineering and Learning.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

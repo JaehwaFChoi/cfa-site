@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Item Model is Automatic Feedback Generator — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Item Model is Automatic Feedback Generator">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/10/">Part X. Assessment Engineering and Learning</a> · Chapter 27. Assessment for learning</p>
+<h1>Item Model is Automatic Feedback Generator</h1>
+<p class="ep">EP-107</p>
+<section><h2>The image</h2><p>A good piano teacher does not just say "wrong" when a student plays a wrong note. She says, "You played B flat; the key signature changed in this bar, so it should be B natural. Try the bar again." The comment fits the exact mistake, and it comes at once, while the student still has the passage in her hands.</p>
+<p>Now imagine a teacher like that for every student and every exercise, at any hour. A computerized item model can be that teacher, because it knows, for each item it generates, exactly which mistakes lead to which wrong answers.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the exercise = a generated item</li>
+<li>the wrong note = a wrong response</li>
+<li>the teacher knowing why that note is wrong = the item model knowing the reasoning behind each wrong answer</li>
+<li>the specific comment = feedback generated for that item and that response</li>
+<li>"try the bar again" = a new practice item from the same model</li>
+<li>a teacher for every student, at once = automatic feedback in formative assessment and learning analytics</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Feedback</strong> is information given to a learner about their performance so that they can improve. In formative assessment, adaptive learning and learning analytics, feedback is what turns a score into learning. A score says how well a student did; feedback says what to do next.</p>
+<p>Good feedback is specific, immediate and tailored. That is expensive to provide by hand for every item and every student, which is why many item banks offer only "correct" or "incorrect".</p>
+<p>A <strong>computerized item model</strong> (EP-100) can generate feedback along with each item. Because the model knows the structure of every item it produces, its feedback can be built in the same way: as a <strong>feedback model</strong>, with parts that change with the item.</p>
+<p>Take a fraction item model: "What is a/b + c/d?" For an instance like 1/4 + 1/3:</p>
+<ul>
+<li>correct answer 7/12: "Correct. You found a common denominator, 12."</li>
+<li>2/7: "You added the numerators and the denominators. Fractions need a common denominator first. Practice again."</li>
+<li>2/12: "You found the common denominator but did not convert the numerators. 1/4 = 3/12 and 1/3 = 4/12."</li>
+</ul>
+<p>Each comment is generated from the model, with a, b, c and d filled in. A different instance, 2/5 + 1/2, gets the same kinds of comment with different numbers, so feedback scales to every generated item. The wrong answers themselves come from a model of common errors, the same idea as distractor modelling in multiple-choice items (EP-108).</p>
+<p>Early researchers foresaw this long before personal computers: generating items from rules would make rich formative assessment possible. The feedback model makes item-model development a disruptive force in formative assessment, because the costly part, writing tailored feedback, is written once per model, not once per item.</p></section>
+<section><h2>Where it breaks</h2><p>A teacher hears <em>how</em> a student played, not only which note. An item model sees only the response, and several different misunderstandings can lead to the same wrong answer. Its feedback is a well-informed guess at the cause, and some students will get comments that do not fit.</p>
+<p>A teacher adapts her comment to the student: encouraging one, challenging another. Generated feedback is tailored to the error, not to the person, unless the system adds a model of the learner as well.</p>
+<p>Finally, the teacher can explain in a new way if the first explanation does not work. A feedback model has only the explanations its authors wrote. When generated feedback is not enough, a human still needs to step in (EP-106).</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>How does feedback differ from a score?</li>
+<li>What is a feedback model?</li>
+<li>For 1/2 + 1/3, what wrong answer does adding numerators and denominators give?</li>
+<li>Why does building feedback into item models save cost?</li>
+<li>Why might generated feedback sometimes misfire?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>A score reports performance; feedback tells the learner what to do next.</li>
+<li>A part of the item model that generates feedback for each instance and each response.</li>
+<li>2/5.</li>
+<li>Tailored feedback is written once per model rather than once per item.</li>
+<li>Different misunderstandings can produce the same wrong answer.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=QANBQpfEZHE">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=q8JAtpC_mPA">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../106/">← Item Model is Automatic Treatment Generator</a> <a class="next" href="../133/">Test to Learning Transition is a Combining Robot →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part X. Assessment Engineering and Learning.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

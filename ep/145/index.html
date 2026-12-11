@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Stanine Score is Combat Rations — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Stanine Score is Combat Rations">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/2/">Part II. Describing Data</a> · Chapter 6. Relative position</p>
+<h1>Stanine Score is Combat Rations</h1>
+<p class="ep">EP-145</p>
+<section><h2>The image</h2><p>A restaurant menu offers choices; you order what you like, how you like it. Combat rations offer none. They are standardized, made to a scientific specification, packed the same for everyone, and designed for one situation: war, where speed and simplicity matter more than taste. A soldier opens one and eats. There is no menu to read and nothing to decide.</p>
+<p>The <strong>stanine</strong> is the combat ration of test scores. It was made in wartime, for speed and simplicity, and it gives everyone the same plain, single-digit portion.</p></section>
+<section><h2>In Korea</h2><p>Korean readers know a close relative of the stanine without knowing its name. Korean school grades (내신) and the college entrance exam (수능) have long reported results in <strong>nine grades</strong> (등급), cut by fixed percentages of students; for students entering high school from 2025, school grades use five grades instead, while the 수능 keeps nine. The Korean system borrows the stanine's idea, nine bands of relative standing, but <strong>reverses</strong> the numbers: in Korea grade 1 is the top, while stanine 9 is the top. And because Korean score distributions are often far from normal, the Korean grades are cut by percentages of students, not by standard deviations. Their use for high-stakes school records and entrance exams has long been debated. English readers can skip this note without losing the analogy.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>combat rations = stanine scores</li>
+<li>a restaurant menu = detailed scores (raw scores, z scores, T scores) with many possible values</li>
+<li>standardized, the same for everyone = every score converted to one of nine whole numbers</li>
+<li>made for war = developed for fast military selection decisions</li>
+<li>opening and eating without choosing = reading a single digit and deciding at once</li>
+<li>what rations give up = the fine detail lost when many scores are lumped into one band</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The <strong>stanine</strong> (from "standard nine") is a standard score that takes only the whole numbers <strong>1 to 9</strong>. Its mean is 5 and its standard deviation is about 2.</p>
+<p>It is built by assuming a <strong>normal distribution</strong> and cutting it into nine bands. The middle band, stanine 5, covers the scores within a quarter of a standard deviation of the mean (z from −0.25 to +0.25). Each band outward is half a standard deviation wide, at z = ±0.75, ±1.25 and ±1.75, and the two end bands take everything beyond ±1.75. In a normal group the percentages of students in stanines 1 to 9 are about:</p>
+<p>4%, 7%, 12%, 17%, 20%, 17%, 12%, 7%, 4%</p>
+<p>So stanine 9 marks roughly the top 4%, and stanine 1 the bottom 4%.</p>
+<p>Why such a coarse score? Because it was made for <strong>wartime</strong>. The stanine was developed during the Second World War for military selection, where large numbers of recruits had to be classified quickly. A single digit is intuitive, fits in one column of a punch card or a form, and lets officers decide fast without interpreting decimals or negative numbers. Officers were taught to read it, and it unified numbers across many tests.</p>
+<p>It is a form of <strong>relative grading</strong>: a stanine shows where a person stands in the group, not how much of the content was mastered.</p></section>
+<section><h2>Where it breaks</h2><p>Rations are designed to be enough. Stanines deliberately give something up: students near a band boundary can differ by a fraction of a point yet land in different stanines, while two students in the same band can differ substantially. For high-stakes decisions, that coarseness can be unfair, which is part of the debate over nine-grade systems.</p>
+<p>Rations are the same everywhere. Stanines depend on the reference group and on the normality assumption; with skewed scores the bands no longer hold the standard percentages.</p>
+<p>And rations are only for war. Stanines outlived it and remain useful in peacetime reporting, where a quick, rough indication of relative standing is all that is needed.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What values can a stanine take, and what are its mean and standard deviation?</li>
+<li>How wide is each middle band in standard deviation units?</li>
+<li>About what percentage of a normal group falls in stanine 5? In stanine 9?</li>
+<li>Why was a single-digit score useful in wartime?</li>
+<li>What does a stanine give up?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The whole numbers 1 to 9; mean 5, standard deviation about 2.</li>
+<li>Half a standard deviation.</li>
+<li>About 20% in stanine 5; about 4% in stanine 9.</li>
+<li>It was intuitive and allowed fast classification of large numbers of people.</li>
+<li>Fine detail: scores within a band are treated alike, and small differences at boundaries become band differences.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=6RJ1ayfOBcI">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../144/">← T Score is &quot;How Many out of 100?&quot;</a> <a class="next" href="../44/">Degree of Linear Relationship is Pressing a Soft Ball →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part II. Describing Data.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

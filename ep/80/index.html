@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Outlier is the Odd Month on a Household Budget — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Outlier is the Odd Month on a Household Budget">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/2/">Part II. Describing Data</a> · Chapter 5. Spread</p>
+<h1>Outlier is the Odd Month on a Household Budget</h1>
+<p class="ep">EP-080</p>
+<section><h2>The image</h2><p>A family keeps track of its monthly spending for two years. Most months land between 3,000 and 3,600 dollars. Then one month shows 9,800.</p>
+<p>Before anyone plans next year's budget, someone has to ask what happened that month. Maybe someone typed 9,800 instead of 3,800. Maybe the car needed a new transmission. Or maybe the rent went up that month, and every month from now on will look different. The answer changes what the family should do with that number. Deleting it without asking would be just as careless as letting it drive the whole budget.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>each monthly total = one observation</li>
+<li>the usual 3,000 to 3,600 = the bulk of the distribution</li>
+<li>the 9,800 month = an outlier: a value far from the rest</li>
+<li>noticing the odd month = detecting an outlier</li>
+<li>digging out the receipt = checking the value against its source</li>
+<li>a typo = a data error: correct it</li>
+<li>a one-off car repair = a genuine but unusual case: keep it, report it, and look at results with and without it</li>
+<li>the start of higher rent = a sign that the data come from more than one process: the model, not the value, needs changing</li>
+<li>next year's budget = the analysis that an outlier can distort</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>An <strong>outlier</strong> is an observation that lies far from the others. Outliers matter because some statistics bend toward them.</p>
+<p>Suppose 23 of the 24 months average 3,300 dollars and the odd month is 9,800. The mean of all 24 months is (23 × 3,300 + 9,800) ÷ 24 ≈ 3,570. One month has raised the "typical" month by 270 dollars, and the family would budget for a spending level it almost never reaches. The <strong>median</strong> (EP-157), the middle month, barely moves: it is still about 3,300. Statistics built on squared distances, such as the variance (EP-013) and the standard deviation, are moved even more than the mean, and so are correlations and regression lines.</p>
+<p>How do we notice an outlier? A plot is the first tool: a dot plot or box plot of the 24 months shows the odd month at once. A common rule of thumb uses the <strong>inter-quartile range</strong> (EP-011): values more than 1.5 IQRs beyond the quartiles are flagged. If the quartiles are 3,150 and 3,450, the IQR is 300, and anything above 3,450 + 450 = 3,900 is flagged; 9,800 is far beyond. Another is the standard score (EP-015): a value many standard deviations from the mean deserves a look.</p>
+<p>Flagging is only the start. What to do depends on why the value is there:</p>
+<ol>
+<li><strong>Check it.</strong> Go back to the source: the receipt, the original form, the instrument log.</li>
+<li><strong>If it is an error, correct it</strong> (or remove it if it cannot be corrected), and record what was done.</li>
+<li><strong>If it is real, keep it.</strong> Report it, and run the analysis with and without it to see how much the conclusions depend on it (a sensitivity analysis). Robust statistics, such as the median, can be reported alongside the mean.</li>
+<li><strong>If it signals a different process,</strong> such as the rent going up, the model needs changing: the months before and after are different populations.</li>
+</ol>
+<p>Above all, decide the rules before looking at the results. Removing values because they spoil a hoped-for finding is not cleaning data; it is changing the answer.</p></section>
+<section><h2>Where it breaks</h2><p>A family can usually find the receipt. In research, the source is often gone, and the decision rests on judgement and on rules stated in advance.</p>
+<p>The budget has one number per month. In data with several variables, a case can be an outlier only in combination: an ordinary age and an ordinary income, but an unusual income for that age. Such multivariate outliers do not stand out on any single plot, and they need other tools.</p>
+<p>Finally, "far from the rest" depends on what the rest looks like. In a strongly skewed distribution, such as incomes, large values are expected; a value that looks extreme against a bell curve may be quite ordinary there. An outlier is defined relative to a distribution or a model, not by size alone.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is an outlier?</li>
+<li>Twenty-three months average 3,300 and one month is 9,800. Roughly what is the mean of all 24 months, and why is it misleading?</li>
+<li>With quartiles of 3,150 and 3,450, above what value would the 1.5 × IQR rule flag a month?</li>
+<li>Name the three possible explanations for the odd month and what to do in each case.</li>
+<li>Why should the rules for handling outliers be set before the results are seen?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>An observation far from the rest of the data.</li>
+<li>About 3,570; one unusual month raises it above almost every real month.</li>
+<li>3,450 + 1.5 × 300 = 3,900.</li>
+<li>A typo (correct it), a genuine one-off (keep, report, compare results with and without it), a change in the process (change the model).</li>
+<li>So that values are not removed because they spoil a hoped-for result.</li>
+</ol></details></section>
+<nav class="prevnext"><a href="../143/">← Standard Deviation is a Knockoff Average</a> <a class="next" href="../14/">Percentile Rank is Reverse Rank →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part II. Describing Data.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>
