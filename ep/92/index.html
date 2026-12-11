@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>AoI Trilemma is Super Food Trilemma — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="AoI Trilemma is Super Food Trilemma">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/9/">Part IX. Automatic Item Generation</a> · Chapter 26. AIG in practice</p>
+<h1>AoI Trilemma is Super Food Trilemma</h1>
+<p class="ep">EP-092</p>
+<section><h2>The image</h2><p>Everyone wants food that is tasty, healthy and cheap, and ideally fast too. Try to get all of it at once. Tasty and healthy is usually expensive or slow to make. Tasty and cheap is easy to find, until you read what is in it. Healthy and cheap is possible, but often not much of a pleasure to eat. The "superfood" that is everything at once tends to be slow and expensive. You can have two; the third slips away.</p>
+<p>This is a <strong>trilemma</strong>: three goals, each desirable, of which only two can be fully reached at the same time.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the meal = an assessment delivered on the internet</li>
+<li>tasty, healthy, cheap = validity, security, scalability</li>
+<li>choosing two and giving up the third = the trade-offs testing programmes make</li>
+<li>a balanced, middle-of-the-road meal = an assessment at a middle level on all three goals</li>
+<li>new kitchen technology that makes healthy food cheaper = new assessment technology, such as automatic item generation, that eases the trade-off</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Assessments on the Internet</strong> (AoI) means more than delivering a test online. Computer-based and internet-based testing are about delivery. AoI covers the whole assessment process taking place in a connected, digital setting: design, item creation, field testing, delivery, analysis and management.</p>
+<p>In that setting, three goals pull against each other:</p>
+<ul>
+<li><strong>Scalability</strong>: delivering the test to very many people, online, whenever they need it.</li>
+<li><strong>Validity</strong>, here through <strong>field testing</strong>: every item is tried out on real test takers and calibrated before it counts, so its scores can be trusted.</li>
+<li><strong>Security</strong>, through <strong>exposure control</strong>: items are not seen by so many people that they leak and lose their meaning.</li>
+</ul>
+<p>Each pair conflicts:</p>
+<ul>
+<li>Mass delivery means many people see each item, so security suffers.</li>
+<li>Field testing every item is slow, sometimes taking up to two years for a full item pool, so it holds back mass delivery.</li>
+<li>Field testing itself shows items to field testers, so it exposes them and harms security.</li>
+</ul>
+<p>Some arithmetic shows the pressure. Suppose each test uses 30 items from a pool of 300, and 100,000 people take it in a year. Each item is seen, on average, by 100,000 × 30 ÷ 300 = 10,000 people. To bring that down to 1,000 per item, the pool needs 3,000 items, each written, reviewed and field tested.</p>
+<p>So programmes choose. A high-stakes exam may keep security high by limiting online delivery and field testing. Another may favour validity and accept some exposure. An exam built for mass online use may give up some security and some field testing. Or a programme may settle for a middle level of all three. This difficulty of keeping validity, security and scalability all high at once is the <strong>AoI trilemma</strong>.</p>
+<p>Technology can loosen it. <strong>Automatic item generation</strong> (AIG) produces large families of items from item models, so pools can grow and exposure per item can fall; if the item models are well understood, much of their behaviour can be predicted with less field testing for each new item. Adaptive testing also helps, by giving each person only the items that inform about them (EP-089).</p></section>
+<section><h2>Where it breaks</h2><p>The food trilemma feels like a law of nature. The AoI trilemma is a practical constraint: it depends on current methods and costs, and new technology can move it. AIG eases it only if generated items really behave as their models predict, which itself needs evidence.</p>
+<p>The three goals are also not fully separate. A leaked item no longer measures what it should, so security is, in a sense, part of validity. And validity is much broader than field testing (EP-086, EP-087); the trilemma uses field testing as one practical stand-in for it.</p>
+<p>Finally, food choices are personal. Assessment trade-offs affect test takers who did not choose them, so the reasons for each choice should be stated openly.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>How does AoI differ from computer-based or internet-based testing?</li>
+<li>Name the three goals of the AoI trilemma.</li>
+<li>Why does field testing conflict with security?</li>
+<li>A test of 40 items from a 400-item pool is taken by 50,000 people. On average, how many people see each item?</li>
+<li>How can automatic item generation ease the trilemma?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>CBT and iBT concern delivery; AoI covers the whole assessment process on the internet.</li>
+<li>Scalability, validity (through field testing) and security (through exposure control).</li>
+<li>Field testing exposes items to field testers before they are used.</li>
+<li>50,000 × 40 ÷ 400 = 5,000.</li>
+<li>By producing many items from item models, enlarging pools and lowering exposure, with less separate field testing per item if the models are well understood.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=5njYY69lOMo">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=sWHF1f1EsEs">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../138/">← Item Modelers are MVP</a> <a class="next" href="../96/">Adapting AIG is Coffee Business Restructuring →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part IX. Automatic Item Generation.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>
