@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Interaction Effect is Answering the “When?” Question — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Interaction Effect is Answering the “When?” Question">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 14. Interaction, moderation and mediation</p>
+<h1>Interaction Effect is Answering the “When?” Question</h1>
+<p class="ep">EP-057</p>
+<section><h2>The image</h2><p>Research questions come in a few basic kinds. "Does it work?" asks whether there is an effect. "How does it work?" asks for the path from cause to result. And "When does it work?", or "For whom?", asks whether the effect is the same everywhere or changes with the circumstances. A medicine may relieve pain for adults but not for children; a teaching method may help beginners more than advanced students. Asking "when?" is asking whether one variable's effect depends on another.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>"Does it work?" = the effect of an independent variable on the dependent variable (a slope)</li>
+<li>"When does it work?" = whether that slope changes with the level of a second variable: an interaction effect</li>
+<li>"How does it work?" = the path through which the effect travels: a mediation effect (EP-059)</li>
+<li>the circumstances (age, level, group) = the second independent variable</li>
+<li>an effect that is the same in all circumstances = no interaction, parallel slopes</li>
+<li>an effect that is stronger in some circumstances than others = an interaction, slopes that differ</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>An <strong>interaction effect</strong> exists when the effect of one independent variable on the dependent variable depends on the level of another independent variable.</p>
+<p>Take an example. X₁ is students' prior achievement; X₂ is whether they received a new tutoring programme (1) or not (0); Y is their final score. Draw the regression of Y on X₁ separately for the two groups.</p>
+<ul>
+<li>If the two lines are <strong>parallel</strong>, the programme raises scores by the same amount for everyone, whatever their prior achievement. The slopes are homogeneous: <strong>no interaction</strong>. The effects simply add.</li>
+<li>If the lines have <strong>different slopes</strong>, say 0.5 without the programme and 0.8 with it, then the programme's benefit grows with prior achievement. The answer to "when does the programme help most?" is "for students who start higher". That is an <strong>interaction</strong>.</li>
+</ul>
+<p>In regression, an interaction is tested by adding the product of the two variables:</p>
+<p>Y = b₀ + b₁X₁ + b₂X₂ + b₃(X₁ × X₂)</p>
+<p>The coefficient b₃ is the interaction. In the example, b₃ = 0.8 − 0.5 = 0.3: the slope of X₁ is 0.3 steeper when X₂ = 1. If b₃ is near zero, the slopes are parallel. In analysis of variance, the same idea appears as the interaction between two factors.</p>
+<p>Once an interaction is present, the "main effects" must be read with care. The effect of X₁ is no longer one number; it is b₁ when X₂ = 0 and b₁ + b₃ when X₂ = 1.</p>
+<p><strong>Moderation</strong> (EP-058) is closely related. Some writers use the two words interchangeably. Others reserve "moderation" for the case where theory names one variable as the moderator of another's effect, and use "interaction" for the symmetric statistical relationship, in which neither variable is privileged. <strong>Mediation</strong> is a different idea altogether: it asks <em>how</em> X affects Y, through an intermediate variable.</p></section>
+<section><h2>Where it breaks</h2><p>"When?" suggests time. Interaction is about any condition: a group, a level, an amount, a setting. "For whom?" or "under what conditions?" is often the more accurate question.</p>
+<p>The image also suggests one direction: the circumstances change the effect. Statistically, interaction is symmetric. If the programme's effect depends on prior achievement, then prior achievement's effect depends on the programme, by the same coefficient b₃. Which reading to emphasize is a matter of theory and research question, not of the data.</p>
+<p>Interaction is also easily confused with correlation between predictors. Two predictors can be uncorrelated and still interact, or strongly correlated and not interact at all. Correlated predictors share explained variance (EP-051); interacting predictors change each other's slopes.</p>
+<p>Finally, interactions need larger samples to detect than main effects. A study powered to find a programme's overall effect may be far too small to find whether that effect differs between groups (EP-040).</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Define an interaction effect in one sentence.</li>
+<li>In a plot of Y against X₁ for two groups, what do parallel lines indicate?</li>
+<li>With b₁ = 0.4 and b₃ = −0.1, what is the slope of X₁ when X₂ = 1?</li>
+<li>How does mediation differ from interaction?</li>
+<li>If X₂ moderates the effect of X₁, does X₁ also moderate the effect of X₂ statistically?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The effect of one independent variable on the outcome depends on the level of another.</li>
+<li>No interaction: the effect of X₁ is the same in both groups.</li>
+<li>0.4 − 0.1 = 0.3.</li>
+<li>Mediation asks how X affects Y through an intermediate variable; interaction asks whether X's effect depends on another variable.</li>
+<li>Yes; the interaction term is symmetric.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=avadpItYe44">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=61czZWB9o1w">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../62/">← Linearity in the Parameter is Fried Rice</a> <a class="next" href="../58/">Moderation Effect Analysis is Precaution in Taking Medicine →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

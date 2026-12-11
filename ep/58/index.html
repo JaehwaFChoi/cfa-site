@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Moderation Effect Analysis is Precaution in Taking Medicine — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Moderation Effect Analysis is Precaution in Taking Medicine">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 14. Interaction, moderation and mediation</p>
+<h1>Moderation Effect Analysis is Precaution in Taking Medicine</h1>
+<p class="ep">EP-058</p>
+<section><h2>The image</h2><p>The leaflet in a box of medicine has a section of precautions. Some describe side effects. Others are different: they say that certain conditions change how well the medicine works. Take it with water. Do not take it with milk. Avoid alcohol. Milk is not bad for you in general, and it does nothing to the symptom by itself; the warning is there because milk can weaken the medicine's effect on the symptom. The leaflet is telling you that the effect of the medicine depends on something else.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the medicine = the independent variable (the cause of interest)</li>
+<li>the symptom = the dependent variable</li>
+<li>the medicine's effect on the symptom = the slope of Y on X</li>
+<li>a precaution such as "not with milk" = a moderator: a third variable that changes the strength or direction of that effect</li>
+<li>milk not acting on the symptom itself = the moderator's role is on the effect, not (necessarily) on the outcome</li>
+<li>side effects = other outcomes of the medicine, not moderation</li>
+<li>the manufacturer naming which factors matter, from knowledge of how the drug works = a theory that specifies the moderator in advance</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Moderation</strong> occurs when the relationship between an independent variable X and a dependent variable Y depends on a third variable, the <strong>moderator</strong> M. The moderator can strengthen the effect, weaken it, or even reverse it.</p>
+<p>Statistically, moderation is tested exactly as an interaction is (EP-057): include the product of X and M in the regression,</p>
+<p>Y = b₀ + b₁X + b₂M + b₃(X × M)</p>
+<p>and test whether b₃ differs from zero. The slope of X is b₁ + b₃M; the moderator shifts the slope. One way to say this is that the moderator is an independent variable whose outcome is the slope.</p>
+<p>Suppose a pain medicine lowers a pain score by 3 points on average when taken with water (M = 0) and by only 1 point when taken with milk (M = 1). The slope of the medicine is −3 without milk and −1 with it, so b₃ = −1 − (−3) = +2: milk weakens the effect by 2 points.</p>
+<p>What distinguishes moderation from interaction is not the arithmetic but the claim behind it. Interaction, as a statistical idea, is <strong>symmetric</strong>: if X's effect depends on M, then M's effect depends on X by the same amount, and neither is privileged. Moderation is <strong>directional</strong>. A theory names X as the cause of interest and M as the condition that modifies its effect; often the relationship of X to Y is understood as causal. Some authors describe moderation as a restricted, causal version of interaction. Others use the two words as synonyms. A research report should say which it means.</p>
+<p>Moderation should also be kept apart from <strong>mediation</strong> (EP-059). A moderator changes <em>how strongly</em> X affects Y. A mediator is the path <em>through which</em> X affects Y.</p></section>
+<section><h2>Where it breaks</h2><p>The leaflet's factor acts on the effect and not on the symptom. In data, a moderator usually has its own relationship with the outcome as well, which is why the model includes M on its own (the b₂M term) and not only the product. Leaving out b₂M forces the moderator's direct effect into the interaction and distorts it.</p>
+<p>The manufacturer knows from experiments that milk weakens the medicine. In much research, the "moderation" is found in observational data. A significant product term then shows that the slopes differ across levels of M; it does not show that M causes the difference. Calling it moderation adds a theoretical claim the data alone cannot prove.</p>
+<p>Finally, the leaflet lists a few precautions. A study can test many possible moderators, and some will appear significant by chance. Moderators should be chosen in advance, from theory, and interactions need larger samples to detect than main effects.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What does a moderator change?</li>
+<li>How is moderation tested in regression?</li>
+<li>Without milk the slope is −4; with milk it is −1. What is b₃?</li>
+<li>How does moderation differ from interaction, conceptually?</li>
+<li>How does a moderator differ from a mediator?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The strength or direction of the relationship between X and Y.</li>
+<li>By including the product term X × M (with X and M) and testing its coefficient.</li>
+<li>−1 − (−4) = +3.</li>
+<li>Moderation is directional and theory-driven, naming one variable as the modifier of the other's effect; statistical interaction is symmetric.</li>
+<li>A moderator changes how strongly X affects Y; a mediator is the route through which X affects Y.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=hE1d4qDU6qo">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=hy3qFCvcx7M">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../57/">← Interaction Effect is Answering the “When?” Question</a> <a class="next" href="../59/">Mediation Effect Analysis is Answering the “How?” Question →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

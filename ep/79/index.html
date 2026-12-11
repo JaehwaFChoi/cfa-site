@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Second-order Growth Model is Noise-Canceling Device — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Second-order Growth Model is Noise-Canceling Device">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 16. Nested data and change over time</p>
+<h1>Second-order Growth Model is Noise-Canceling Device</h1>
+<p class="ep">EP-079</p>
+<section><h2>The image</h2><p>Noise-cancelling headphones listen to the world around you, pick out the steady hum of an engine or the rumble of traffic, and remove it, in real time, so that what reaches your ears is mostly the music you wanted. The device cannot change the music. What it does is separate the signal you care about from the noise mixed in with it, so that changes in the music, a quiet passage, a sudden crescendo, come through clearly.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the sound reaching the headphones = the observed scores at each time point</li>
+<li>the music = the true level of the construct at each time</li>
+<li>the hum and rumble = measurement error</li>
+<li>separating music from noise = a measurement model at each time point, built from several indicators</li>
+<li>following the music as it changes = modelling growth in the construct over time</li>
+<li>headphones that cancel noise first, then play = a second-order growth model: measurement model first, growth model on top</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A growth curve model (EP-078) describes how something changes over time. The basic version uses one observed score per occasion, such as a total test score. But observed scores contain <strong>measurement error</strong> (EP-169). When a student's score goes up and down from one occasion to the next, part of that movement is real change and part is noise. A growth model fitted to observed scores mixes the two: error inflates the apparent variation in starting levels and growth rates.</p>
+<p>A <strong>second-order growth model</strong> removes the noise before modelling growth. At each time point, the construct, say reading comprehension, is measured by several indicators, such as three subtests. A measurement model (a factor model) at each time separates what the indicators share, the construct, from what is unique to each, the error. These factors are the <strong>first-order</strong> latent variables. The growth model is then built on top of them: an intercept factor and a slope factor describe how the <em>latent</em> construct changes. Because the growth factors sit above the first-order factors, the model is called <strong>second-order</strong>.</p>
+<p>It is the two-story house again (EP-068): the measurement model is the ground floor, built at every time point, and the growth model is the second floor.</p>
+<p>The payoff is a cleaner picture of change. Suppose the observed scores have reliability 0.75 at each time. In a growth model on observed scores, a quarter of the score variance at each occasion is error, and it leaks into the estimates. In a second-order model, that error is held at the measurement level, and the growth estimates describe the construct itself.</p>
+<p>The same idea extends to nonlinear growth, such as an S-shaped logistic growth curve (EP-061) built on latent variables.</p></section>
+<section><h2>Where it breaks</h2><p>Headphones cancel noise from the outside; the music itself is unchanged. In measurement, the construct is defined by its indicators. If the indicators change meaning over time, for example if a subtest becomes easier for older students for reasons unrelated to the construct, the "music" itself changes. A second-order growth model requires <strong>measurement invariance</strong> over time (EP-089): the indicators must relate to the construct in the same way at every occasion. Without it, apparent growth may be a change in the ruler, not in the student.</p>
+<p>Noise cancellation works with any music. A second-order growth model needs several indicators at each occasion. If only one score per occasion is available, the error cannot be separated this way.</p>
+<p>Finally, the headphones run in real time with no effort from the listener. A second-order growth model is a large model, with many parameters; it needs a reasonable sample size and careful specification, and it can fail to converge.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What problem does a second-order growth model address?</li>
+<li>What are the first-order factors in such a model?</li>
+<li>What does the second-order level describe?</li>
+<li>Why is measurement invariance over time necessary?</li>
+<li>Can a second-order growth model be fitted with one observed score per occasion?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Measurement error in the observed scores mixing with true change.</li>
+<li>The latent construct at each time point, measured by several indicators.</li>
+<li>Growth in the latent construct: its intercept and slope.</li>
+<li>So that change in the latent factor reflects change in the construct, not a change in how the indicators measure it.</li>
+<li>No; it needs several indicators per occasion.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=07cHToOsjVQ">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../149/">← Growth Curve Modeling is a Video</a> <a class="next" href="../69/">Jackknifing is One Stone Handicap Go →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

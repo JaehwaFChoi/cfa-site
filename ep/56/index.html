@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Multicollinearity is UN Security Council Resolution — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Multicollinearity is UN Security Council Resolution">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 13. Multiple regression</p>
+<h1>Multicollinearity is UN Security Council Resolution</h1>
+<p class="ep">EP-056</p>
+<section><h2>The image</h2><p>When the United Nations Security Council votes on a resolution, its five permanent members carry special weight: each can block a substantive resolution with a veto. One might imagine five separate judges, each weighing the issue on its own. They are not. The members have long-standing relationships, shared interests and rivalries, and some of them tend to vote together. Knowing how one member voted often tells you a good deal about how another did. If you tried to work out how much each country's position, on its own, decided the outcome, those ties would make the answer very hard to find.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the resolution = the dependent variable</li>
+<li>each member's vote = an independent variable (predictor)</li>
+<li>members who tend to vote together = predictors that are strongly correlated with each other</li>
+<li>trying to credit the outcome to one member alone = estimating one predictor's coefficient while holding the others constant</li>
+<li>not being able to tell whose position decided it = imprecise, unstable coefficients</li>
+<li>an analyst who looks only at how the members pair up = checking only pairwise correlations, which can miss the problem</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>In multiple regression, we want each predictor to be related to the dependent variable, but not too closely related to the other predictors. <strong>Multicollinearity</strong> is the situation in which one predictor can be predicted, nearly or exactly, from the others.</p>
+<p>Each regression coefficient estimates the effect of its predictor <em>holding the others constant</em> (EP-164). If two predictors almost always move together, the data contain very little information about what happens when one changes and the other does not. The model cannot separate their contributions, and the estimates suffer:</p>
+<ul>
+<li><strong>Less precision.</strong> Standard errors of the affected coefficients grow, so real effects may fail to reach significance.</li>
+<li><strong>Instability.</strong> Small changes in the data can swing the coefficients widely.</li>
+<li><strong>Wrong signs.</strong> A predictor with a positive relationship to the outcome can receive a negative coefficient.</li>
+<li><strong>Collapse.</strong> With perfect collinearity, where one predictor is an exact linear combination of others, least squares has no unique solution. Software then drops a variable or stops with a warning.</li>
+</ul>
+<p>A common diagnostic is the <strong>variance inflation factor</strong>, VIF = 1 / (1 − R²ⱼ), where R²ⱼ is the R² from predicting predictor j from all the other predictors. If R²ⱼ = 0.90, VIF = 10: the variance of that coefficient is ten times what it would be without the overlap, and its standard error about 3.2 times (√10). Values above 5 or 10 are often treated as warning signs. Checking pairwise correlations alone is not enough: a predictor can be an almost exact combination of three others while correlating only moderately with each.</p>
+<p>Remedies include:</p>
+<ul>
+<li>dropping one of a set of redundant predictors, or combining them into one index;</li>
+<li>collecting more data, which shrinks all standard errors;</li>
+<li><strong>centring</strong> predictors before forming products or squares, which reduces the collinearity those terms create;</li>
+<li>replacing correlated predictors with <strong>factor scores</strong> or principal components, which are uncorrelated by construction.</li>
+</ul></section>
+<section><h2>Where it breaks</h2><p>Council members who vote together are not a problem for the council; the resolution still passes or fails. In regression, too, multicollinearity does not damage the model's overall predictions. R² and the predicted values can be perfectly sound. The trouble is only in dividing the credit among the correlated predictors. If the goal is prediction, collinearity may not matter; if the goal is to interpret each coefficient, it matters a great deal.</p>
+<p>Members of the council choose to align. Predictors in a study are usually correlated because of how the world is, or because they measure overlapping things (two tests of the same ability). Removing one of them changes the question the model answers, not just its precision.</p>
+<p>Finally, the council has five permanent members, a fixed and known structure. In regression, collinearity can hide among many predictors, and only diagnostics such as VIF reveal it.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is multicollinearity?</li>
+<li>Name two consequences for the regression coefficients.</li>
+<li>A predictor's R²ⱼ from the other predictors is 0.75. What is its VIF?</li>
+<li>Why is looking at pairwise correlations not enough?</li>
+<li>Does multicollinearity make the model's overall predictions unreliable?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>A situation in which one predictor can be predicted, nearly or exactly, from the other predictors.</li>
+<li>Larger standard errors, unstable estimates, or coefficients with the wrong sign.</li>
+<li>1 / 0.25 = 4.</li>
+<li>A predictor can be a combination of several others while correlating only moderately with each.</li>
+<li>Not necessarily; it mainly affects the individual coefficients, not R² or the predictions.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=dBPktIUz43Y">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=ruqvHSS1g94">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../55/">← Homoscedasticity is Comparing Apples and Oranges</a> <a class="next" href="../67/">Over-fitting is Too Much Talker →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

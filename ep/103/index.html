@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>AIG is Net Fishing — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="AIG is Net Fishing">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/9/">Part IX. Automatic Item Generation</a> · Chapter 24. What AIG is</p>
+<h1>AIG is Net Fishing</h1>
+<p class="ep">EP-103</p>
+<section><h2>The image</h2><p>There are two ways to catch fish. A spear fisher strikes one fish at a time and keeps whichever fish the spear happens to hit. With skill it works, and some fish are still best caught that way. A fishing boat lowers a net and brings up hundreds at once, of every size, and can choose from the catch the sizes it needs.</p>
+<p>If you need exactly the right fish for each of a thousand customers, quickly, you need the net.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>spear fishing = writing items one by one</li>
+<li>the fish the spear happens to hit = the difficulty an item happens to have, known only after field testing</li>
+<li>the net = automatic item generation (AIG) from item models</li>
+<li>a catch of every size = items covering the whole difficulty range</li>
+<li>choosing fish of the right size = selecting items at the difficulty each purpose needs</li>
+<li>a thousand customers each wanting a different size = adaptive testing for many students</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>A test must have the right overall difficulty, and its alternate forms must have the same difficulty. Every year, news stories report exams that were "too hard" or "too easy" compared with the year before. This is the problem of <strong>difficulty balancing</strong>.</p>
+<p>In the traditional approach, items are written, reviewed and calibrated one at a time. A writer cannot know an item's exact difficulty in advance; it is known only after field testing, which takes time. Suppose a team writes 60 items, field tests them, discards 20, and builds Form A from the remaining 40. For high-stakes tests, those 40 cannot be reused next year because they may have been exposed (EP-104), so next year's Form B starts over, with new items of unknown difficulty. Making Form A and Form B equally hard is notoriously difficult; statistical equating can adjust scores afterwards, but only within limits.</p>
+<p>With <strong>AIG</strong>, each item model generates many instances whose difficulties cluster around a typical value with some spread (EP-099). Different item models cover different regions of difficulty. Together, a well-developed set of models can cover the whole <strong>difficulty continuum</strong> tightly, with many items available at each level.</p>
+<p>Two things follow.</p>
+<ul>
+<li><strong>Balancing forms becomes a matter of selection.</strong> If a model's difficulty mean and spread are estimated, items can be drawn so that each new form matches the old one.</li>
+<li><strong>Adaptive testing becomes practical.</strong> In computerized adaptive testing (EP-118) and adaptive practice, each student needs items near their own level. Serving thousands of students at many levels needs items at every location on the scale, either generated in advance or generated on demand.</li>
+</ul>
+<p>A single-digit addition model shows how coverage works. Its easiest instances, like 1 + 1, and its hardest, like 9 + 8, bracket all the others. Calibrating a sample of instances estimates the model's difficulty distribution, and the next model, say two-digit addition with carrying, covers the next region up.</p></section>
+<section><h2>Where it breaks</h2><p>A net catches whatever swims into it, without knowing the size until the catch is on deck. Generated items are not quite like that: an item model is designed to produce a certain range of difficulty, and that design is what makes balancing possible. But if the design is poor, the "catch" may be all one size, or the wrong size.</p>
+<p>Spear fishing is not obsolete. Some items, such as a rich reading passage or an open-ended task, are still best written one at a time, and a good test may combine both kinds.</p>
+<p>Finally, fish sizes can be measured on the deck. Item difficulty is never measured exactly; it is estimated from responses, so models' difficulty distributions must keep being checked as they are used.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is difficulty balancing?</li>
+<li>Why is it hard with items written one at a time?</li>
+<li>How does a set of item models cover the difficulty continuum?</li>
+<li>Why does adaptive testing need many items at every difficulty level?</li>
+<li>Give one limit of the net analogy.</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Making a test, and its alternate forms, have the intended and equal difficulty.</li>
+<li>Each item's difficulty is known only after field testing, and used items often cannot be reused.</li>
+<li>Each model's instances cluster in a region of difficulty; different models cover different regions.</li>
+<li>Each student must receive items near their own ability, and many students need many items without overexposure.</li>
+<li>Generated items' difficulty is designed and must be checked; some items are still best written by hand.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=tcOOt49NlRg">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=yBu4OcZOIPE">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../119/">← Anchor Test Equating is Tiled Roof</a> <a class="next" href="../117/">AIG is Multistage Sampling →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part IX. Automatic Item Generation.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

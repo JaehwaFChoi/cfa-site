@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>EAP Estimate is Return of the Mean — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="EAP Estimate is Return of the Mean">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/7/">Part VII. Bayesian Statistics</a> · Chapter 18. Bayesian inference</p>
+<h1>EAP Estimate is Return of the Mean</h1>
+<p class="ep">EP-075</p>
+<section><h2>The image</h2><p>In statistics classes, the mean gets a bad reputation. Teachers warn that one billionaire walking into a room ruins it, that it hides skew, that it describes no real person. A bestselling book even declared the end of the average. The median and the mode are praised as safer choices.</p>
+<p>Then, in Bayesian estimation, the mean comes back. When we need one number to summarise everything we believe about an unknown value, the most widely used choice is the mean of the posterior distribution. People reach for it again, partly willingly, partly reluctantly, because it is easy to explain, cheap to compute and works well. The old warning still applies: it is the comeback of a veteran who brings both his strengths and his weaknesses.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the warnings about the mean = the mean's known weaknesses: sensitivity to skew and to multiple peaks</li>
+<li>the posterior distribution = everything we believe about the unknown value after seeing the data (EP-072)</li>
+<li>choosing one number to report = a point estimate</li>
+<li>the posterior's peak = the MAP estimate (EP-074)</li>
+<li>the posterior's mean = the EAP estimate: the "return of the mean"</li>
+<li>the veteran's old weakness = EAP is pulled toward the prior mean, and misleads when the posterior is skewed or has several peaks</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Bayesian inference (EP-071) combines a <strong>prior distribution</strong> (EP-073) with the data to produce a <strong>posterior distribution</strong>: a whole distribution of plausible values for an unknown quantity, such as a student's ability. A report usually needs one number. There are three natural summaries:</p>
+<ul>
+<li>the <strong>mode</strong> of the posterior, the single most plausible value: the <strong>MAP</strong> (maximum a posteriori) estimate;</li>
+<li>the <strong>median</strong> of the posterior;</li>
+<li>the <strong>mean</strong> of the posterior: the <strong>EAP</strong> (expected a posteriori) estimate.</li>
+</ul>
+<p>EAP is a <strong>weighted mean</strong>: every possible value is weighted by its posterior probability and the results are added. Suppose a student's ability can only be −1, 0, 1 or 2, with posterior probabilities 0.1, 0.4, 0.3 and 0.2. Then</p>
+<p>EAP = (−1)(0.1) + (0)(0.4) + (1)(0.3) + (2)(0.2) = 0.6</p>
+<p>The MAP is 0, the single most probable value. The two differ because this posterior is skewed to the right.</p>
+<p>When the posterior is symmetric with one peak, mode, median and mean coincide, and the choice does not matter. When it is skewed or has several peaks, they disagree, which is why the shape of the posterior should always be checked before any summary is trusted.</p>
+<p>Why is EAP so popular?</p>
+<ul>
+<li><strong>It is easy to compute.</strong> MAP needs the peak of a function, usually found with derivatives, and the function is often unknown in closed form. The mean only needs a weighted sum, which can be approximated well over a grid of points or from simulated draws.</li>
+<li><strong>It is cheap to update.</strong> A mean can be kept up to date from a running total and a count; a median must be recomputed from the whole sorted set.</li>
+<li><strong>It works well.</strong> On average, it gives small errors, and it always exists, even when the data alone give no finite estimate (for example, a student who answers every item correctly).</li>
+</ul>
+<p>For these reasons, EAP is widely used to score tests in item response theory and in many other applied settings.</p></section>
+<section><h2>Where it breaks</h2><p>A veteran's comeback does not erase old weaknesses. EAP inherits the mean's sensitivity to skew and to multiple peaks: with a two-peaked posterior, the mean can land in the valley between, on a value that is itself unlikely.</p>
+<p>EAP also <strong>shrinks</strong> toward the prior mean. With few data, the prior carries a lot of weight, and EAP estimates for extreme students are pulled toward the middle. That is often useful, since it reduces wild estimates, but it means that estimates for different students are not equally pulled, and a poorly chosen prior biases every estimate. The prior must be chosen with care and reported.</p>
+<p>Finally, the image is of one veteran returning; in practice, the choice among EAP, MAP and other summaries is a decision about which kind of error matters most, not a contest the mean simply wins.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What is the EAP estimate?</li>
+<li>A posterior gives values 0, 1, 2 with probabilities 0.5, 0.3, 0.2. What are EAP and MAP?</li>
+<li>When do mode, median and mean of the posterior coincide?</li>
+<li>Give two practical reasons EAP is widely used.</li>
+<li>Why is EAP called a shrinkage estimate?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The mean of the posterior distribution.</li>
+<li>EAP = 0 + 0.3 + 0.4 = 0.7; MAP = 0.</li>
+<li>When the posterior is symmetric with one peak.</li>
+<li>Any two of: easy to compute, cheap to update, always exists, works well on average.</li>
+<li>It is pulled toward the prior mean, especially when there are few data.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=7nmPwn7rvG0">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../71/">← Bayesian Inference is Finding the Father</a> <a class="next" href="../90/">Psychometrics is Psychometry →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VII. Bayesian Statistics.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

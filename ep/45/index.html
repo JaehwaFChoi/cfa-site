@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Regression Modeling is Salmon Run — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Regression Modeling is Salmon Run">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 12. Simple regression</p>
+<h1>Regression Modeling is Salmon Run</h1>
+<p class="ep">EP-045</p>
+<section><h2>The image</h2><p>Salmon hatch in a river, swim out to sea, and roam the open ocean for years. Then, when it is time to spawn, they turn for home. They swim up the river, leap waterfalls, and arrive at the gravel beds where they were born. However far they wander, they come back.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the salmon scattered across the ocean = data points scattered around</li>
+<li>the river they were born in = the mean</li>
+<li>coming back to where they were born = regression to the mean: values tending back toward the average</li>
+<li>each river having its own salmon = each value of the predictor having its own average outcome</li>
+<li>the average where each group of salmon gathers = a conditional mean: the mean of y at a given value of x</li>
+<li>the line through those gathering points = the regression line</li>
+<li>modelling where the salmon return, not every fish's route = modelling averages, not individual values</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The word <strong>regression</strong> means going back. To understand regression modelling, ask: going back to where? The answer is: to the mean.</p>
+<p>The idea comes from Francis Galton, who studied the heights of parents and their grown children in the nineteenth century. He noticed that very tall fathers tended to have sons who were tall, but on average less tall than their fathers; very short fathers had sons who were short, but less short. The sons' heights went back part of the way toward the average height of everyone. He called this <strong>regression to the mean</strong>.</p>
+<p>Galton's charts also show the second idea, the one regression modelling is built on. Take all the fathers who are about 170 cm tall. Their sons' heights are spread out, but they cluster around an average. Take the fathers who are about 180 cm; their sons cluster around a different, higher average. Each group has its own centre. That centre is a <strong>conditional mean</strong>: the average of the outcome (the son's height) <em>given</em> a value of the predictor (the father's height).</p>
+<p>A <strong>regression model</strong> describes those conditional means. Instead of trying to account for every individual son, it asks how the average son's height changes as the father's height changes. When the conditional means fall roughly on a straight line, the model is a <strong>linear regression</strong>:</p>
+<p>predicted y = intercept + slope × x</p>
+<p>The line is fitted so that it passes as close as possible to the data (EP-047, EP-048). For any value of x, the line gives the predicted y: the estimated average for people with that x.</p>
+<p>Suppose fathers in a population average 175 cm and sons have the same average. If the fitted line predicts that sons of 185 cm fathers average 180 cm, the sons are 5 cm above the mean, while their fathers were 10 cm above it. That is regression to the mean, read straight off the line: the predicted value is pulled back toward the average whenever the correlation is less than perfect.</p></section>
+<section><h2>Where it breaks</h2><p>A salmon returns to its own river, the place where that one fish was born. Regression to the mean is not about individuals returning anywhere. Some sons of tall fathers are taller still. The pull toward the mean is a statement about averages: across many sons, the group average lies closer to the mean than the fathers' heights did.</p>
+<p>Regression to the mean also works in both directions. Fathers of very tall sons are, on average, less tall than their sons. No force pulls people toward the average. It happens whenever two measures are imperfectly correlated: an extreme value on one is, on average, paired with a less extreme value on the other. This is why a class that scores very low on one test often does better on the next, with or without any help. Mistaking that rebound for the effect of a programme is a classic error.</p>
+<p>Finally, the name "regression" stayed with the method for historical reasons. Most regression models today have nothing to do with heredity or with anything going back. The core idea that remains is the conditional mean: the model of how the average outcome changes with the predictor.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In regression modelling, regressing toward what?</li>
+<li>What is a conditional mean?</li>
+<li>Fathers 190 cm tall (mean 175) have sons who average 184 cm (mean 175). Is this regression to the mean? Why?</li>
+<li>Does regression to the mean mean every son of a tall father is shorter than his father?</li>
+<li>A class scores far below average on a test and much better on the next, with no help in between. What might explain it?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Toward the mean.</li>
+<li>The average of the outcome among cases with a given value of the predictor.</li>
+<li>Yes; the sons are 9 cm above the mean, closer to it than their fathers' 15 cm.</li>
+<li>No; it is a statement about the group average, not about every individual.</li>
+<li>Regression to the mean: an extreme first score is, on average, followed by a less extreme one.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=GgA1OQ9RW1A">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=NUu-gdJ5FYk">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../36/">← Paired Sample t-Test is Before and After Comparison</a> <a class="next" href="../48/">Best Fitting Line is Military Demarcation Line →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

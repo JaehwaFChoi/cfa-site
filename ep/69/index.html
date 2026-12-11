@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Jackknifing is One Stone Handicap Go — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Jackknifing is One Stone Handicap Go">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 17. Resampling</p>
+<h1>Jackknifing is One Stone Handicap Go</h1>
+<p class="ep">EP-069</p>
+<section><h2>The image</h2><p>In the board game Go, players of unequal strength can still have a close game. The weaker player, who takes black, places some stones on the board before play begins: nine stones for a large gap in strength, fewer for a smaller one. The smallest handicap is a single stone. Play is otherwise the same game; one small change at the start shifts the balance just enough.</p></section>
+<section><h2>In Korea</h2><p>Go (바둑) is a widely played game in Korea, and many Korean readers learned the handicap system as children. The match between a Go program and a top Korean professional in 2016 made the game familiar to people who had never played it. For readers new to Go, the card's image needs only this: a weaker player is given one stone in advance, and the game otherwise proceeds as usual.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>a full game = an analysis of the full sample of n cases</li>
+<li>the one-stone handicap = a single case taken out of the sample</li>
+<li>playing the game again with that small change = recomputing the statistic on the n − 1 remaining cases</li>
+<li>doing this once for each case = the n leave-one-out samples</li>
+<li>how much the result shifts from game to game = the variability of the statistic: its standard error</li>
+<li>the nine-stone handicap = bigger changes, as in other resampling methods such as the bootstrap</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>The <strong>jackknife</strong> estimates how much a statistic would vary from sample to sample, using only the sample in hand. It works by leaving out one case at a time:</p>
+<ol>
+<li>Compute the statistic on the full sample of n cases.</li>
+<li>Remove case 1 and compute it on the remaining n − 1. Put case 1 back, remove case 2, and so on, until each of the n cases has been left out once.</li>
+<li>Use the spread of these n "leave-one-out" estimates to estimate the <strong>standard error</strong>, and their average to estimate the <strong>bias</strong> of the statistic.</li>
+</ol>
+<p>The jackknife standard error is</p>
+<p>SE = √[ (n − 1)/n × Σ(θᵢ − θ̄)² ]</p>
+<p>where θᵢ is the estimate without case i and θ̄ is their average.</p>
+<p>Take four scores: 2, 4, 6 and 9, with mean 5.25. Leaving each out in turn gives means of 6.33, 5.67, 5.00 and 4.00. Their squared deviations from 5.25 add up to about 2.97; times 3/4 that is 2.23, and its square root is about 1.49. The usual formula for the standard error of a mean, s/√n, gives the same 1.49. For the mean, the jackknife reproduces the textbook answer exactly, which is reassuring; its value lies in statistics for which no simple formula exists.</p>
+<p>The jackknife is a close relative of the <strong>bootstrap</strong> (EP-070), which draws many samples of size n <em>with replacement</em> from the data. The jackknife makes the smallest possible change, one case at a time, and it needs only n recalculations, always the same ones.</p>
+<p>The factor (n − 1)/n in the formula is a reminder of the n − 1 in the sample variance (EP-034): the leave-one-out samples overlap heavily, so their spread must be scaled up to reflect real sample-to-sample variation.</p></section>
+<section><h2>Where it breaks</h2><p>In Go, a one-stone handicap is a choice made to balance a game. In statistics, leaving out one case is not about fairness: it is a systematic way of seeing how much each case influences the result. A by-product is useful in itself: a case whose removal changes the estimate a lot is an influential case worth inspecting.</p>
+<p>The English recording describes the jackknife as more accurate than the bootstrap in small samples. That is too strong. The two often agree; the jackknife is older (developed in the mid-twentieth century) and simpler, but it can fail badly for statistics that are not smooth functions of the data, such as the median, where the bootstrap does better. For most purposes today the bootstrap is the more general tool, and the jackknife's main uses are standard errors and bias correction for smooth statistics, and leave-one-out checks.</p>
+<p>Finally, a Go handicap balances two players. The jackknife cannot make a small or unrepresentative sample represent the population better: like the bootstrap, it works entirely within the data it is given.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>How many leave-one-out samples does the jackknife use for n = 30?</li>
+<li>What size is each of those samples?</li>
+<li>How does the jackknife differ from the bootstrap in how it builds new samples?</li>
+<li>For which kind of statistic can the jackknife perform poorly?</li>
+<li>Can the jackknife fix an unrepresentative sample?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>30.</li>
+<li>29.</li>
+<li>The jackknife removes one case at a time; the bootstrap draws many samples of size n with replacement.</li>
+<li>Non-smooth statistics, such as the median.</li>
+<li>No; it works only within the sample it has.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=m1GyRDOyTro">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=C-22av69BX0">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../79/">← Second-order Growth Model is Noise-Canceling Device</a> <a class="next" href="../70/">Bootstrapping is Data Cloning →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

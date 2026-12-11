@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Logistic Regression is Chicken Sexing Model — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Logistic Regression is Chicken Sexing Model">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 15. Beyond the straight line</p>
+<h1>Logistic Regression is Chicken Sexing Model</h1>
+<p class="ep">EP-060</p>
+<section><h2>The image</h2><p>At a hatchery, newly hatched chicks must be sorted by sex within hours, because the egg industry raises only the females. The job falls to a chick sexer, a person trained for years to tell a male chick from a female by a quick look and touch. Skilled sexers work fast and are said to be right about 98 times in 100; machines that do the same task are now being introduced. Every chick goes into one of two boxes, and what matters most about a sexer is how often the chick lands in the right one.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>each chick = one case</li>
+<li>male or female = a dependent variable with two values, coded 0 and 1</li>
+<li>the features the sexer looks at = the independent variables</li>
+<li>the sexer's judgement = the model's prediction</li>
+<li>how sure the sexer is about a given chick = the predicted probability of category 1</li>
+<li>dropping the chick into one box or the other = classifying by a cutoff, usually 0.5</li>
+<li>how often the box is right = classification accuracy</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>Many outcomes have only two values: pass or fail, alive or dead, promoted or not, disease or no disease, right or wrong on a test item. <strong>Logistic regression</strong> models such outcomes from one or more predictors.</p>
+<p>Ordinary linear regression would predict values below 0 or above 1, which make no sense as probabilities. Logistic regression instead passes the familiar linear combination through the <strong>logistic function</strong> (EP-061), an S-shaped curve bounded by 0 and 1:</p>
+<p>p = 1 / (1 + e^−(b₀ + b₁X))</p>
+<p>where p is the probability that the case belongs to category 1. Equivalently, the model is linear in the <strong>log-odds</strong>: log(p / (1 − p)) = b₀ + b₁X. Each coefficient says how much the log-odds change for a one-unit change in its predictor. The coefficients are estimated by <strong>maximum likelihood</strong> (EP-063), not least squares.</p>
+<p>Suppose a model to predict passing an exam from hours of study gives b₀ = −1.5 and b₁ = 0.5. For a student who studies 5 hours, b₀ + b₁X = 1.0, and p = 1 / (1 + e^−1) ≈ 0.73. The model predicts a 73% chance of passing; with a cutoff of 0.5, the student is classified as "pass".</p>
+<p>Because the model ends in a classification, its quality is judged by a <strong>classification table</strong>, which crosses actual against predicted categories. Suppose 1,000 chicks, 500 of each sex, coding female = 1, and a classifier that gets 470 females and 480 males right:</p>
+<ul>
+<li>accuracy = (470 + 480) / 1,000 = 95%;</li>
+<li><strong>sensitivity</strong>, the share of actual 1s classified as 1, = 470 / 500 = 94%;</li>
+<li><strong>specificity</strong>, the share of actual 0s classified as 0, = 480 / 500 = 96%.</li>
+</ul>
+<p>Logistic regression is one of the most widely used methods in statistics and one of the building blocks of machine learning.</p></section>
+<section><h2>Where it breaks</h2><p>A chick sexer gives a verdict, male or female. Logistic regression first gives a <strong>probability</strong>, and the verdict comes only from choosing a cutoff. Move the cutoff and the classification table changes: a lower cutoff raises sensitivity and lowers specificity. The probability is often more useful than the verdict.</p>
+<p>The sexer is judged by accuracy because the two sexes are about equally common. When one category is rare, accuracy misleads: if 95 of 100 cases are 0, a model that always says 0 is 95% accurate and useless. Sensitivity, specificity and related measures then matter more.</p>
+<p>The sexer learns from years of examples without writing a rule down. Logistic regression is an explicit equation whose coefficients can be read and tested, which is its strength. It also assumes that the log-odds are a straight-line function of the predictors; when that is wrong, the model can be wrong in a systematic way.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>Why is linear regression unsuitable for a two-valued outcome?</li>
+<li>What does a logistic regression coefficient change?</li>
+<li>b₀ = −2, b₁ = 1, X = 2. What is the predicted probability?</li>
+<li>200 actual 1s, of which 150 are classified as 1. What is the sensitivity?</li>
+<li>Why can accuracy be misleading?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>It can predict values below 0 or above 1, which are not valid probabilities.</li>
+<li>The log-odds of category 1, per unit change in the predictor.</li>
+<li>b₀ + b₁X = 0, so p = 0.5.</li>
+<li>150 / 200 = 75%.</li>
+<li>When one category is rare, a model that always predicts the common category can score high accuracy while detecting nothing.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=9DRkEknAqRI">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=2CfPLYyMg2Y">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../59/">← Mediation Effect Analysis is Answering the “How?” Question</a> <a class="next" href="../61/">Logistic Equation is Growth Model →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

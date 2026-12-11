@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Occam&#x27;s Razor is Minimalism — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Occam&#x27;s Razor is Minimalism">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 13. Multiple regression</p>
+<h1>Occam&#x27;s Razor is Minimalism</h1>
+<p class="ep">EP-052</p>
+<section><h2>The image</h2><p>Minimalism has become a popular way to live: own fewer things, keep only what you use, clear the shelves. Its followers say the point is not emptiness for its own sake. With less clutter, they can see what matters and decide more deliberately. A room full of things you do not need makes every choice harder.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>clearing out what you do not need = removing parameters or predictors the data do not justify</li>
+<li>a cluttered room = an overly complex model</li>
+<li>deciding more clearly with fewer things = a simpler model that is easier to interpret and generalizes better</li>
+<li>"keep it only if it earns its place" = the principle of parsimony, Occam's razor</li>
+<li>a tool that charges rent for each thing you keep = a fit index that penalizes complexity (adjusted R², AIC, BIC)</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Occam's razor</strong> is the principle of <strong>parsimony</strong>: when two explanations account for the evidence equally well, prefer the simpler one. It is named after William of Ockham, a fourteenth-century English Franciscan friar, and is often paraphrased as "the simplest adequate explanation is usually the best." The razor shaves away assumptions an explanation does not need.</p>
+<p>In statistical modelling, the razor guards against <strong>overfitting</strong>. A model can always be made to fit the data in hand better by adding more: more predictors, more parameters, more bends in a curve. In multiple regression, R² never goes down when a predictor is added (EP-051), even if the predictor is random noise. Push this far enough and the model fits every wiggle of the data. With 10 data points, a polynomial with 10 coefficients (degree 9) can pass through every point exactly, R² = 1, even if the true relationship is a straight line.</p>
+<p>Such a model has learned the sample, including its noise, rather than the pattern behind it. Applied to a new sample, it performs badly: the wiggles it learned are not there. An <strong>overfitted model</strong> contains more parameters than the data can justify, and it loses <strong>generalizability</strong>. Too much is never enough, and in modelling too much is often worse.</p>
+<p>Statisticians have therefore built the razor into their tools. Measures of fit that charge a price for complexity reward a model only if the added parts earn their keep:</p>
+<ul>
+<li><strong>adjusted R²</strong> lowers R² according to the number of predictors (EP-053);</li>
+<li>information criteria such as <strong>AIC</strong> and <strong>BIC</strong> balance fit against the number of parameters, with BIC charging more heavily;</li>
+<li>in structural equation modelling, <strong>parsimony-based fit indices</strong> do the same for latent variable models.</li>
+</ul>
+<p>The practical rule follows: add a predictor or parameter only when you can justify it, by theory and by a real gain in fit.</p></section>
+<section><h2>Where it breaks</h2><p>A minimalist chooses to own less as a way of life. Parsimony in modelling is not a preference for having less: it is a rule for choosing between explanations that fit about equally well. A model that is too simple, leaving out a predictor that really matters, is biased, and no amount of simplicity makes up for that. The razor cuts what is unnecessary, not what is inconvenient.</p>
+<p>Simplicity is also not proof of truth. The simpler model is a better bet, not a guaranteed answer. Some real phenomena are complicated, and a model that ignores that will be wrong in a simple way.</p>
+<p>Finally, "simple" is not always easy to measure. Counting predictors works for regression, but in other models complexity has many forms, and different fit indices count it differently. AIC and BIC can disagree about the same pair of models.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>State Occam's razor in your own words.</li>
+<li>Why does adding predictors always raise R², and why is that a problem?</li>
+<li>What is an overfitted model?</li>
+<li>Name two measures that penalize model complexity.</li>
+<li>Should you always choose the model with fewer predictors?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>Of explanations that fit the evidence about equally well, prefer the simplest.</li>
+<li>Each new predictor can absorb some leftover variability, even by chance; the model may fit noise and generalize badly.</li>
+<li>A model with more parameters than the data can justify, fitted to the sample's noise rather than its pattern.</li>
+<li>Adjusted R², AIC, BIC (or parsimony-based fit indices).</li>
+<li>No; only when it fits about as well. Leaving out a needed predictor biases the model.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=kGTnksQ9g-M">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=KVlfappVjO4">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../53/">← Adjusted R Squared is Amazon Add-on Item</a> <a class="next" href="../54/">Beta Weight is Standardized Weight →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

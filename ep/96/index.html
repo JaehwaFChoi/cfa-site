@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Adapting AIG is Coffee Business Restructuring — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Adapting AIG is Coffee Business Restructuring">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/9/">Part IX. Automatic Item Generation</a> · Chapter 26. AIG in practice</p>
+<h1>Adapting AIG is Coffee Business Restructuring</h1>
+<p class="ep">EP-096</p>
+<section><h2>The image</h2><p>A barista opens a coffee shop. She earns her licence, builds up regular customers who each like their latte or mocha a certain way, and makes the shop cosy with music and a cat by the window. Every cup is made by hand; the business is measured in cups.</p>
+<p>Years later she decides to stop serving coffee and start making coffee machines. It sounds like the same business, since it is still coffee, but almost nothing carries over. She needs engineers instead of baristas, parts suppliers instead of bean roasters, factories and service contracts instead of a counter. She sells machines that will make thousands of cups for other people. The unit of the business has changed from the cup to the machine.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the coffee shop = a traditional testing programme</li>
+<li>each cup made by hand = each item written by hand</li>
+<li>the coffee machine = the item model (EP-100)</li>
+<li>the cups a machine makes = item instances: the items an item model generates</li>
+<li>a range of machines with different functions = an item model bank: many kinds of models</li>
+<li>changing from serving coffee to making machines = restructuring the programme around AIG</li>
+<li>customers asking whether their coffee came from a machine = test users asking about the quality of generated items</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p>When a testing programme adopts <strong>automatic item generation</strong> (AIG), the biggest change is not a new tool but a new <strong>unit of production and management</strong>. The unit is no longer the item; it is the <strong>item model</strong>, which digitally produces items. Everything organized around items has to be reorganized around item models.</p>
+<p>What changes?</p>
+<ul>
+<li><strong>People and skills.</strong> Writing a good item and building a good item model are different jobs. Item modellers need content knowledge, an understanding of what makes items easy or hard, and the ability to express rules a computer can use.</li>
+<li><strong>Stock.</strong> Instead of an item bank, the programme keeps an <strong>item model bank</strong>: models of many kinds, each able to produce many instances.</li>
+<li><strong>Costs.</strong> The cost of each item falls toward zero, while each item model is expensive to design, validate, maintain and protect. Suppose a hand-written item costs 300 dollars, and an item model costs 6,000 dollars and yields 200 usable items: the cost per item is 30 dollars, but only if the programme needs all 200.</li>
+<li><strong>Demand.</strong> A machine assumes mass production. A programme that used to test about 40 items once a year must open new uses, such as frequent practice tests or adaptive tests, or the investment never pays.</li>
+<li><strong>Quality focus.</strong> Review shifts from the qualities of each item to the properties of each model: does every instance measure the same thing at the expected difficulty?</li>
+</ul>
+<p>The change is organization-wide. Departments for assessment, curriculum and accountability, or a whole test publisher, may need to restructure. Moving too fast takes on too much risk; moving too late means falling behind as others adopt the new process. The decision deserves careful, professional evaluation.</p></section>
+<section><h2>Where it breaks</h2><p>A coffee business can switch completely from cups to machines. A testing programme usually cannot: some content will always be written by hand, and item models and individual items will live side by side for a long time.</p>
+<p>Coffee from a good machine is reliably good, and customers can taste it. Generated items are not automatically good, and test takers cannot tell. Their quality has to be shown with evidence for each model (EP-095).</p>
+<p>Finally, the barista changes business by her own choice. In assessment, restructuring affects test takers, teachers and staff who did not choose it, so the reasons and the evidence should be shared openly.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What becomes the unit of production when a programme adopts AIG?</li>
+<li>What is an item instance?</li>
+<li>An item model costs 4,000 dollars and yields 100 usable items. What is the cost per item?</li>
+<li>Why does AIG need new demand to pay off?</li>
+<li>Give one reason a programme cannot switch entirely to item models.</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The item model.</li>
+<li>An item generated from an item model.</li>
+<li>40 dollars, if all 100 are used.</li>
+<li>Item models are costly up front and only pay off when many items are needed.</li>
+<li>Some content will still be best written by hand, and models need time to build and validate.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=cnXuzNhvgWA">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=mltN_c3cfIc">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../108/">← Item Modeling for Multiple-Choice Items is Distractor Modeling</a> <a class="next" href="../124/">AIG is GoD →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part IX. Automatic Item Generation.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

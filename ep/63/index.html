@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Maximum Likelihood Estimation is Sherpa — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Maximum Likelihood Estimation is Sherpa">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · Chapter 15. Beyond the straight line</p>
+<h1>Maximum Likelihood Estimation is Sherpa</h1>
+<p class="ep">EP-063</p>
+<section><h2>The image</h2><p>Climbing a Himalayan peak is dangerous and demands skill, so expeditions often rely on Sherpa guides, from the people of the high valleys on the Nepal–Tibet border who are renowned as mountaineers. A guide does not know the route in advance as a line on a map. In cloud or snow, the guide reads the slope underfoot at each point and decides two things: which way is up, and how far to go before checking again. If a step goes too far and the ground starts to fall away, the guide steps back. Step by step, the party reaches the summit.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the mountain = the likelihood function over possible parameter values</li>
+<li>the height at any point = the likelihood of the data for those parameter values</li>
+<li>the summit = the maximum likelihood estimate</li>
+<li>the starting camp = the starting values of the parameters</li>
+<li>reading the slope underfoot = the first derivative: which direction raises the likelihood</li>
+<li>judging how far to step = the second derivative: how big the next step should be</li>
+<li>stepping back after overshooting = correcting an estimate that went too far</li>
+<li>the guide = the algorithm, built from mathematics and run by a computer</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Maximum likelihood estimation</strong> (MLE) chooses the parameter values that make the observed data most probable. It begins by writing down a probability model and from it the <strong>likelihood function</strong>: the probability of the data as a function of the parameters. The estimates are the values at which that function reaches its highest point.</p>
+<p>A simple example: a coin lands heads 7 times in 10 tosses. If the probability of heads is p, the likelihood of this result is proportional to p⁷(1 − p)³. Try a few values: at p = 0.5 it is about 0.00098; at p = 0.6, 0.00179; at p = 0.7, 0.00222; at p = 0.8, 0.00168. The summit is at p = 0.7, the maximum likelihood estimate, which is what intuition says.</p>
+<p>In ordinary linear regression, least squares (EP-047) has a <strong>closed-form</strong> solution: one calculation gives the best intercept and slope, like a route fixed in advance on a map. For many other models, such as logistic regression (EP-060), there is no such formula. The summit must be found by climbing:</p>
+<ol>
+<li>Start from initial values of the parameters.</li>
+<li>Compute the <strong>first derivative</strong> of the log-likelihood (the gradient). Its sign says which way is uphill.</li>
+<li>Use the <strong>second derivative</strong> (the Hessian) to judge how far to step. Where the hill curves sharply, take a small step; where it is gentle, a larger one.</li>
+<li>Move, and repeat until the steps become tiny: the algorithm has <strong>converged</strong>.</li>
+</ol>
+<p>This is the logic of the Newton–Raphson method and its relatives, which statistical software runs behind every logistic regression, multilevel model and structural equation model.</p>
+<p>For linear regression with normally distributed errors, maximum likelihood and least squares give the same estimates of the intercept and slopes.</p></section>
+<section><h2>Where it breaks</h2><p>A good guide knows the mountain and can see beyond the next step. The algorithm sees only the slope and curvature where it stands. If the likelihood has several peaks, it can climb the nearest one and stop, never seeing a higher summit beyond. Starting values matter, and complex models are often fitted several times from different starting points.</p>
+<p>A guide adjusts to snow and wind. The algorithm can fail outright: it may not converge, or climb toward a parameter of infinite size, as happens in logistic regression when one predictor perfectly separates the two outcomes. Software then gives warnings that need attention, not dismissal.</p>
+<p>Finally, reaching the summit does not mean the mountain was the right one. The estimates are the best only <em>under the chosen probability model</em>. If the model is wrong, the maximum likelihood estimates are confidently wrong.</p>
+<p>And Sherpa is the name of a people, not a job: many Sherpas work as guides, but the word names a community with its own language and history.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>What does maximum likelihood estimation maximize?</li>
+<li>A coin lands heads 3 times in 10. What is the maximum likelihood estimate of p?</li>
+<li>Why can least squares in linear regression be solved in one step, while logistic regression needs iteration?</li>
+<li>What do the first and second derivatives tell the algorithm?</li>
+<li>Why might the algorithm stop at the wrong peak?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The likelihood: the probability of the observed data as a function of the parameters.</li>
+<li>0.3.</li>
+<li>Least squares in linear regression has a closed-form solution; the logistic likelihood has none.</li>
+<li>The first derivative gives the direction uphill; the second helps decide how far to step.</li>
+<li>It sees only the local slope, so it can climb a local peak and miss a higher one.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=IbLh3JGY3so">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=GaEh74tVvao">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../61/">← Logistic Equation is Growth Model</a> <a class="next" href="../64/">Multilevel Model is Trouble-solver for Regression Model →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>
