@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Automatic Item Generation is Fish-shaped Breads — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Automatic Item Generation is Fish-shaped Breads">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/9/">Part IX. Automatic Item Generation</a> · Chapter 24. What AIG is</p>
+<h1>Automatic Item Generation is Fish-shaped Breads</h1>
+<p class="ep">EP-098</p>
+<section><h2>The image</h2><p>On winter streets, a vendor pours batter into a hinged iron pan with fish-shaped moulds, adds a spoon of sweet red-bean paste, closes the pan and turns it over a flame. A minute later, out come a dozen warm breads, each shaped like a fish, each almost exactly like the others. The pan does the shaping; the vendor does everything else.</p>
+<p>And, as every child eventually learns, there is no fish in fish-shaped bread.</p></section>
+<section><h2>In Korea</h2><p>Fish-shaped bread, 붕어빵, is one of Korea's best-known winter street foods; similar breads are sold in Japan and elsewhere. "Like 붕어빵" is a common Korean way to say two people look alike, and the joke that 붕어빵 has no 붕어 (carp) in it is familiar to everyone. English readers can picture any waffle iron or cookie mould that turns out identical shapes.</p></section>
+<section><h2>Mapping</h2><ul>
+<li>the pan with fish-shaped moulds = the item model (EP-100)</li>
+<li>each bread = a generated item instance</li>
+<li>breads all alike in shape = isomorphic items: the same form, similar difficulty</li>
+<li>a dozen at once = efficient production of many parallel items</li>
+<li>the vendor pouring, filling and turning = the human work of building and running the model</li>
+<li>no fish in the fish bread = little "automation" in automatic item generation: the core work is done by people</li>
+</ul></section>
+<section><h2>The concept, plainly</h2><p><strong>Automatic item generation</strong> (AIG) produces many items from one item model. The process is very like the pan: once the mould is made, it shapes many similar items quickly. Items made from one model share the same structure and differ only in the parts the model allows to vary, such as numbers, names or objects. When the model is well built, these <strong>isomorphic items</strong> (EP-101) also have similar difficulty. That is valuable whenever many comparable items are needed: parallel test forms, practice sets with fresh questions, or large item banks for adaptive testing.</p>
+<p>Now the second lesson: there is no fish in fish bread, and there is less automation in AIG than its name suggests. The computer does the generating, combining the parts of the model into every allowed item in seconds. But the core task, <strong>item modelling</strong>, is done by people: deciding what the item measures, which parts may vary and within what limits, which combinations would be nonsense, and how each variation affects difficulty. Item modelling can even be done without a computer at all, and it often takes more careful human work than writing one item by hand. Generating every possible combination by program is fast, but it is not intelligence.</p>
+<p>So when a system calls itself "automatic", the right question is: <em>which part</em> is automated? Usually the answer is the last, easiest step. Machines can help with the coding of a model, but relying on them too much raises errors and overall cost; generated items still need human review. A few generated items are only made when they are needed and then discarded, which keeps the item store small; the model, not the items, is what the programme keeps (EP-096).</p></section>
+<section><h2>Where it breaks</h2><p>Breads from one pan are almost identical. Items from one model look alike but need not behave alike: changing a number from 12 to 17 can make a problem harder, and two names can carry different cultural familiarity. Similar shape does not guarantee similar difficulty; that has to be checked with data (EP-095).</p>
+<p>A pan has one shape. An item model can have many slots, each with many values, and the number of items multiplies quickly: a model with three slots of five values each produces 5 × 5 × 5 = 125 items, some of which may be odd or unusable.</p>
+<p>Finally, the vendor's skill shows in every bread. An item modeller's skill is invisible in any single item; it shows only in how the whole family of items performs.</p></section>
+<section><h2>Check yourself</h2><ol>
+<li>In the analogy, what is the pan?</li>
+<li>What are isomorphic items?</li>
+<li>Which part of AIG is usually automated, and which is done by people?</li>
+<li>A model has two slots with 6 and 4 values. How many items can it generate?</li>
+<li>Why do items from one model not always have the same difficulty?</li>
+</ol><details><summary>Answers</summary><ol>
+<li>The item model.</li>
+<li>Items with the same structure that differ only in permitted parts and have similar difficulty.</li>
+<li>Generation is automated; item modelling (defining the structure, variations and rules) is done by people.</li>
+<li>6 × 4 = 24.</li>
+<li>Changes in the varying parts, such as numbers or names, can change what the item demands.</li>
+</ol></details></section>
+<section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=n-bt0IY2ChE">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=tynaa9zcx2o">video (ko): Original video</a></li></ul></section>
+<nav class="prevnext"><a href="../93/">← Defining AIG is Hitting Moving Target</a> <a class="next" href="../95/">Automatic Item Generation is Double-edged Sword →</a></nav>
+<aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part IX. Automatic Item Generation.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>
