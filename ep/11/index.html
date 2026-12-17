@@ -24,30 +24,10 @@
 <li>the trimmed body = the middle half of the scores</li>
 <li>the length of the trimmed body = the interquartile range: Q3 minus Q1</li>
 </ul></section>
-<section><h2>The concept, plainly</h2><p>The simplest measure of spread is the <strong>range</strong>: the largest score minus the smallest. It is easy to compute, but it rests entirely on the two most extreme scores. One unusually high or low score can make the range much larger, even if every other score sits close together.</p>
-<p>The <strong>interquartile range (IQR)</strong> fixes this by trimming. It cuts off the lowest quarter and the highest quarter of the scores and measures only the middle half:</p>
-<p>IQR = Q3 − Q1</p>
-<p>Q1 is the score with about 25 percent of the scores below it; Q3 is the score with about 75 percent below it. The IQR is the width of the band that holds the central 50 percent of the data. It is also called the <strong>midspread</strong> or the <strong>H-spread</strong>.</p>
-<p>An example: suppose the smallest score is 1, the largest 16, Q1 is 4 and Q3 is 12. The range is 16 − 1 = 15. The IQR is 12 − 4 = 8. If the largest score were 60 instead of 16, the range would jump to 59, while the IQR would stay at 8.</p>
-<p>That is the IQR's main strength. Because it ignores the extreme quarters, it is <strong>robust</strong>: little affected by outliers. It pairs naturally with the median, which is robust for the same reason, and the two are the usual summary for skewed data. In a box plot, the box itself is the IQR. A common rule of thumb also uses the IQR to flag possible outliers: scores more than 1.5 IQRs below Q1 or above Q3.</p></section>
-<section><h2>Where it breaks</h2><p>People throw away a fish's head and tail; statisticians should not throw away extreme scores. The IQR ignores them <em>for the purpose of measuring typical spread</em>, but the extremes may be the most important scores in the data, and they still need to be looked at and explained.</p>
-<p>Not every cook trims the same way, either. In many kitchens, Korean ones included, the head and tail are prized and eaten. The IQR is one choice of trimming among several; other measures cut less or more, and the standard deviation uses every score.</p>
-<p>Finally, the IQR says how wide the middle is, not how the scores are spread inside it or beyond it. Two data sets with the same IQR can have very different tails.</p></section>
-<section><h2>Check yourself</h2><ol>
-<li>How is the range computed, and what is its weakness?</li>
-<li>How is the interquartile range computed?</li>
-<li>What share of the scores lies between Q1 and Q3?</li>
-<li>Min 2, Q1 10, Q3 18, max 50. What are the range and the IQR?</li>
-<li>Why is the IQR called robust?</li>
-</ol><details><summary>Answers</summary><ol>
-<li>Maximum minus minimum; it depends entirely on the two most extreme scores.</li>
-<li>Q3 minus Q1.</li>
-<li>About 50 percent, the middle half.</li>
-<li>Range 48; IQR 8.</li>
-<li>It is little affected by extreme scores, because it ignores the top and bottom quarters.</li>
-</ol></details></section>
 <section><h2>Watch and listen</h2><ul><li><a href="https://www.youtube.com/watch?v=ttTMYQ1ahMQ">video (en): Original video</a></li><li><a href="https://www.youtube.com/watch?v=HSUhJxKWQLA">video (ko): Original video</a></li></ul></section>
-<nav class="prevnext"><a href="../10/">← Quartile is 25 Cents</a> <a class="next" href="../142/">Deviation is Relative Grading →</a></nav>
+<aside class="book-note"><p>The full card, with the concept in plain words, where the analogy breaks and
+questions to check yourself, is in the book. <a href="../../book/">About the book</a></p></aside>
+<nav class="prevnext"><a href="../10/">← Quartile is 25 Cents</a> <a class="next" href="../218/">Box Plot is the Price Summary on a Hotel Booking Site →</a></nav>
 <aside class="backlink"><p>From the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part II. Describing Data.</p></aside>
 </main>
 <footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
