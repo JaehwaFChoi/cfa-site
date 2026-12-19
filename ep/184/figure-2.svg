@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="64" y="158" width="330" height="500" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="60" y="150" width="330" height="500" rx="18" fill="#FFFFFF"/>
+<path d="M60,168a18,18 0 0 1 18,-18h294a18,18 0 0 1 18,18v-4v0h-330Z" fill="#9C8C7E"/>
+<rect x="60" y="150" width="330" height="500" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<ellipse cx="225" cy="240" rx="34" ry="34" fill="#F6EFE2"/>
+<ellipse cx="225" cy="232" rx="12" ry="12" fill="#9C8C7E"/>
+<path d="M203,264 C205,244 245,244 247,264 Z" fill="#9C8C7E"/>
+<text x="225" y="420" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">70 out of 100</text>
+<rect x="434" y="158" width="710" height="500" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="430" y="150" width="710" height="500" rx="18" fill="#FFFFFF"/>
+<path d="M430,168a18,18 0 0 1 18,-18h674a18,18 0 0 1 18,18v-4v0h-710Z" fill="#2F7F74"/>
+<rect x="430" y="150" width="710" height="500" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<ellipse cx="785" cy="240" rx="34" ry="34" fill="#F6EFE2"/>
+<ellipse cx="785" cy="232" rx="12" ry="12" fill="#9C8C7E"/>
+<path d="M763,264 C765,244 805,244 807,264 Z" fill="#9C8C7E"/>
+<ellipse cx="480" cy="349" rx="21.6" ry="21.6" fill="#2F7F74"/>
+<path d="M469.2,349 L477.6,358.6 L492,339.4" fill="none" stroke="#FFFFFF" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="360" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="start">find a common denominator: mastered</text>
+<rect x="459.6" y="423.6" width="40.8" height="40.8" rx="6" fill="#D9694A"/>
+<path d="M470.4,434.4L489.6,453.6" fill="none" stroke="#FFFFFF" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M489.6,434.4L470.4,453.6" fill="none" stroke="#FFFFFF" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="455" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="start">convert a mixed number: not yet</text>
+<ellipse cx="480" cy="539" rx="21.6" ry="21.6" fill="#2F7F74"/>
+<path d="M469.2,539 L477.6,548.6 L492,529.4" fill="none" stroke="#FFFFFF" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="550" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="start">add numerators: mastered</text>
+</svg>

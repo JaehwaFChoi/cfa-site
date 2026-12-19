@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#448C82"/><stop offset="1" stop-color="#2A7268"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6192BC"/><stop offset="1" stop-color="#4779A3"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DD785C"/><stop offset="1" stop-color="#C35E43"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="70" y="140" width="340" height="110" rx="55" fill="url(#g0)"/>
+<text x="240" y="208" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#FFFFFF" text-anchor="middle" font-weight="bold">claims</text>
+<path d="M240,258V330" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 8"/>
+<rect x="74" y="348" width="340" height="210" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="70" y="340" width="340" height="210" rx="18" fill="#FFFFFF"/>
+<rect x="70" y="340" width="340" height="210" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="240" y="420" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">ready for</text>
+<text x="240" y="464" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">first-year algebra</text>
+<rect x="430" y="140" width="340" height="110" rx="55" fill="url(#g1)"/>
+<text x="600" y="208" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#FFFFFF" text-anchor="middle" font-weight="bold">evidence</text>
+<path d="M600,258V330" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 8"/>
+<rect x="434" y="348" width="340" height="210" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="430" y="340" width="340" height="210" rx="18" fill="#FFFFFF"/>
+<rect x="430" y="340" width="340" height="210" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="600" y="420" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">items cover the</text>
+<text x="600" y="464" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">syllabus skills</text>
+<rect x="790" y="140" width="340" height="110" rx="55" fill="url(#g2)"/>
+<text x="960" y="208" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#FFFFFF" text-anchor="middle" font-weight="bold">reasoning</text>
+<path d="M960,258V330" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 8"/>
+<rect x="794" y="348" width="340" height="210" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="790" y="340" width="340" height="210" rx="18" fill="#FFFFFF"/>
+<rect x="790" y="340" width="340" height="210" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-dasharray="12 9"/>
+<text x="960" y="420" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">could high scores</text>
+<text x="960" y="464" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">reflect reading</text>
+<text x="960" y="508" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">speed?</text>
+<path d="M414,195H426" fill="none" stroke="#5C4B3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="414" cy="195" rx="9" ry="9" fill="#5C4B3E"/>
+<ellipse cx="426" cy="195" rx="9" ry="9" fill="#5C4B3E"/>
+<path d="M774,195H786" fill="none" stroke="#5C4B3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="774" cy="195" rx="9" ry="9" fill="#5C4B3E"/>
+<ellipse cx="786" cy="195" rx="9" ry="9" fill="#5C4B3E"/>
+</svg>

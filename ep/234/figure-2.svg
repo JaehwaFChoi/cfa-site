@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M130,690L1000,690" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130,690L130,144" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="702" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">0</text>
+<path d="M560,690L560,704" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M880,690L880,704" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,430.0 L880,339.0" fill="none" stroke="#2F7F74" stroke-width="6"/>
+<ellipse cx="560" cy="430" rx="13" ry="13" fill="url(#g0)"/>
+<ellipse cx="880" cy="339" rx="13" ry="13" fill="url(#g0)"/>
+<path d="M578,430L940,430" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<path d="M926,430.0 L940,430.0 L940,339.0 L926,339.0" fill="none" stroke="#5C4B3E" stroke-width="4"/>
+<text x="956" y="396.5" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">+7</text>
+<path d="M560,248.0 L880,222.0" fill="none" stroke="#D9694A" stroke-width="6" stroke-dasharray="16 10"/>
+<rect x="548.3" y="236.3" width="23.4" height="23.4" rx="3" fill="url(#g1)"/>
+<rect x="868.3" y="210.3" width="23.4" height="23.4" rx="3" fill="url(#g1)"/>
+<path d="M578,248L940,248" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<path d="M926,248.0 L940,248.0 L940,222.0 L926,222.0" fill="none" stroke="#5C4B3E" stroke-width="4"/>
+<text x="956" y="247" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">+2</text>
+<text x="558" y="478" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">20</text>
+<text x="880" y="387" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">27</text>
+<text x="560" y="220" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">34</text>
+<text x="880" y="194" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">36</text>
+<text x="720" y="530" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2F7F74" text-anchor="middle" font-weight="bold">lane 3: trained</text>
+<text x="720" y="152" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#AE543B" text-anchor="middle" font-weight="bold">lane 4: not trained</text>
+<path d="M520,430.0 L506,430.0 L506,248.0 L520,248.0" fill="none" stroke="#5C4B3E" stroke-width="4"/>
+<text x="490" y="333" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="end">they never</text>
+<text x="490" y="373" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="end">started alike</text>
+</svg>

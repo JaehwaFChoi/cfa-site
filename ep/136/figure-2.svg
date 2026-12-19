@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="74" y="98" width="510" height="620" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="70" y="90" width="510" height="620" rx="18" fill="#FFFFFF"/>
+<path d="M70,108a18,18 0 0 1 18,-18h474a18,18 0 0 1 18,18v-4v0h-510Z" fill="#2F7F74"/>
+<rect x="70" y="90" width="510" height="620" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="325" y="160" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">thermometer:</text>
+<text x="325" y="206" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">item analysis after the fact</text>
+<rect x="135" y="275" width="380" height="90" rx="16" fill="#D5E5E3"/>
+<text x="325" y="332" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">write</text>
+<path d="M325,371L325,406.2" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M325,419L314.12,399L335.88,399Z" fill="#5C4B3E"/>
+<rect x="135" y="425" width="380" height="90" rx="16" fill="#D5E5E3"/>
+<text x="325" y="482" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">try out</text>
+<path d="M325,521L325,556.2" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M325,569L314.12,549L335.88,549Z" fill="#5C4B3E"/>
+<rect x="135" y="575" width="380" height="90" rx="16" fill="#D5E5E3"/>
+<text x="325" y="632" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">calibrate</text>
+<rect x="624" y="98" width="510" height="620" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="620" y="90" width="510" height="620" rx="18" fill="#FFFFFF"/>
+<path d="M620,108a18,18 0 0 1 18,-18h474a18,18 0 0 1 18,18v-4v0h-510Z" fill="#D9694A"/>
+<rect x="620" y="90" width="510" height="620" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="875" y="160" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">thermostat:</text>
+<text x="875" y="206" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">item modeling sets the target</text>
+<rect x="685.0" y="275" width="380" height="90" rx="16" fill="#FFFFFF" stroke="#D9694A" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="875" y="332" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">features</text>
+<path d="M875,371L875,406.2" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M875,419L864.12,399L885.88,399Z" fill="#5C4B3E"/>
+<rect x="685.0" y="425" width="380" height="90" rx="16" fill="#FFFFFF" stroke="#D9694A" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="875" y="482" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">predicted difficulty</text>
+<path d="M875,521L875,556.2" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M875,569L864.12,549L885.88,549Z" fill="#5C4B3E"/>
+<rect x="685.0" y="575" width="380" height="90" rx="16" fill="#FFFFFF" stroke="#D9694A" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="875" y="632" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">generate</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#73A9A1"/><stop offset="1" stop-color="#5B928B"/></linearGradient>
+<pattern id="g1" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F5D7CF"/><rect width="6" height="14" fill="#E49680"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M200,640L1000,640" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="330" y="130" width="200" height="510" rx="8" fill="url(#g0)"/>
+<text x="430" y="690" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">said</text>
+<rect x="650" y="494.29" width="200" height="145.71" rx="8" fill="url(#g0)"/>
+<text x="750" y="690" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">did</text>
+<rect x="650" y="130" width="200" height="364.29" rx="8" fill="url(#g1)"/>
+<rect x="650" y="130" width="200" height="364.29" rx="8" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-dasharray="12 8"/>
+<text x="880" y="324.14" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start">to look good</text>
+<path d="M190,130L210,130" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170" y="142" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="end">7</text>
+<path d="M190,494.29L210,494.29" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170" y="506.29" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="end">2</text>
+<path d="M200,110L200,640" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

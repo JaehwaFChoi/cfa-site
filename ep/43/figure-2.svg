@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="186" y="641.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">0</text>
+<path d="M200,235.8H1060" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="186" y="247.32" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">0.73</text>
+<path d="M200,176.4H1060" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="186" y="187.92" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">0.84</text>
+<path d="M200,90H1060" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="186" y="101.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">1</text>
+<path d="M253.75,630v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="253.75" y="669.6" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">1</text>
+<path d="M415,630v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="415" y="669.6" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">4</text>
+<path d="M630,630v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="630" y="669.6" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">8</text>
+<path d="M1060,630v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1060" y="669.6" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">16</text>
+<path d="M200,84V630H1066" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="630" y="709.6" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">number of items</text>
+<text x="200" y="68" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="start">alpha</text>
+<path d="M253.75,414L307.5,321.43L361.25,270L415,237.27L468.75,214.62L522.5,198L576.25,185.29L630,175.26L683.75,167.14L737.5,160.43L791.25,154.8L845,150L898.75,145.86L952.5,142.26L1006.25,139.09L1060,136.29" fill="none" stroke="#2F7F74" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="253.75" cy="414" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="307.5" cy="321.43" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="361.25" cy="270" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="415" cy="237.27" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="468.75" cy="214.62" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="522.5" cy="198" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="576.25" cy="185.29" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="630" cy="175.26" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="683.75" cy="167.14" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="737.5" cy="160.43" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="791.25" cy="154.8" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="845" cy="150" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="898.75" cy="145.86" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="952.5" cy="142.26" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="1006.25" cy="139.09" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="1060" cy="136.29" rx="8" ry="8" fill="url(#g0)"/>
+<path d="M415,630 L415,237.27 L200,237.27" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-dasharray="10 8"/>
+<ellipse cx="415" cy="237.27" rx="14" ry="14" fill="url(#g1)"/>
+<text x="468.75" y="327.6" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">4 items:</text>
+<text x="606.72" y="327.6" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">α</text>
+<text x="637.25" y="327.6" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">≈ 0.73</text>
+<path d="M630,630 L630,175.26 L200,175.26" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-dasharray="10 8"/>
+<ellipse cx="630" cy="175.26" rx="14" ry="14" fill="url(#g1)"/>
+<text x="683.75" y="262.8" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">8 items:</text>
+<text x="821.72" y="262.8" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">α</text>
+<text x="852.25" y="262.8" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">≈ 0.84</text>
+</svg>

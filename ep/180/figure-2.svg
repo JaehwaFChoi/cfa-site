@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#8D8178"/><stop offset="1" stop-color="#534438"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M90,500L520,500" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M137.78,500L137.78,226.4" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="137.78" cy="226.4" rx="14" ry="14" fill="url(#g0)"/>
+<path d="M185.56,500L185.56,249.2" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="185.56" cy="249.2" rx="14" ry="14" fill="url(#g0)"/>
+<path d="M233.33,500L233.33,192.2" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="233.33" cy="192.2" rx="14" ry="14" fill="url(#g0)"/>
+<path d="M281.11,500L281.11,260.6" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="281.11" cy="260.6" rx="14" ry="14" fill="url(#g0)"/>
+<path d="M328.89,500L328.89,207.4" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="328.89" cy="207.4" rx="14" ry="14" fill="url(#g0)"/>
+<path d="M376.67,500L376.67,237.8" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="376.67" cy="237.8" rx="14" ry="14" fill="url(#g0)"/>
+<path d="M424.44,500L424.44,165.6" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="424.44" cy="165.6" rx="14" ry="14" fill="url(#g0)"/>
+<path d="M472.22,500L472.22,253" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="472.22" cy="253" rx="14" ry="14" fill="url(#g0)"/>
+<text x="305" y="600" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">every candidate meets</text>
+<text x="305" y="644" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">the standard: all pass</text>
+<path d="M700,500L1130,500" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M747.78,500L747.78,317.6" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="735.18" y="305" width="25.2" height="25.2" rx="3" fill="url(#g1)"/>
+<path d="M795.56,500L795.56,344.2" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="782.96" y="331.6" width="25.2" height="25.2" rx="3" fill="url(#g1)"/>
+<path d="M843.33,500L843.33,291" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="830.73" y="278.4" width="25.2" height="25.2" rx="3" fill="url(#g1)"/>
+<path d="M891.11,500L891.11,359.4" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="878.51" y="346.8" width="25.2" height="25.2" rx="3" fill="url(#g1)"/>
+<path d="M938.89,500L938.89,302.4" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="926.29" y="289.8" width="25.2" height="25.2" rx="3" fill="url(#g1)"/>
+<path d="M986.67,500L986.67,332.8" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="974.07" y="320.2" width="25.2" height="25.2" rx="3" fill="url(#g1)"/>
+<path d="M1034.44,500L1034.44,279.6" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1021.84" y="267" width="25.2" height="25.2" rx="3" fill="url(#g1)"/>
+<path d="M1082.22,500L1082.22,325.2" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1069.62" y="312.6" width="25.2" height="25.2" rx="3" fill="url(#g1)"/>
+<text x="915" y="600" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">none meets it:</text>
+<text x="915" y="644" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">none passes</text>
+<path d="M90,272L1130,272" fill="none" stroke="#D9694A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="610" y="256" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">cut score</text>
+</svg>

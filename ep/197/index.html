@@ -15,7 +15,7 @@
 <p class="crumb"><a href="../../part/9/">Part IX. Automatic Item Generation</a> · Chapter 30. AIG in practice</p>
 <h1>Elo Rating System is an Online Game&#x27;s Matchmaking Score</h1>
 <p class="ep">EP-197</p>
-<section><h2>The image</h2><p>An online game gives every player a hidden score. When you press "play", it looks for an opponent with a score close to yours, so the match is close and nobody gets crushed. After the match both scores move. Beat someone much stronger and your score jumps; beat someone weaker and it barely changes; lose to someone weaker and it drops sharply. New players start in the middle, and their scores swing a lot at first, then settle as the game learns where they belong.</p></section>
+<section><h2>The image</h2><p>An online game gives every player a hidden score. When you press "play", it looks for an opponent with a score close to yours, so the match is close and nobody gets crushed. After the match both scores move. Beat someone much stronger and your score jumps; beat someone weaker and it barely changes; lose to someone weaker and it drops sharply. New players start in the middle, and their scores swing a lot at first, then settle as the game learns where they belong.</p><figure class="art"><img src="figure-1.svg" alt="The girl stands up from her chair with both fists raised in a cheer. On the monitor, her score bar has grown far past its old length, with an arrow and sparkles, beside the longer bar of the stronger opponent." width="1200" height="800" loading="lazy" decoding="async"><figcaption>Beat someone much stronger and your score jumps: a large update when the result was unexpected.</figcaption></figure></section>
 <section><h2>Mapping</h2><ul>
 <li>a player = a learner</li>
 <li>the opponent = an item</li>
@@ -25,7 +25,7 @@
 <li>pairing close scores = choosing items near the learner's level</li>
 <li>a big jump after an upset = a large update when the result was unexpected</li>
 <li>how much one match can move a score = the step size, often called K</li>
-</ul></section>
+</ul><figure class="art"><img src="figure-2.svg" alt="The text &quot;surprise = actual − expected&quot; above a round check mark. Arrows lead to two bars: the learner&#x27;s bar, with a learner icon, grows upward from a line at its old height; the item&#x27;s hatched bar, with an item icon, shrinks below its old height." width="1200" height="800" loading="lazy" decoding="async"><figcaption>Ratings move by the surprise, the actual result minus the expected one. After a correct answer that beat expectations, the learner&#x27;s rating goes up and the item&#x27;s rating goes down.</figcaption></figure></section>
 <aside class="book-note"><p>The full card, with the concept in plain words, where the analogy breaks and
 questions to check yourself, is in the book. <a href="../../book/">About the book</a></p></aside>
 <nav class="prevnext"><a href="../118/">← AIG is Relief Pitcher for Computer Adaptive Test</a> <a class="next" href="../125/">AIG is Interviewing with Machine →</a></nav>

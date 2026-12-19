@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="85" y="107" width="500" height="140" rx="16" fill="#2B1E16" opacity=".1"/>
+<rect x="80" y="100" width="500" height="140" rx="16" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<text x="168.94" y="158.6" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2F7F74" text-anchor="start" font-weight="bold">Mina</text>
+<text x="260.94" y="158.6" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">buys 3</text>
+<text x="377.01" y="158.6" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2F7F74" text-anchor="start" font-weight="bold">apples</text>
+<text x="197.92" y="206.6" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">at 2 dollars each</text>
+<rect x="625" y="107" width="500" height="140" rx="16" fill="#2B1E16" opacity=".1"/>
+<rect x="620" y="100" width="500" height="140" rx="16" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<text x="712.94" y="158.6" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2F7F74" text-anchor="start" font-weight="bold">Jun</text>
+<text x="786.94" y="158.6" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">buys 3</text>
+<text x="903.01" y="158.6" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2F7F74" text-anchor="start" font-weight="bold">pencils</text>
+<text x="737.92" y="206.6" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">at 2 dollars each</text>
+<path d="M100,262 Q100,280 118,280 L582,280 Q600,280 600,298 Q600,280 618,280 L1082,280 Q1100,280 1100,262" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="344" font-family="Arial, Helvetica, sans-serif" font-size="42" fill="#2B1E16" text-anchor="middle" font-weight="bold">isomorphs</text>
+<rect x="85" y="447" width="500" height="140" rx="16" fill="#2B1E16" opacity=".1"/>
+<rect x="80" y="440" width="500" height="140" rx="16" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<text x="168.89" y="522.6" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">3 apples at 2 dollars</text>
+<rect x="625" y="447" width="500" height="140" rx="16" fill="#2B1E16" opacity=".1"/>
+<rect x="620" y="440" width="500" height="140" rx="16" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<text x="703.89" y="498.6" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">3 apples at 2 dollars,</text>
+<text x="765" y="546.6" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#D9694A" text-anchor="start" font-weight="bold">with 10% off</text>
+<path d="M100,602 Q100,620 118,620 L582,620 Q600,620 600,638 Q600,620 618,620 L1082,620 Q1100,620 1100,602" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="684" font-family="Arial, Helvetica, sans-serif" font-size="42" fill="#2B1E16" text-anchor="middle" font-weight="bold">variants</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M428.51,289.96L268.81,496.61" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260,508L264.07,482.71L283.44,497.68Z" fill="#5C4B3E"/>
+<path d="M600,327.8L600,493.6" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600,508L587.76,485.5L612.24,485.5Z" fill="#5C4B3E"/>
+<path d="M771.49,289.96L931.19,496.61" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M940,508L916.56,497.68L935.93,482.71Z" fill="#5C4B3E"/>
+<ellipse cx="600" cy="220" rx="230" ry="110" fill="#DAE8E6"/>
+<ellipse cx="600" cy="220" rx="230" ry="110" fill="none" stroke="#2F7F74" stroke-width="7"/>
+<text x="600" y="212" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">value</text>
+<text x="600" y="260" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">of AIG</text>
+<rect x="110" y="510" width="300" height="100" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="4"/>
+<text x="260" y="572" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">software fees</text>
+<rect x="450" y="510" width="300" height="100" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="4"/>
+<text x="600" y="572" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">staff hours</text>
+<rect x="790" y="510" width="300" height="100" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="4"/>
+<text x="940" y="572" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">number of items</text>
+</svg>

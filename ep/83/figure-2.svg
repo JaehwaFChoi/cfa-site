@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<pattern id="g0" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1C6BA"/><rect width="6" height="14" fill="#D9694A"/></pattern>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#50938A"/><stop offset="1" stop-color="#2B756B"/></linearGradient>
+<radialGradient id="g2" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6B625C"/><stop offset="1" stop-color="#271B14"/></radialGradient>
+<radialGradient id="g3" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="355" y="300" width="490" height="290" rx="0" fill="#FAEDE9"/>
+<rect x="477.5" y="450" width="245" height="140" rx="0" fill="#DAE8E6"/>
+<text x="600" y="236" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle">±2 SEM: 66 to 78, about 95 in 100</text>
+<rect x="355" y="256" width="490" height="44" rx="8" fill="url(#g0)"/>
+<text x="600" y="404" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle">±1 SEM: 69 to 75, about 2 in 3</text>
+<rect x="477.5" y="420" width="245" height="44" rx="8" fill="url(#g1)"/>
+<path d="M90,590L1107.2,590" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1120,590L1100,600.88L1100,579.12Z" fill="#5C4B3E"/>
+<path d="M76,590l20,-11v22Z" fill="#5C4B3E"/>
+<path d="M110,580L110,600" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232.5,580L232.5,600" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355,580L355,600" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M477.5,580L477.5,600" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600,580L600,600" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M722.5,580L722.5,600" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M845,580L845,600" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M967.5,580L967.5,600" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1090,580L1090,600" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="642" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">60</text>
+<text x="1090" y="642" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">84</text>
+<ellipse cx="600" cy="590" rx="15" ry="15" fill="url(#g2)"/>
+<text x="600" y="648" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">72</text>
+<rect x="668.17" y="576.5" width="27" height="27" rx="3" fill="url(#g3)"/>
+<text x="681.67" y="648" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">74</text>
+</svg>

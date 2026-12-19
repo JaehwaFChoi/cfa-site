@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M110,558L820,558" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110,476L820,476" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110,394L820,394" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110,312L820,312" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110,230L820,230" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110,148L820,148" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,460L150,410" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270,296L270,246" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M390,378L390,328" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M510,214L510,164" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M630,542L630,492" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M750,378L750,328" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,476L270,312L390,394L510,230L630,558L750,394" fill="none" stroke="#2F7F74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="150" cy="476" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="270" cy="312" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="390" cy="394" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="510" cy="230" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="630" cy="558" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="750" cy="394" rx="12" ry="12" fill="url(#g0)"/>
+<path d="M150,394L270,230L390,312L510,148L630,476L750,312" fill="none" stroke="#D9694A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 9"/>
+<rect x="139.2" y="383.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<rect x="259.2" y="219.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<rect x="379.2" y="301.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<rect x="499.2" y="137.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<rect x="619.2" y="465.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<rect x="739.2" y="301.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<text x="860" y="190" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">same order:</text>
+<text x="860" y="236" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">consistent</text>
+<text x="860" y="470" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">not the same</text>
+<text x="860" y="516" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">number: no</text>
+<text x="860" y="562" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">exact agreement</text>
+<ellipse cx="764" cy="302" rx="6" ry="6" fill="#5C4B3E"/>
+<path d="M764,302L850,214" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="754" cy="353" rx="6" ry="6" fill="#5C4B3E"/>
+<path d="M754,353L850,510" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

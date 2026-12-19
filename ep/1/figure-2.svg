@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0"><stop offset="0" stop-color="#2B1E16" stop-opacity="0.22"/><stop offset="1" stop-color="#2B1E16" stop-opacity="0"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E1B97F"/><stop offset="1" stop-color="#B2874B"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#FFF4DC" stop-opacity="0.35"/><stop offset="1" stop-color="#FFF4DC" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<ellipse cx="470" cy="273" rx="80" ry="9" fill="url(#g0)"/>
+<ellipse cx="470" cy="165" rx="100" ry="100" fill="url(#g1)"/>
+<ellipse cx="452" cy="145" rx="55" ry="55" fill="url(#g2)"/>
+<ellipse cx="408.68" cy="183.92" rx="13.33" ry="10.4" fill="#5A3522" transform="rotate(119 408.7 183.9)"/>
+<ellipse cx="394.93" cy="188.44" rx="9.29" ry="7.25" fill="#5A3522" transform="rotate(131 394.9 188.4)"/>
+<ellipse cx="403.71" cy="175.17" rx="9.27" ry="7.23" fill="#5A3522" transform="rotate(114 403.7 175.2)"/>
+<ellipse cx="460.49" cy="192.28" rx="12.7" ry="9.91" fill="#5A3522" transform="rotate(177 460.5 192.3)"/>
+<ellipse cx="426.12" cy="115.57" rx="10.43" ry="8.13" fill="#5A3522" transform="rotate(115 426.1 115.6)"/>
+<ellipse cx="431.88" cy="109.72" rx="9.12" ry="7.11" fill="#5A3522" transform="rotate(3 431.9 109.7)"/>
+<ellipse cx="482.44" cy="142.93" rx="8.45" ry="6.59" fill="#5A3522" transform="rotate(61 482.4 142.9)"/>
+<ellipse cx="409.1" cy="120.98" rx="10.04" ry="7.83" fill="#5A3522" transform="rotate(151 409.1 121)"/>
+<ellipse cx="503.97" cy="113.23" rx="11.77" ry="9.18" fill="#5A3522" transform="rotate(127 504 113.2)"/>
+<ellipse cx="498.18" cy="165.81" rx="11.85" ry="9.24" fill="#5A3522" transform="rotate(104 498.2 165.8)"/>
+<ellipse cx="554.67" cy="163.75" rx="12.87" ry="10.04" fill="#5A3522" transform="rotate(65 554.7 163.8)"/>
+<text x="600" y="150" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">average:</text>
+<text x="600" y="196" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">add up, divide by how many</text>
+<path d="M380,213L313.57,379.57" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M308.24,392.94L305.2,367.51L327.94,376.58Z" fill="#9C8C7E"/>
+<ellipse cx="220" cy="524" rx="70" ry="8" fill="url(#g0)"/>
+<path d="M149.5,369.5 H290.5 V510.5 H149.5Z" fill="url(#g1)"/>
+<path d="M159.4,379.4 H280.6 V500.6 H159.4Z" fill="none" stroke="#FBF6EC" stroke-width="5.74" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<ellipse cx="249.83" cy="422.17" rx="8.36" ry="6.52" fill="#5A3522" transform="rotate(38 249.8 422.2)"/>
+<ellipse cx="217.86" cy="470.7" rx="8.87" ry="6.92" fill="#5A3522" transform="rotate(83 217.9 470.7)"/>
+<ellipse cx="203.03" cy="432.57" rx="7.05" ry="5.5" fill="#5A3522" transform="rotate(19 203 432.6)"/>
+<ellipse cx="239.99" cy="453.44" rx="9.04" ry="7.05" fill="#5A3522" transform="rotate(115 240 453.4)"/>
+<ellipse cx="202.7" cy="449.47" rx="7.84" ry="6.12" fill="#5A3522" transform="rotate(174 202.7 449.5)"/>
+<text x="220" y="580" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">variance:</text>
+<text x="220" y="624" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">average of squared</text>
+<text x="220" y="666" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">distances from</text>
+<text x="220" y="708" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">the mean</text>
+<path d="M541.21,238.03L531.4,354.05" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M530.19,368.4L519.89,344.95L544.28,347.01Z" fill="#9C8C7E"/>
+<ellipse cx="600" cy="524" rx="70" ry="8" fill="url(#g0)"/>
+<path d="M563.1,389.2 A50.8,50.8 0 1 0 563.1,490.8 L636.9,490.8 A50.8,50.8 0 1 0 636.9,389.2Z" fill="url(#g1)"/>
+<path d="M568.3,396.3 A43.7,43.7 0 1 0 568.3,483.7 L631.7,483.7 A43.7,43.7 0 1 0 631.7,396.3Z" fill="none" stroke="#FBF6EC" stroke-width="5.74" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<ellipse cx="618.36" cy="467.52" rx="7.88" ry="6.14" fill="#5A3522" transform="rotate(122 618.4 467.5)"/>
+<ellipse cx="623.74" cy="408.28" rx="7.29" ry="5.68" fill="#5A3522" transform="rotate(131 623.7 408.3)"/>
+<ellipse cx="612.86" cy="465.72" rx="8.44" ry="6.59" fill="#5A3522" transform="rotate(3 612.9 465.7)"/>
+<ellipse cx="577.03" cy="461.42" rx="5.79" ry="4.52" fill="#5A3522" transform="rotate(59 577 461.4)"/>
+<ellipse cx="631.85" cy="424.81" rx="7.15" ry="5.57" fill="#5A3522" transform="rotate(104 631.8 424.8)"/>
+<text x="600" y="580" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">covariance:</text>
+<text x="600" y="624" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">average of products</text>
+<text x="600" y="666" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">of paired distances</text>
+<path d="M568.68,190.8L871.52,406.36" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M883.25,414.71L857.82,411.63L872.02,391.69Z" fill="#9C8C7E"/>
+<ellipse cx="980" cy="524" rx="70" ry="8" fill="url(#g0)"/>
+<path d="M980,358 L1004.1,406.8 L1058,414.7 L1019,452.7 L1028.2,506.3 L980,481 L931.8,506.3 L941,452.7 L902,414.7 L955.9,406.8Z" fill="url(#g1)"/>
+<path d="M980,369.5 L1000.7,411.5 L1047.1,418.2 L1013.5,450.9 L1021.5,497.1 L980,475.3 L938.5,497.1 L946.5,450.9 L912.9,418.2 L959.3,411.5Z" fill="none" stroke="#FBF6EC" stroke-width="5.74" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+<ellipse cx="996.88" cy="435.97" rx="5.62" ry="4.39" fill="#5A3522" transform="rotate(114 996.9 436)"/>
+<ellipse cx="986.59" cy="453.35" rx="7.94" ry="6.19" fill="#5A3522" transform="rotate(88 986.6 453.3)"/>
+<ellipse cx="983.7" cy="428.03" rx="6.53" ry="5.09" fill="#5A3522" transform="rotate(12 983.7 428)"/>
+<ellipse cx="965.73" cy="467.14" rx="8.97" ry="7" fill="#5A3522" transform="rotate(175 965.7 467.1)"/>
+<ellipse cx="976.95" cy="414.59" rx="8.8" ry="6.86" fill="#5A3522" transform="rotate(147 977 414.6)"/>
+<text x="980" y="580" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">correlation:</text>
+<text x="980" y="624" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">average of products</text>
+<text x="980" y="666" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">of paired standard</text>
+<text x="980" y="708" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">scores</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="64" y="238" width="220" height="430" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="60" y="230" width="220" height="430" rx="18" fill="#FBF8F2"/>
+<rect x="60" y="230" width="220" height="430" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="170" y="190" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">scores</text>
+<text x="170" y="310" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle">1</text>
+<text x="170" y="410" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle">4</text>
+<text x="170" y="510" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle">3</text>
+<text x="170" y="610" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle">4</text>
+<rect x="344" y="238" width="220" height="430" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="340" y="230" width="220" height="430" rx="18" fill="#FBF8F2"/>
+<rect x="340" y="230" width="220" height="430" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="450" y="150" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">minus the</text>
+<text x="450" y="190" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">mean 3</text>
+<text x="450" y="310" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle">−2</text>
+<text x="450" y="410" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle">1</text>
+<text x="450" y="510" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle">0</text>
+<text x="450" y="610" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle">1</text>
+<rect x="624" y="238" width="220" height="430" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="620" y="230" width="220" height="430" rx="18" fill="#FBF8F2"/>
+<rect x="620" y="230" width="220" height="430" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="730" y="190" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">squared</text>
+<text x="730" y="310" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle">4</text>
+<text x="730" y="410" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle">1</text>
+<text x="730" y="510" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle">0</text>
+<text x="730" y="610" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle">1</text>
+<path d="M290,445L315.6,445" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330,445L307.5,457.24L307.5,432.76Z" fill="#5C4B3E"/>
+<path d="M570,445L595.6,445" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M610,445L587.5,457.24L587.5,432.76Z" fill="#5C4B3E"/>
+<path d="M850,445L885.6,445" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M900,445L877.5,457.24L877.5,432.76Z" fill="#5C4B3E"/>
+<rect x="914" y="348" width="240" height="210" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="910" y="340" width="240" height="210" rx="18" fill="#E0ECEA"/>
+<rect x="910" y="340" width="240" height="210" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="1030" y="190" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">averaged</text>
+<text x="1030" y="462" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">6 / 4 = 1.5</text>
+<text x="1030" y="620" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2F7F74" text-anchor="middle" font-weight="bold">variance</text>
+</svg>

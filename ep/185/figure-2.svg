@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="74" y="68" width="510" height="680" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="70" y="60" width="510" height="680" rx="18" fill="#FFFFFF"/>
+<rect x="70" y="60" width="510" height="680" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="325" y="140" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">selected response:</text>
+<text x="325" y="188" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="middle">choose</text>
+<rect x="130" y="250" width="390" height="84" rx="14" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<ellipse cx="174" cy="292" rx="18" ry="18" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<rect x="214" y="285" width="220" height="14" rx="7" fill="#D8CFC4"/>
+<rect x="130" y="366" width="390" height="84" rx="14" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<ellipse cx="174" cy="408" rx="18" ry="18" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<rect x="214" y="401" width="200" height="14" rx="7" fill="#D8CFC4"/>
+<rect x="130" y="482" width="390" height="84" rx="14" fill="#D5E5E3" stroke="#D8CFC4" stroke-width="3"/>
+<ellipse cx="174" cy="524" rx="18" ry="18" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="174" cy="524" rx="10" ry="10" fill="#2F7F74"/>
+<rect x="214" y="517" width="180" height="14" rx="7" fill="#D8CFC4"/>
+<rect x="130" y="598" width="390" height="84" rx="14" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<ellipse cx="174" cy="640" rx="18" ry="18" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<rect x="214" y="633" width="160" height="14" rx="7" fill="#D8CFC4"/>
+<rect x="624" y="68" width="510" height="680" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="620" y="60" width="510" height="680" rx="18" fill="#FFFFFF"/>
+<rect x="620" y="60" width="510" height="680" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="875" y="140" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">constructed response:</text>
+<text x="875" y="188" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="middle">produce</text>
+<rect x="670" y="240" width="410" height="460" rx="10" fill="#FBF8F2" stroke="#D8CFC4" stroke-width="3" stroke-dasharray="12 9"/>
+<path d="M700,300L1050,300" fill="none" stroke="#E4DCCF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M700,356L1050,356" fill="none" stroke="#E4DCCF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M700,412L1050,412" fill="none" stroke="#E4DCCF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M700,468L1050,468" fill="none" stroke="#E4DCCF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M700,524L1050,524" fill="none" stroke="#E4DCCF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M700,580L1050,580" fill="none" stroke="#E4DCCF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M700,636L1050,636" fill="none" stroke="#E4DCCF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M706,290q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M706,346q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M706,402q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0q12,-14 24,0" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M950,388L1040,320" fill="none" stroke="#F2CF6B" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M950,388L938,404L960,395Z" fill="#E8C9A0"/>
+</svg>

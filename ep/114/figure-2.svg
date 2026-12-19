@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="84" y="78" width="600" height="112" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="80" y="70" width="600" height="112" rx="18" fill="#FFFFFF"/>
+<rect x="80" y="70" width="600" height="112" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="80" y="70" width="14" height="112" rx="4" fill="#2F7F74"/>
+<rect x="116" y="96" width="68" height="60" rx="8" fill="#C1D9D5"/>
+<rect x="126" y="108" width="20" height="8" rx="3" fill="#2F7F74"/>
+<rect x="126" y="124" width="48" height="8" rx="3" fill="#2F7F74"/>
+<rect x="126" y="140" width="20" height="8" rx="3" fill="#2F7F74"/>
+<rect x="152" y="106" width="22" height="12" rx="3" fill="#FFFFFF" stroke="#2F7F74" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="210" y="138" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">develop item models</text>
+<path d="M120,188Q120,301 194,301" fill="none" stroke="#9C8C7E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210,301l-22,-12l0,24Z" fill="#9C8C7E"/>
+<rect x="220" y="253" width="600" height="112" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="216" y="245" width="600" height="112" rx="18" fill="#FFFFFF"/>
+<rect x="216" y="245" width="600" height="112" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="216" y="245" width="14" height="112" rx="4" fill="#4F86B5"/>
+<path d="M246,324.39 L250,323.62 L254,322.11 L258,319.48 L262,315.31 L266,309.4 L270,301.97 L274,293.83 L278,286.31 L282,280.95 L286,279 L290,280.95 L294,286.31 L298,293.83 L302,301.97 L306,309.4 L310,315.31 L314,319.48 L318,322.11 L322,323.62 L326,324.39L326,325L246,325Z" fill="#9EBCD6"/>
+<path d="M242,326L330,326" fill="none" stroke="#4F86B5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="346" y="313" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">calibrate them</text>
+<path d="M256,363Q256,476 330,476" fill="none" stroke="#9C8C7E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M346,476l-22,-12l0,24Z" fill="#9C8C7E"/>
+<rect x="356" y="428" width="600" height="112" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="352" y="420" width="600" height="112" rx="18" fill="#FFFFFF"/>
+<rect x="352" y="420" width="600" height="112" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="352" y="420" width="14" height="112" rx="4" fill="#DB7A45"/>
+<rect x="388" y="450" width="56" height="26" rx="5" fill="#E6A27D"/>
+<rect x="394" y="464" width="56" height="26" rx="5" fill="#EDBCA2"/>
+<rect x="400" y="478" width="56" height="26" rx="5" fill="#F4D7C7"/>
+<text x="482" y="488" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">build an assessment model</text>
+<path d="M392,538Q392,651 466,651" fill="none" stroke="#9C8C7E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M482,651l-22,-12l0,24Z" fill="#9C8C7E"/>
+<rect x="492" y="603" width="600" height="112" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="488" y="595" width="600" height="112" rx="18" fill="#FFFFFF"/>
+<rect x="488" y="595" width="600" height="112" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="488" y="595" width="14" height="112" rx="4" fill="#D9694A"/>
+<rect x="524" y="623" width="34" height="46" rx="4" fill="#FFFFFF" stroke="#D9694A" stroke-width="3"/>
+<rect x="542" y="627" width="34" height="46" rx="4" fill="#FFFFFF" stroke="#D9694A" stroke-width="3"/>
+<rect x="560" y="631" width="34" height="46" rx="4" fill="#F0C3B7" stroke="#D9694A" stroke-width="3"/>
+<text x="618" y="663" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">generate parallel forms</text>
+</svg>

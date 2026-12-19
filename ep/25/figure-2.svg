@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="64" y="308" width="300" height="200" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="60" y="300" width="300" height="200" rx="18" fill="#FFFFFF"/>
+<path d="M60,318a18,18 0 0 1 18,-18h264a18,18 0 0 1 18,18v-4v0h-300Z" fill="#DB7A45"/>
+<rect x="60" y="300" width="300" height="200" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="210" y="385" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">null hypothesis</text>
+<text x="210" y="433" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">on the table</text>
+<path d="M372,400L426.4,400" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440,400L418.75,411.56L418.75,388.44Z" fill="#5C4B3E"/>
+<rect x="456" y="308" width="250" height="200" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="452" y="300" width="250" height="200" rx="18" fill="#FFFFFF"/>
+<path d="M452,318a18,18 0 0 1 18,-18h214a18,18 0 0 1 18,18v-4v0h-250Z" fill="#4F86B5"/>
+<rect x="452" y="300" width="250" height="200" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="577" y="385" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">look at</text>
+<text x="577" y="433" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">the data</text>
+<path d="M714 400 L790 400" fill="none" stroke="#5C4B3E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M790 400 C830 400 820 205 880 205" fill="none" stroke="#5C4B3E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M790 400 C830 400 820 595 880 595" fill="none" stroke="#5C4B3E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M878 187 L908 205 L878 223 Z" fill="#5C4B3E"/>
+<path d="M878 577 L908 595 L878 613 Z" fill="#5C4B3E"/>
+<rect x="919" y="133" width="225" height="160" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="915" y="125" width="225" height="160" rx="18" fill="#FFFFFF"/>
+<path d="M915,143a18,18 0 0 1 18,-18h189a18,18 0 0 1 18,18v-4v0h-225Z" fill="#2F7F74"/>
+<rect x="915" y="125" width="225" height="160" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="952.13" y="218" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">retain</text>
+<text x="1061.67" y="218" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">H₀</text>
+<rect x="919" y="523" width="225" height="160" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="915" y="515" width="225" height="160" rx="18" fill="#FFFFFF"/>
+<path d="M915,533a18,18 0 0 1 18,-18h189a18,18 0 0 1 18,18v-4v0h-225Z" fill="#D9694A"/>
+<rect x="915" y="515" width="225" height="160" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="953.12" y="608" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">reject</text>
+<text x="1060.68" y="608" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">H₀</text>
+</svg>

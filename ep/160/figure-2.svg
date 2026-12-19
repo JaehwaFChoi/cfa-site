@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#F6DD97"/><stop offset="1" stop-color="#DABA60"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#F4D695"/><stop offset="1" stop-color="#D7B05D"/></radialGradient>
+<radialGradient id="g2" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#F2CD92"/><stop offset="1" stop-color="#D4A65A"/></radialGradient>
+<radialGradient id="g3" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#F0C690"/><stop offset="1" stop-color="#D39C56"/></radialGradient>
+<radialGradient id="g4" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#EEBE8D"/><stop offset="1" stop-color="#D09253"/></radialGradient>
+<radialGradient id="g5" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#ECB68B"/><stop offset="1" stop-color="#CD8750"/></radialGradient>
+<radialGradient id="g6" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#EAAE88"/><stop offset="1" stop-color="#CA7D4C"/></radialGradient>
+<radialGradient id="g7" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E9A685"/><stop offset="1" stop-color="#C97349"/></radialGradient>
+<radialGradient id="g8" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E69E83"/><stop offset="1" stop-color="#C66846"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="64" y="58" width="1080" height="208" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="60" y="50" width="1080" height="208" rx="18" fill="#FFFFFF"/>
+<rect x="60" y="50" width="1080" height="208" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="90" y="142" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">mastery check:</text>
+<text x="90" y="188" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="start">mostly easy items</text>
+<path d="M480,236L1110,228L1110,244Z" fill="#958A82"/>
+<rect x="503.9" y="207.9" width="16.2" height="16.2" rx="3" fill="url(#g0)"/>
+<rect x="503.9" y="186.9" width="16.2" height="16.2" rx="3" fill="url(#g0)"/>
+<rect x="503.9" y="165.9" width="16.2" height="16.2" rx="3" fill="url(#g0)"/>
+<rect x="503.9" y="144.9" width="16.2" height="16.2" rx="3" fill="url(#g0)"/>
+<rect x="503.9" y="123.9" width="16.2" height="16.2" rx="3" fill="url(#g0)"/>
+<rect x="567.9" y="207.9" width="16.2" height="16.2" rx="3" fill="url(#g1)"/>
+<rect x="567.9" y="186.9" width="16.2" height="16.2" rx="3" fill="url(#g1)"/>
+<rect x="567.9" y="165.9" width="16.2" height="16.2" rx="3" fill="url(#g1)"/>
+<rect x="567.9" y="144.9" width="16.2" height="16.2" rx="3" fill="url(#g1)"/>
+<rect x="567.9" y="123.9" width="16.2" height="16.2" rx="3" fill="url(#g1)"/>
+<rect x="567.9" y="102.9" width="16.2" height="16.2" rx="3" fill="url(#g1)"/>
+<rect x="567.9" y="81.9" width="16.2" height="16.2" rx="3" fill="url(#g1)"/>
+<rect x="631.9" y="207.9" width="16.2" height="16.2" rx="3" fill="url(#g2)"/>
+<rect x="631.9" y="186.9" width="16.2" height="16.2" rx="3" fill="url(#g2)"/>
+<rect x="631.9" y="165.9" width="16.2" height="16.2" rx="3" fill="url(#g2)"/>
+<rect x="631.9" y="144.9" width="16.2" height="16.2" rx="3" fill="url(#g2)"/>
+<rect x="631.9" y="123.9" width="16.2" height="16.2" rx="3" fill="url(#g2)"/>
+<rect x="631.9" y="102.9" width="16.2" height="16.2" rx="3" fill="url(#g2)"/>
+<rect x="695.9" y="207.9" width="16.2" height="16.2" rx="3" fill="url(#g3)"/>
+<rect x="695.9" y="186.9" width="16.2" height="16.2" rx="3" fill="url(#g3)"/>
+<rect x="695.9" y="165.9" width="16.2" height="16.2" rx="3" fill="url(#g3)"/>
+<rect x="759.9" y="207.9" width="16.2" height="16.2" rx="3" fill="url(#g4)"/>
+<rect x="759.9" y="186.9" width="16.2" height="16.2" rx="3" fill="url(#g4)"/>
+<rect x="823.9" y="207.9" width="16.2" height="16.2" rx="3" fill="url(#g5)"/>
+<rect x="64" y="290" width="1080" height="208" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="60" y="282" width="1080" height="208" rx="18" fill="#FFFFFF"/>
+<rect x="60" y="282" width="1080" height="208" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="90" y="374" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">spread students out:</text>
+<text x="90" y="420" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="start">mostly moderate items</text>
+<path d="M480,468L1110,460L1110,476Z" fill="#958A82"/>
+<rect x="567.9" y="439.9" width="16.2" height="16.2" rx="3" fill="url(#g1)"/>
+<rect x="631.9" y="439.9" width="16.2" height="16.2" rx="3" fill="url(#g2)"/>
+<rect x="631.9" y="418.9" width="16.2" height="16.2" rx="3" fill="url(#g2)"/>
+<rect x="695.9" y="439.9" width="16.2" height="16.2" rx="3" fill="url(#g3)"/>
+<rect x="695.9" y="418.9" width="16.2" height="16.2" rx="3" fill="url(#g3)"/>
+<rect x="695.9" y="397.9" width="16.2" height="16.2" rx="3" fill="url(#g3)"/>
+<rect x="695.9" y="376.9" width="16.2" height="16.2" rx="3" fill="url(#g3)"/>
+<rect x="759.9" y="439.9" width="16.2" height="16.2" rx="3" fill="url(#g4)"/>
+<rect x="759.9" y="418.9" width="16.2" height="16.2" rx="3" fill="url(#g4)"/>
+<rect x="759.9" y="397.9" width="16.2" height="16.2" rx="3" fill="url(#g4)"/>
+<rect x="759.9" y="376.9" width="16.2" height="16.2" rx="3" fill="url(#g4)"/>
+<rect x="759.9" y="355.9" width="16.2" height="16.2" rx="3" fill="url(#g4)"/>
+<rect x="759.9" y="334.9" width="16.2" height="16.2" rx="3" fill="url(#g4)"/>
+<rect x="823.9" y="439.9" width="16.2" height="16.2" rx="3" fill="url(#g5)"/>
+<rect x="823.9" y="418.9" width="16.2" height="16.2" rx="3" fill="url(#g5)"/>
+<rect x="823.9" y="397.9" width="16.2" height="16.2" rx="3" fill="url(#g5)"/>
+<rect x="823.9" y="376.9" width="16.2" height="16.2" rx="3" fill="url(#g5)"/>
+<rect x="823.9" y="355.9" width="16.2" height="16.2" rx="3" fill="url(#g5)"/>
+<rect x="823.9" y="334.9" width="16.2" height="16.2" rx="3" fill="url(#g5)"/>
+<rect x="887.9" y="439.9" width="16.2" height="16.2" rx="3" fill="url(#g6)"/>
+<rect x="887.9" y="418.9" width="16.2" height="16.2" rx="3" fill="url(#g6)"/>
+<rect x="887.9" y="397.9" width="16.2" height="16.2" rx="3" fill="url(#g6)"/>
+<rect x="887.9" y="376.9" width="16.2" height="16.2" rx="3" fill="url(#g6)"/>
+<rect x="951.9" y="439.9" width="16.2" height="16.2" rx="3" fill="url(#g7)"/>
+<rect x="951.9" y="418.9" width="16.2" height="16.2" rx="3" fill="url(#g7)"/>
+<rect x="1015.9" y="439.9" width="16.2" height="16.2" rx="3" fill="url(#g8)"/>
+<rect x="64" y="522" width="1080" height="208" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="60" y="514" width="1080" height="208" rx="18" fill="#FFFFFF"/>
+<rect x="60" y="514" width="1080" height="208" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="90" y="606" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">pick top performers:</text>
+<text x="90" y="652" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="start">items near the cut</text>
+<path d="M480,700L1110,692L1110,708Z" fill="#958A82"/>
+<rect x="823.9" y="671.9" width="16.2" height="16.2" rx="3" fill="url(#g5)"/>
+<rect x="823.9" y="650.9" width="16.2" height="16.2" rx="3" fill="url(#g5)"/>
+<rect x="887.9" y="671.9" width="16.2" height="16.2" rx="3" fill="url(#g6)"/>
+<rect x="887.9" y="650.9" width="16.2" height="16.2" rx="3" fill="url(#g6)"/>
+<rect x="887.9" y="629.9" width="16.2" height="16.2" rx="3" fill="url(#g6)"/>
+<rect x="887.9" y="608.9" width="16.2" height="16.2" rx="3" fill="url(#g6)"/>
+<rect x="887.9" y="587.9" width="16.2" height="16.2" rx="3" fill="url(#g6)"/>
+<rect x="887.9" y="566.9" width="16.2" height="16.2" rx="3" fill="url(#g6)"/>
+<rect x="951.9" y="671.9" width="16.2" height="16.2" rx="3" fill="url(#g7)"/>
+<rect x="951.9" y="650.9" width="16.2" height="16.2" rx="3" fill="url(#g7)"/>
+<rect x="951.9" y="629.9" width="16.2" height="16.2" rx="3" fill="url(#g7)"/>
+<rect x="951.9" y="608.9" width="16.2" height="16.2" rx="3" fill="url(#g7)"/>
+<rect x="951.9" y="587.9" width="16.2" height="16.2" rx="3" fill="url(#g7)"/>
+<rect x="951.9" y="566.9" width="16.2" height="16.2" rx="3" fill="url(#g7)"/>
+<rect x="1015.9" y="671.9" width="16.2" height="16.2" rx="3" fill="url(#g8)"/>
+<rect x="1015.9" y="650.9" width="16.2" height="16.2" rx="3" fill="url(#g8)"/>
+<path d="M928,538L928,708" fill="none" stroke="#2B1E16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 9"/>
+</svg>

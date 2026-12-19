@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ECEAE8"/><stop offset="1" stop-color="#DCDAD8"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DEEAE8"/><stop offset="1" stop-color="#CDDAD8"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F9E7E1"/><stop offset="1" stop-color="#E9D6D1"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="157" y="133" width="92" height="84" rx="14" fill="#000000" opacity="0.06"/>
+<rect x="154" y="128" width="92" height="84" rx="14" fill="url(#g0)"/>
+<rect x="154" y="128" width="8" height="84" rx="4" fill="#8C8076"/>
+<text x="204" y="187" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#5B534D" text-anchor="middle" font-weight="bold">R</text>
+<rect x="307" y="133" width="92" height="84" rx="14" fill="#000000" opacity="0.06"/>
+<rect x="304" y="128" width="92" height="84" rx="14" fill="url(#g1)"/>
+<rect x="304" y="128" width="8" height="84" rx="4" fill="#2F7F74"/>
+<text x="354" y="187" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#1F534B" text-anchor="middle" font-weight="bold">O</text>
+<rect x="457" y="133" width="92" height="84" rx="14" fill="#000000" opacity="0.06"/>
+<rect x="454" y="128" width="92" height="84" rx="14" fill="url(#g2)"/>
+<rect x="454" y="128" width="8" height="84" rx="4" fill="#D9694A"/>
+<text x="504" y="187" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#8D4430" text-anchor="middle" font-weight="bold">X</text>
+<rect x="607" y="133" width="92" height="84" rx="14" fill="#000000" opacity="0.06"/>
+<rect x="604" y="128" width="92" height="84" rx="14" fill="url(#g1)"/>
+<rect x="604" y="128" width="8" height="84" rx="4" fill="#2F7F74"/>
+<text x="654" y="187" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#1F534B" text-anchor="middle" font-weight="bold">O</text>
+<rect x="157" y="248" width="92" height="84" rx="14" fill="#000000" opacity="0.06"/>
+<rect x="154" y="243" width="92" height="84" rx="14" fill="url(#g0)"/>
+<rect x="154" y="243" width="8" height="84" rx="4" fill="#8C8076"/>
+<text x="204" y="302" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#5B534D" text-anchor="middle" font-weight="bold">R</text>
+<rect x="307" y="248" width="92" height="84" rx="14" fill="#000000" opacity="0.06"/>
+<rect x="304" y="243" width="92" height="84" rx="14" fill="url(#g1)"/>
+<rect x="304" y="243" width="8" height="84" rx="4" fill="#2F7F74"/>
+<text x="354" y="302" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#1F534B" text-anchor="middle" font-weight="bold">O</text>
+<rect x="607" y="248" width="92" height="84" rx="14" fill="#000000" opacity="0.06"/>
+<rect x="604" y="243" width="92" height="84" rx="14" fill="url(#g1)"/>
+<rect x="604" y="243" width="8" height="84" rx="4" fill="#2F7F74"/>
+<text x="654" y="302" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#1F534B" text-anchor="middle" font-weight="bold">O</text>
+<rect x="157" y="393" width="92" height="84" rx="14" fill="#000000" opacity="0.06"/>
+<rect x="154" y="388" width="92" height="84" rx="14" fill="url(#g0)"/>
+<rect x="154" y="388" width="8" height="84" rx="4" fill="#8C8076"/>
+<text x="204" y="447" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#5B534D" text-anchor="middle" font-weight="bold">R</text>
+<rect x="457" y="393" width="92" height="84" rx="14" fill="#000000" opacity="0.06"/>
+<rect x="454" y="388" width="92" height="84" rx="14" fill="url(#g2)"/>
+<rect x="454" y="388" width="8" height="84" rx="4" fill="#D9694A"/>
+<text x="504" y="447" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#8D4430" text-anchor="middle" font-weight="bold">X</text>
+<rect x="607" y="393" width="92" height="84" rx="14" fill="#000000" opacity="0.06"/>
+<rect x="604" y="388" width="92" height="84" rx="14" fill="url(#g1)"/>
+<rect x="604" y="388" width="8" height="84" rx="4" fill="#2F7F74"/>
+<text x="654" y="447" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#1F534B" text-anchor="middle" font-weight="bold">O</text>
+<rect x="157" y="508" width="92" height="84" rx="14" fill="#000000" opacity="0.06"/>
+<rect x="154" y="503" width="92" height="84" rx="14" fill="url(#g0)"/>
+<rect x="154" y="503" width="8" height="84" rx="4" fill="#8C8076"/>
+<text x="204" y="562" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#5B534D" text-anchor="middle" font-weight="bold">R</text>
+<rect x="607" y="508" width="92" height="84" rx="14" fill="#000000" opacity="0.06"/>
+<rect x="604" y="503" width="92" height="84" rx="14" fill="url(#g1)"/>
+<rect x="604" y="503" width="8" height="84" rx="4" fill="#2F7F74"/>
+<text x="654" y="562" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#1F534B" text-anchor="middle" font-weight="bold">O</text>
+<path d="M735,126 Q757,126 757,148 L757,307 Q757,329 735,329" fill="none" stroke="#5C4B3E" stroke-width="5"/>
+<text x="783" y="239.5" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">pretested</text>
+<path d="M735,386 Q757,386 757,408 L757,567 Q757,589 735,589" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-dasharray="12 9"/>
+<text x="783" y="499.5" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">not pretested</text>
+<path d="M120,645L1080,645" fill="none" stroke="#D8CFC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="705" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="middle">R random, O observe, X treat</text>
+</svg>

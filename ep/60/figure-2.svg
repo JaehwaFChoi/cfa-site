@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<pattern id="g0" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F6E4DF"/><rect width="6" height="14" fill="#E8B8AA"/></pattern>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#8D8178"/><stop offset="1" stop-color="#534438"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M220,144V590H1026" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M208,564l24,-8v8l-24,8Z" fill="#FFFFFF"/>
+<path d="M208,564l24,-8M208,572l24,-8" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="220" y="240.59" width="800" height="258.82" rx="0" fill="#EFF5F3"/>
+<rect x="220" y="150" width="800" height="90.59" rx="0" fill="url(#g0)"/>
+<rect x="220" y="499.41" width="800" height="90.59" rx="0" fill="url(#g0)"/>
+<path d="M220,499.41L1020,499.41" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M220,240.59L1020,240.59" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="198" y="511.41" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="end" font-weight="bold">0</text>
+<text x="198" y="252.59" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="end" font-weight="bold">1</text>
+<ellipse cx="268" cy="499.41" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="324" cy="499.41" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="380" cy="499.41" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="444" cy="499.41" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="500" cy="499.41" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="564" cy="499.41" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="636" cy="499.41" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="604" cy="240.59" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="668" cy="240.59" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="724" cy="240.59" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="788" cy="240.59" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="844" cy="240.59" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="908" cy="240.59" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="972" cy="240.59" rx="12" ry="12" fill="url(#g1)"/>
+<path d="M220,568.91L1020,167.08" fill="none" stroke="#D9694A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 10"/>
+<path d="M220,499.32L228,499.31L236,499.29L244,499.27L252,499.25L260,499.22L268,499.19L276,499.15L284,499.1L292,499.05L300,498.98L308,498.91L316,498.82L324,498.72L332,498.6L340,498.46L348,498.29L356,498.1L364,497.87L372,497.61L380,497.3L388,496.94L396,496.51L404,496.01L412,495.43L420,494.76L428,493.97L436,493.04L444,491.97L452,490.72L460,489.27L468,487.6L476,485.65L484,483.42L492,480.84L500,477.88L508,474.51L516,470.67L524,466.32L532,461.42L540,455.93L548,449.84L556,443.1L564,435.74L572,427.75L580,419.17L588,410.05L596,400.48L604,390.53L612,380.33L620,370L628,359.67L636,349.47L644,339.52L652,329.95L660,320.83L668,312.25L676,304.26L684,296.9L692,290.16L700,284.07L708,278.58L716,273.68L724,269.33L732,265.49L740,262.12L748,259.16L756,256.58L764,254.35L772,252.4L780,250.73L788,249.28L796,248.03L804,246.96L812,246.03L820,245.24L828,244.57L836,243.99L844,243.49L852,243.06L860,242.7L868,242.39L876,242.13L884,241.9L892,241.71L900,241.54L908,241.4L916,241.28L924,241.18L932,241.09L940,241.02L948,240.95L956,240.9L964,240.85L972,240.81L980,240.78L988,240.75L996,240.73L1004,240.71L1012,240.69L1020,240.68" fill="none" stroke="#2F7F74" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="112" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">impossible: below 0, above 1</text>
+</svg>

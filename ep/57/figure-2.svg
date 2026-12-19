@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M190,114V640H846" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="515" y="719.6" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">prior achievement</text>
+<text x="190" y="98" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="start">final score</text>
+<path d="M377.5,467L377.5,438" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+<path d="M533.75,404.5L533.75,338" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+<path d="M690,342L690,238" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+<path d="M227.5,535L815,300" fill="none" stroke="#2F7F74" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M227.5,526L815,150" fill="none" stroke="#D9694A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 9"/>
+<ellipse cx="815" cy="300" rx="12" ry="12" fill="url(#g0)"/>
+<rect x="804.2" y="139.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<path d="M215,189L261,189" fill="none" stroke="#D9694A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 9"/>
+<rect x="229.9" y="180.9" width="16.2" height="16.2" rx="3" fill="url(#g1)"/>
+<text x="275" y="200" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="start">with the program: slope 0.8</text>
+<path d="M377.5,549L423.5,549" fill="none" stroke="#2F7F74" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="400.5" cy="549" rx="9" ry="9" fill="url(#g0)"/>
+<text x="437.5" y="560" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="start">without the program: slope 0.5</text>
+<path d="M843.0 150.0 q14 0 14 14 L857.0 211.0 q0 14 14 14 q-14 0 -14 14 L857.0 286.0 q0 14 -14 14" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="889" y="219" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">it helps</text>
+<text x="889" y="261" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">more here</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EFBFB2"/><stop offset="1" stop-color="#E2B3A5"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCE9E7"/><stop offset="1" stop-color="#CFDCDA"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M100,128 L600,52 L1100,128Z" fill="url(#g0)"/>
+<rect x="100" y="128" width="1000" height="200" rx="0" fill="#F9F4EB"/>
+<rect x="100" y="328" width="1000" height="402" rx="0" fill="#F6EFE2"/>
+<path d="M100,328L1100,328" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 10"/>
+<rect x="100" y="128" width="1000" height="602" rx="0" fill="none" stroke="#D8CFC4" stroke-width="3"/>
+<text x="600" y="196" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#A34F38" text-anchor="middle" font-weight="bold">structural model</text>
+<path d="M410,342 Q600,104 790,342" fill="none" stroke="#D9694A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M410,360L413.58,334.64L433.24,349.23Z" fill="#D9694A"/>
+<path d="M790,360L766.76,349.23L786.42,334.64Z" fill="#D9694A"/>
+<ellipse cx="333" cy="407" rx="150" ry="56" fill="#2B1E16" opacity=".07"/>
+<ellipse cx="330" cy="400" rx="150" ry="56" fill="url(#g1)"/>
+<ellipse cx="330" cy="400" rx="150" ry="56" fill="none" stroke="#2F7F74" stroke-width="4"/>
+<text x="330" y="412" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">anxiety</text>
+<path d="M267,456L197.51,542.64" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190,552L193.77,530.99L209.69,543.76Z" fill="#5C4B3E"/>
+<rect x="147" y="562" width="92" height="70" rx="8" fill="#2B1E16" opacity=".07"/>
+<rect x="144" y="556" width="92" height="70" rx="8" fill="#FFFFFF"/>
+<rect x="144" y="556" width="92" height="70" rx="8" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<path d="M330,456L330,540" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330,552L319.8,533.25L340.2,533.25Z" fill="#5C4B3E"/>
+<rect x="287" y="562" width="92" height="70" rx="8" fill="#2B1E16" opacity=".07"/>
+<rect x="284" y="556" width="92" height="70" rx="8" fill="#FFFFFF"/>
+<rect x="284" y="556" width="92" height="70" rx="8" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<path d="M393,456L462.49,542.64" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M470,552L450.31,543.76L466.23,530.99Z" fill="#5C4B3E"/>
+<rect x="427" y="562" width="92" height="70" rx="8" fill="#2B1E16" opacity=".07"/>
+<rect x="424" y="556" width="92" height="70" rx="8" fill="#FFFFFF"/>
+<rect x="424" y="556" width="92" height="70" rx="8" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="873" cy="407" rx="150" ry="56" fill="#2B1E16" opacity=".07"/>
+<ellipse cx="870" cy="400" rx="150" ry="56" fill="url(#g1)"/>
+<ellipse cx="870" cy="400" rx="150" ry="56" fill="none" stroke="#2F7F74" stroke-width="4"/>
+<text x="870" y="412" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">depression</text>
+<path d="M807,456L737.51,542.64" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M730,552L733.77,530.99L749.69,543.76Z" fill="#5C4B3E"/>
+<rect x="687" y="562" width="92" height="70" rx="8" fill="#2B1E16" opacity=".07"/>
+<rect x="684" y="556" width="92" height="70" rx="8" fill="#FFFFFF"/>
+<rect x="684" y="556" width="92" height="70" rx="8" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<path d="M870,456L870,540" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M870,552L859.8,533.25L880.2,533.25Z" fill="#5C4B3E"/>
+<rect x="827" y="562" width="92" height="70" rx="8" fill="#2B1E16" opacity=".07"/>
+<rect x="824" y="556" width="92" height="70" rx="8" fill="#FFFFFF"/>
+<rect x="824" y="556" width="92" height="70" rx="8" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<path d="M933,456L1002.49,542.64" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1010,552L990.31,543.76L1006.23,530.99Z" fill="#5C4B3E"/>
+<rect x="967" y="562" width="92" height="70" rx="8" fill="#2B1E16" opacity=".07"/>
+<rect x="964" y="556" width="92" height="70" rx="8" fill="#FFFFFF"/>
+<rect x="964" y="556" width="92" height="70" rx="8" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<text x="600" y="700" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2F7F74" text-anchor="middle" font-weight="bold">measurement model</text>
+</svg>

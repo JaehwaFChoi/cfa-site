@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="74" y="108" width="500" height="600" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="70" y="100" width="500" height="600" rx="18" fill="#FFFFFF"/>
+<path d="M70,118a18,18 0 0 1 18,-18h464a18,18 0 0 1 18,18v-4v0h-500Z" fill="#2F7F74"/>
+<rect x="70" y="100" width="500" height="600" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="320" y="176" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#235F57" text-anchor="middle" font-weight="bold">separate</text>
+<path d="M244,300L378.17,393.19" fill="none" stroke="#2B1E16" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M390,401.4L364.54,398.62L378.5,378.51Z" fill="#2B1E16"/>
+<path d="M244,560L378.17,466.81" fill="none" stroke="#2B1E16" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M390,458.6L378.5,481.49L364.54,461.38Z" fill="#2B1E16"/>
+<rect x="119" y="260" width="128" height="92" rx="14" fill="#2B1E16" opacity=".08"/>
+<rect x="116" y="254" width="128" height="92" rx="14" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<text x="153.93" y="314" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">X</text>
+<text x="188.28" y="327" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">1</text>
+<rect x="119" y="520" width="128" height="92" rx="14" fill="#2B1E16" opacity=".08"/>
+<rect x="116" y="514" width="128" height="92" rx="14" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<text x="153.93" y="574" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">X</text>
+<text x="188.28" y="587" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">2</text>
+<rect x="408" y="390" width="110" height="92" rx="14" fill="#2B1E16" opacity=".08"/>
+<rect x="405" y="384" width="110" height="92" rx="14" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<text x="445.33" y="444" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">Y</text>
+<rect x="634" y="108" width="500" height="600" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="630" y="100" width="500" height="600" rx="18" fill="#FFFFFF"/>
+<path d="M630,118a18,18 0 0 1 18,-18h464a18,18 0 0 1 18,18v-4v0h-500Z" fill="#D9694A"/>
+<rect x="630" y="100" width="500" height="600" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="880" y="176" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#A34F38" text-anchor="middle" font-weight="bold">collinear</text>
+<path d="M740,362V498" fill="none" stroke="#D9694A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M740,350l-22,30h44Z" fill="#D9694A"/>
+<path d="M740,510l-22,-30h44Z" fill="#D9694A"/>
+<path d="M804,300L938.17,393.19" fill="none" stroke="#B6AEA8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M950,401.4L924.54,398.62L938.5,378.51Z" fill="#B6AEA8"/>
+<ellipse cx="899" cy="292.7" rx="26" ry="26" fill="#FFFFFF" stroke="#E1876E" stroke-width="3"/>
+<text x="899" y="305.7" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#AE543B" text-anchor="middle" font-weight="bold">?</text>
+<path d="M804,560L938.17,466.81" fill="none" stroke="#B6AEA8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M950,458.6L938.5,481.49L924.54,461.38Z" fill="#B6AEA8"/>
+<ellipse cx="899" cy="567.3" rx="26" ry="26" fill="#FFFFFF" stroke="#E1876E" stroke-width="3"/>
+<text x="899" y="580.3" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#AE543B" text-anchor="middle" font-weight="bold">?</text>
+<rect x="679" y="260" width="128" height="92" rx="14" fill="#2B1E16" opacity=".08"/>
+<rect x="676" y="254" width="128" height="92" rx="14" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<text x="713.93" y="314" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">X</text>
+<text x="748.28" y="327" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">1</text>
+<rect x="679" y="520" width="128" height="92" rx="14" fill="#2B1E16" opacity=".08"/>
+<rect x="676" y="514" width="128" height="92" rx="14" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<text x="713.93" y="574" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">X</text>
+<text x="748.28" y="587" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">2</text>
+<rect x="968" y="390" width="110" height="92" rx="14" fill="#2B1E16" opacity=".08"/>
+<rect x="965" y="384" width="110" height="92" rx="14" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<text x="1005.33" y="444" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">Y</text>
+</svg>

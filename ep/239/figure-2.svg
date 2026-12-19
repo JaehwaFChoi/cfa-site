@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#706155"/><stop offset="1" stop-color="#56463A"/></linearGradient>
+<pattern id="g1" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F9E6E0"/><rect width="6" height="14" fill="#EEBCAE"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="62" y="73" width="285.82" height="48" rx="24" fill="#2B1E16" opacity=".08"/>
+<rect x="60" y="68" width="285.82" height="48" rx="24" fill="url(#g0)"/>
+<text x="202.91" y="103.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#FFFFFF" text-anchor="middle" font-weight="bold">double-barreled</text>
+<rect x="50" y="132" width="520" height="104" rx="16" fill="url(#g1)"/>
+<rect x="60" y="142" width="500" height="84" rx="10" fill="#FFFFFF"/>
+<text x="310" y="196" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">Fries and a drink?</text>
+<path d="M600,184L674,184" fill="none" stroke="#5C4B3E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690,184L665,197.6L665,170.4Z" fill="#5C4B3E"/>
+<rect x="724" y="140" width="200" height="104" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="720" y="132" width="200" height="104" rx="18" fill="#FFFFFF"/>
+<rect x="720" y="132" width="200" height="104" rx="18" fill="none" stroke="#2F7F74" stroke-width="2"/>
+<text x="820" y="196" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">Fries?</text>
+<rect x="954" y="140" width="200" height="104" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="950" y="132" width="200" height="104" rx="18" fill="#FFFFFF"/>
+<rect x="950" y="132" width="200" height="104" rx="18" fill="none" stroke="#2F7F74" stroke-width="2"/>
+<text x="1050" y="196" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">A drink?</text>
+<rect x="62" y="293" width="156.02" height="48" rx="24" fill="#2B1E16" opacity=".08"/>
+<rect x="60" y="288" width="156.02" height="48" rx="24" fill="url(#g0)"/>
+<text x="138.01" y="323.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#FFFFFF" text-anchor="middle" font-weight="bold">leading</text>
+<rect x="50" y="352" width="520" height="104" rx="16" fill="url(#g1)"/>
+<rect x="60" y="362" width="500" height="84" rx="10" fill="#FFFFFF"/>
+<text x="310" y="416" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">The large, right?</text>
+<path d="M600,404L674,404" fill="none" stroke="#5C4B3E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690,404L665,417.6L665,390.4Z" fill="#5C4B3E"/>
+<rect x="724" y="360" width="430" height="104" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="720" y="352" width="430" height="104" rx="18" fill="#FFFFFF"/>
+<rect x="720" y="352" width="430" height="104" rx="18" fill="none" stroke="#2F7F74" stroke-width="2"/>
+<text x="935" y="416" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">Which size?</text>
+<rect x="62" y="513" width="141.78" height="48" rx="24" fill="#2B1E16" opacity=".08"/>
+<rect x="60" y="508" width="141.78" height="48" rx="24" fill="url(#g0)"/>
+<text x="130.89" y="543.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#FFFFFF" text-anchor="middle" font-weight="bold">jargon</text>
+<rect x="50" y="572" width="520" height="104" rx="16" fill="url(#g1)"/>
+<rect x="60" y="582" width="500" height="84" rx="10" fill="#FFFFFF"/>
+<text x="310" y="636" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">Modifications to the build?</text>
+<path d="M600,624L674,624" fill="none" stroke="#5C4B3E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690,624L665,637.6L665,610.4Z" fill="#5C4B3E"/>
+<rect x="724" y="580" width="430" height="104" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="720" y="572" width="430" height="104" rx="18" fill="#FFFFFF"/>
+<rect x="720" y="572" width="430" height="104" rx="18" fill="none" stroke="#2F7F74" stroke-width="2"/>
+<text x="935" y="636" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">Any changes?</text>
+</svg>

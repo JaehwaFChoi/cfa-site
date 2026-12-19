@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="100" y="130" width="360" height="92" rx="18" fill="#D5E5E3"/>
+<text x="280" y="188" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">borrowing</text>
+<path d="M466,176.0 C610,176.0 610,400.0 734,400.0" fill="none" stroke="#9C8C7E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="100" y="280" width="360" height="92" rx="18" fill="#DCE7F0"/>
+<text x="280" y="338" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">three digits</text>
+<path d="M466,326.0 C610,326.0 610,400.0 734,400.0" fill="none" stroke="#9C8C7E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="100" y="430" width="360" height="92" rx="18" fill="#F6DED0"/>
+<text x="280" y="488" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">steps</text>
+<path d="M466,476.0 C610,476.0 610,400.0 734,400.0" fill="none" stroke="#9C8C7E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="100" y="580" width="360" height="92" rx="18" fill="#F7DED7"/>
+<text x="280" y="638" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">distractor kind</text>
+<path d="M466,626.0 C610,626.0 610,400.0 734,400.0" fill="none" stroke="#9C8C7E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M700,400L736.4,400" fill="none" stroke="#5C4B3E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M754,400L726.5,414.96L726.5,385.04Z" fill="#5C4B3E"/>
+<rect x="764" y="308" width="340" height="200" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="760" y="300" width="340" height="200" rx="18" fill="#FFFFFF"/>
+<path d="M760,318a18,18 0 0 1 18,-18h304a18,18 0 0 1 18,18v-4v0h-340Z" fill="#5C4B3E"/>
+<rect x="760" y="300" width="340" height="200" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="930" y="400" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">predicted</text>
+<text x="930" y="450" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">difficulty</text>
+</svg>

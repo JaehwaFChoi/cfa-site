@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#448C82"/><stop offset="1" stop-color="#2B756B"/></linearGradient>
+<pattern id="g1" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1C6BA"/><rect width="6" height="14" fill="#D9694A"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="450" y="140" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2F7F74" text-anchor="middle" font-weight="bold">same unit price</text>
+<text x="880" y="140" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#AE543B" text-anchor="middle" font-weight="bold">different totals</text>
+<text x="320" y="302" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="end" font-weight="bold">25 students</text>
+<rect x="350" y="250" width="200" height="76" rx="6" fill="url(#g0)"/>
+<text x="391.37" y="378" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="start" font-style="italic">d</text>
+<text x="423.06" y="378" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="start">= 0.2</text>
+<rect x="640" y="250" width="120" height="76" rx="6" fill="url(#g1)"/>
+<text x="640" y="378" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="start" font-style="italic">t</text>
+<text x="661.11" y="378" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="start">= 1.0</text>
+<text x="320" y="592" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="end" font-weight="bold">400 students</text>
+<rect x="350" y="540" width="200" height="76" rx="6" fill="url(#g0)"/>
+<text x="391.37" y="668" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="start" font-style="italic">d</text>
+<text x="423.06" y="668" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="start">= 0.2</text>
+<rect x="640" y="540" width="480" height="76" rx="6" fill="url(#g1)"/>
+<text x="640" y="668" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="start" font-style="italic">t</text>
+<text x="661.11" y="668" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="start">= 4.0</text>
+<path d="M600,190L600,740" fill="none" stroke="#D8CFC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#F6DD97"/><stop offset="1" stop-color="#DABA60"/></radialGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#AC9E93"/><stop offset="1" stop-color="#908174"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E1C19D"/><stop offset="1" stop-color="#C39F77"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#545962"/><stop offset="1" stop-color="#2C313D"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFCFB"/><stop offset="1" stop-color="#EEF3F1"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="114" y="68" width="980" height="124" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="110" y="60" width="980" height="124" rx="18" fill="#FFFFFF"/>
+<rect x="110" y="60" width="980" height="124" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="110" y="60" width="14" height="124" rx="4" fill="#DB7A45"/>
+<ellipse cx="230" cy="114" rx="34" ry="34" fill="url(#g0)"/>
+<rect x="214" y="146" width="32" height="22" rx="5" fill="url(#g1)"/>
+<path d="M190.16,91L178.04,84" fill="none" stroke="#DB7A45" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M207,74.16L200,62.04" fill="none" stroke="#DB7A45" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230,68L230,54" fill="none" stroke="#DB7A45" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M253,74.16L260,62.04" fill="none" stroke="#DB7A45" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M269.84,91L281.96,84" fill="none" stroke="#DB7A45" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="350" y="135" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">construct:</text>
+<text x="535.97" y="135" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="start">being active</text>
+<path d="M230,188L230,213.2" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230,226L219.12,206L240.88,206Z" fill="#5C4B3E"/>
+<rect x="114" y="238" width="980" height="124" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="110" y="230" width="980" height="124" rx="18" fill="#FFFFFF"/>
+<rect x="110" y="230" width="980" height="124" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="110" y="230" width="14" height="124" rx="4" fill="#D9694A"/>
+<rect x="178" y="274" width="104" height="36" rx="5" fill="url(#g2)"/>
+<path d="M186,274L186,298" fill="none" stroke="#8A5A3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M197,274L197,290" fill="none" stroke="#8A5A3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M208,274L208,290" fill="none" stroke="#8A5A3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M219,274L219,290" fill="none" stroke="#8A5A3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230,274L230,298" fill="none" stroke="#8A5A3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M241,274L241,290" fill="none" stroke="#8A5A3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M252,274L252,290" fill="none" stroke="#8A5A3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M263,274L263,290" fill="none" stroke="#8A5A3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M274,274L274,298" fill="none" stroke="#8A5A3C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="236" y="258" width="6" height="68" rx="3" fill="#D9694A"/>
+<text x="350" y="305" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">operational definition:</text>
+<text x="737.89" y="305" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="start">at least 7,500 steps</text>
+<path d="M230,358L230,383.2" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230,396L219.12,376L240.88,376Z" fill="#5C4B3E"/>
+<rect x="114" y="408" width="980" height="124" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="110" y="400" width="980" height="124" rx="18" fill="#FFFFFF"/>
+<rect x="110" y="400" width="980" height="124" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="110" y="400" width="14" height="124" rx="4" fill="#4F86B5"/>
+<rect x="213" y="427.15" width="46" height="89.7" rx="7.36" fill="#000000" opacity="0.1"/>
+<rect x="207" y="417.15" width="46" height="89.7" rx="7.36" fill="url(#g3)"/>
+<rect x="209.76" y="420.37" width="40.48" height="83.26" rx="5.06" fill="url(#g4)"/>
+<rect x="224.48" y="422.21" width="11.04" height="2.3" rx="1.15" fill="#2E3440"/>
+<ellipse cx="230" cy="451.24" rx="12.88" ry="12.88" fill="none" stroke="#C9D3D1" stroke-width="4.6000000000000005"/>
+<path d="M230.0 438.4 A12.88 12.88 0 1 1 222.4 461.7" fill="none" stroke="#2F7F74" stroke-width="4.6000000000000005" stroke-linecap="round"/>
+<rect x="215.28" y="479.94" width="29.44" height="3.22" rx="1.61" fill="#DCE5E3"/>
+<rect x="215.28" y="479.94" width="17.66" height="3.22" rx="1.61" fill="#2F7F74"/>
+<rect x="215.28" y="487.3" width="29.44" height="3.22" rx="1.61" fill="#DCE5E3"/>
+<rect x="215.28" y="487.3" width="7.42" height="3.22" rx="1.61" fill="#2F7F74"/>
+<text x="350" y="475" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">instrument:</text>
+<text x="557.97" y="475" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="start">step counter</text>
+<path d="M230,528L230,553.2" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230,566L219.12,546L240.88,546Z" fill="#5C4B3E"/>
+<rect x="114" y="578" width="980" height="124" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="110" y="570" width="980" height="124" rx="18" fill="#FFFFFF"/>
+<rect x="110" y="570" width="980" height="124" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="110" y="570" width="14" height="124" rx="4" fill="#2F7F74"/>
+<rect x="153" y="619" width="26" height="26" rx="5" fill="#2F7F74" stroke="#2F7F74" stroke-width="3"/>
+<path d="M159.0 632.0 L164.0 638.0 L174.0 626.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="185" y="619" width="26" height="26" rx="5" fill="#FFFFFF" stroke="#2F7F74" stroke-width="3"/>
+<path d="M192,626L204,638" fill="none" stroke="#2F7F74" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M192,638L204,626" fill="none" stroke="#2F7F74" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="217" y="619" width="26" height="26" rx="5" fill="#2F7F74" stroke="#2F7F74" stroke-width="3"/>
+<path d="M223.0 632.0 L228.0 638.0 L238.0 626.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="249" y="619" width="26" height="26" rx="5" fill="#2F7F74" stroke="#2F7F74" stroke-width="3"/>
+<path d="M255.0 632.0 L260.0 638.0 L270.0 626.0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="281" y="619" width="26" height="26" rx="5" fill="#FFFFFF" stroke="#2F7F74" stroke-width="3"/>
+<path d="M288,626L300,638" fill="none" stroke="#2F7F74" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M288,638L300,626" fill="none" stroke="#2F7F74" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="350" y="645" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">data:</text>
+<text x="445.98" y="645" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="start">yes or no for each day</text>
+</svg>

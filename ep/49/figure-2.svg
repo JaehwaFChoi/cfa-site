@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E9B97E"/><stop offset="1" stop-color="#CC9755"/></radialGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#448C82"/><stop offset="1" stop-color="#2B756B"/></linearGradient>
+<pattern id="g2" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1C6BA"/><rect width="6" height="14" fill="#D9694A"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<ellipse cx="406" cy="420" rx="304" ry="304" fill="#2B1E16" opacity=".08"/>
+<ellipse cx="400" cy="410" rx="304" ry="304" fill="url(#g0)"/>
+<path d="M400,410 L400,120 L418.21,120.57 L436.35,122.29 L454.34,125.14 L472.12,129.11 L489.61,134.19 L506.76,140.36 L523.48,147.6 L539.71,155.87 L555.39,165.14 L570.46,175.39 L584.85,186.55 L598.52,198.6 L611.4,211.48 L623.45,225.15 L634.61,239.54 L644.86,254.61 L654.13,270.29 L662.4,286.52 L669.64,303.24 L675.81,320.39 L680.89,337.88 L684.86,355.66 L687.71,373.65 L689.43,391.79 L690,410 L689.43,428.21 L687.71,446.35 L684.86,464.34 L680.89,482.12 L675.81,499.61 L669.64,516.76 L662.4,533.48 L654.13,549.71 L644.86,565.39 L634.61,580.46 L623.45,594.85 L611.4,608.52 L598.52,621.4 L584.85,633.45 L570.46,644.61 L555.39,654.86 L539.71,664.13 L523.48,672.4 L506.76,679.64 L489.61,685.81 L472.12,690.89 L454.34,694.86 L436.35,697.71 L418.21,699.43 L400,700 L381.79,699.43 L363.65,697.71 L345.66,694.86 L327.88,690.89 L310.39,685.81 L293.24,679.64 L276.52,672.4 L260.29,664.13 L244.61,654.86 L229.54,644.61Z" fill="url(#g1)"/>
+<path d="M400,410 L229.54,644.61 L219.87,637.27 L210.51,629.53 L201.48,621.4 L192.8,612.9 L184.49,604.05 L176.55,594.85 L169.01,585.33 L161.87,575.51 L155.14,565.39 L148.85,555 L143,544.36 L137.6,533.48 L132.66,522.38 L128.19,511.09 L124.19,499.61 L120.68,487.99 L117.66,476.22 L115.14,464.34 L113.11,452.36 L111.59,440.31 L110.57,428.21 L110.06,416.07 L110.06,403.93 L110.57,391.79 L111.59,379.69 L113.11,367.64 L115.14,355.66 L117.66,343.78 L120.68,332.01 L124.19,320.39 L128.19,308.91 L132.66,297.62 L137.6,286.52 L143,275.64 L148.85,265 L155.14,254.61 L161.87,244.49 L169.01,234.67 L176.55,225.15 L184.49,215.95 L192.8,207.1 L201.48,198.6 L210.51,190.47 L219.87,182.73 L229.54,175.39 L239.52,168.45 L249.77,161.94 L260.29,155.87 L271.06,150.24 L282.05,145.07 L293.24,140.36 L304.63,136.13 L316.18,132.38 L327.88,129.11 L339.71,126.34 L351.64,124.06 L363.65,122.29 L375.73,121.02 L387.86,120.25 L400,120Z" fill="url(#g2)"/>
+<path d="M400,410 L400,106" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400,410 L221.31,655.94" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="565.48" cy="463.77" rx="6" ry="6" fill="#5C4B3E"/>
+<path d="M565.48,463.77L780,250" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="790" y="230" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2F7F74" text-anchor="start" font-weight="bold">explained</text>
+<text x="790" y="274" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">120</text>
+<ellipse cx="234.52" cy="356.23" rx="6" ry="6" fill="#5C4B3E"/>
+<path d="M234.52,356.23L120,130" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="104" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#D9694A" text-anchor="start" font-weight="bold">not explained</text>
+<text x="301.15" y="104" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">80</text>
+<rect x="764" y="488" width="380" height="150" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="760" y="480" width="380" height="150" rx="18" fill="#FFFFFF"/>
+<path d="M760,498a18,18 0 0 1 18,-18h344a18,18 0 0 1 18,18v-4v0h-380Z" fill="#2F7F74"/>
+<rect x="760" y="480" width="380" height="150" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="950" y="572" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">120 / 200 = 0.60</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="74" y="188" width="480" height="440" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="70" y="180" width="480" height="440" rx="18" fill="#FFFFFF"/>
+<path d="M70,198a18,18 0 0 1 18,-18h444a18,18 0 0 1 18,18v-4v0h-480Z" fill="#2F7F74"/>
+<rect x="70" y="180" width="480" height="440" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="150" y="385" font-family="Arial, Helvetica, sans-serif" font-size="72" fill="#2B1E16" text-anchor="middle" font-weight="bold" font-style="italic">z</text>
+<text x="194" y="385" font-family="Arial, Helvetica, sans-serif" font-size="72" fill="#2B1E16" text-anchor="middle" font-weight="bold">:</text>
+<text x="370" y="340" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#2B1E16" text-anchor="middle">difference</text>
+<rect x="235" y="365" width="270" height="5" rx="2" fill="#2B1E16"/>
+<text x="286.62" y="440" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="start" font-style="italic">σ</text>
+<text x="356.39" y="440" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="start">/ √</text>
+<text x="422.24" y="440" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="start" font-style="italic">n</text>
+<ellipse cx="303.5" cy="422" rx="32" ry="38" fill="none" stroke="#2F7F74" stroke-width="5"/>
+<path d="M303.5,462L303.5,514" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="303.5" cy="462" rx="5" ry="5" fill="#5C4B3E"/>
+<text x="303.5" y="560" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="middle">known</text>
+<rect x="654" y="188" width="480" height="440" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="650" y="180" width="480" height="440" rx="18" fill="#FFFFFF"/>
+<path d="M650,198a18,18 0 0 1 18,-18h444a18,18 0 0 1 18,18v-4v0h-480Z" fill="#D9694A"/>
+<rect x="650" y="180" width="480" height="440" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="730" y="385" font-family="Arial, Helvetica, sans-serif" font-size="72" fill="#2B1E16" text-anchor="middle" font-weight="bold" font-style="italic">t</text>
+<text x="774" y="385" font-family="Arial, Helvetica, sans-serif" font-size="72" fill="#2B1E16" text-anchor="middle" font-weight="bold">:</text>
+<text x="950" y="340" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#2B1E16" text-anchor="middle">difference</text>
+<rect x="815" y="365" width="270" height="5" rx="2" fill="#2B1E16"/>
+<text x="869.5" y="440" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="start" font-style="italic">s</text>
+<text x="933.5" y="440" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="start">/ √</text>
+<text x="999.35" y="440" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="start" font-style="italic">n</text>
+<ellipse cx="883.5" cy="422" rx="32" ry="38" fill="none" stroke="#D9694A" stroke-width="5" stroke-dasharray="10 7"/>
+<path d="M883.5,462L883.5,514" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="883.5" cy="462" rx="5" ry="5" fill="#5C4B3E"/>
+<text x="890" y="560" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="middle">estimated from the sample</text>
+<path d="M566,400L623.2,400" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M636,400L616,410.88L616,389.12Z" fill="#5C4B3E"/>
+</svg>

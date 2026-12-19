@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<pattern id="g0" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1C6BA"/><rect width="6" height="14" fill="#D9694A"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="306" y="120" width="408" height="120" rx="10" fill="#F6EFE2"/>
+<text x="510" y="172" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">H₀ true</text>
+<text x="510" y="218" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">(a prince)</text>
+<rect x="726" y="120" width="408" height="120" rx="10" fill="#F6EFE2"/>
+<text x="930" y="172" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">H₀ false</text>
+<text x="930" y="218" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">(a frog)</text>
+<rect x="70" y="258" width="218" height="188" rx="10" fill="#F6EFE2"/>
+<text x="179" y="346" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">reject:</text>
+<text x="179" y="392" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">no</text>
+<rect x="306" y="258" width="408" height="188" rx="10" fill="url(#g0)" stroke="#D8CFC4" stroke-width="3"/>
+<rect x="360" y="314" width="288" height="64" rx="10" fill="#FFFFFF" opacity="0.92"/>
+<text x="510" y="362" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">Type I error</text>
+<rect x="726" y="258" width="408" height="188" rx="10" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<text x="930" y="362" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle">correct: power</text>
+<rect x="70" y="458" width="218" height="188" rx="10" fill="#F6EFE2"/>
+<text x="179" y="546" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">retain:</text>
+<text x="179" y="592" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">yes</text>
+<rect x="306" y="458" width="408" height="188" rx="10" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<text x="510" y="562" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle">correct</text>
+<rect x="726" y="458" width="408" height="188" rx="10" fill="url(#g0)" stroke="#D8CFC4" stroke-width="3"/>
+<rect x="780" y="514" width="288" height="64" rx="10" fill="#FFFFFF" opacity="0.92"/>
+<text x="930" y="562" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">Type II error</text>
+</svg>

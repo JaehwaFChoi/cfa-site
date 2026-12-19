@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M140,600L1090,600" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140,588L140,612" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="140" y="650" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">3,000</text>
+<path d="M1090,588L1090,612" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1090" y="650" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">10,000</text>
+<path d="M72,600L140,600" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M88.6,612L99.4,588" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100.6,612L111.4,588" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="96" y="595" width="8" height="10" rx="0" fill="#FFFFFF"/>
+<ellipse cx="140" cy="574" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="145.43" cy="548" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="149.5" cy="522" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="153.57" cy="496" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="156.29" cy="470" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="159" cy="444" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="161.71" cy="418" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="165.79" cy="574" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="169.86" cy="392" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="173.93" cy="548" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="178" cy="522" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="180.71" cy="496" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="180.71" cy="366" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="187.5" cy="470" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="191.57" cy="574" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="195.64" cy="444" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="198.36" cy="418" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="199.71" cy="548" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="202.43" cy="392" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="209.21" cy="522" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="216" cy="496" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="220.07" cy="574" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="221.43" cy="470" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="1062.86" cy="574" rx="12" ry="12" fill="url(#g0)"/>
+<path d="M262.1,590 L262.1,200" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 10"/>
+<text x="278.14" y="330" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="start">flag line</text>
+<text x="90" y="170" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">usual months</text>
+<text x="1074.86" y="528" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#D9694A" text-anchor="end" font-weight="bold">outlier: 9,800</text>
+</svg>

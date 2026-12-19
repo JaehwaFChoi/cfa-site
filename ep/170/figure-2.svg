@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E1876E"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M450 235 L350 530" stroke="#5C4B3E" stroke-width="6" stroke-dasharray="18 12" fill="none"/>
+<path d="M350 530 L347.3 508.17 L365.42 514.31 Z" fill="#5C4B3E"/>
+<text x="282" y="360" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">arrived</text>
+<text x="282" y="400" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">together</text>
+<path d="M750,235L843.84,511.82" fill="none" stroke="#2B1E16" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M850,530L824.91,506.83L855.82,496.35Z" fill="#2B1E16"/>
+<path d="M420,600L762.4,600" fill="none" stroke="#5C4B3E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M780,600L752.5,614.96L752.5,585.04Z" fill="#5C4B3E"/>
+<ellipse cx="602" cy="552" rx="34" ry="34" fill="#2B1E16" opacity=".1"/>
+<ellipse cx="600" cy="548" rx="34" ry="34" fill="url(#g0)"/>
+<text x="600" y="563.64" font-family="Arial, Helvetica, sans-serif" font-size="42.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">?</text>
+<rect x="469" y="128" width="270" height="110" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="465" y="120" width="270" height="110" rx="18" fill="#FBE3DA"/>
+<rect x="465" y="120" width="270" height="110" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="600" y="187" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">tutors</text>
+<rect x="124" y="553" width="300" height="110" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="120" y="545" width="300" height="110" rx="18" fill="#DCEDEA"/>
+<rect x="120" y="545" width="300" height="110" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="270" y="612" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">new textbook</text>
+<rect x="784" y="553" width="300" height="110" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="780" y="545" width="300" height="110" rx="18" fill="#F6EFE2"/>
+<rect x="780" y="545" width="300" height="110" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="930" y="612" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">math scores</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#448C82"/><stop offset="1" stop-color="#2B756B"/></linearGradient>
+<pattern id="g2" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F4D1C8"/><rect width="6" height="14" fill="#E1876E"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M110,560H1090" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110,560L110,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M171.25,560L171.25,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232.5,560L232.5,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M293.75,560L293.75,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355,560L355,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M416.25,560L416.25,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M477.5,560L477.5,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M538.75,560L538.75,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600,560L600,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M661.25,560L661.25,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M722.5,560L722.5,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M783.75,560L783.75,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M845,560L845,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M906.25,560L906.25,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M967.5,560L967.5,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1028.75,560L1028.75,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1090,560L1090,570" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="232.5" cy="560" rx="13" ry="13" fill="url(#g0)"/>
+<text x="232.5" y="612" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">2</text>
+<ellipse cx="355" cy="560" rx="13" ry="13" fill="url(#g0)"/>
+<text x="355" y="612" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">4</text>
+<ellipse cx="477.5" cy="560" rx="13" ry="13" fill="url(#g0)"/>
+<text x="477.5" y="612" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">6</text>
+<ellipse cx="600" cy="560" rx="13" ry="13" fill="url(#g0)"/>
+<text x="600" y="612" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">8</text>
+<ellipse cx="1028.75" cy="560" rx="13" ry="13" fill="url(#g0)"/>
+<text x="1028.75" y="612" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">15</text>
+<path d="M538.75,560V180" fill="none" stroke="#2B1E16" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="538.75" y="160" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">mean 7</text>
+<rect x="538.75" y="250" width="220.5" height="56" rx="4" fill="url(#g1)"/>
+<text x="518.75" y="292" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="end" font-weight="bold">mean absolute deviation 3.6</text>
+<rect x="538.75" y="360" width="273.92" height="56" rx="4" fill="url(#g2)"/>
+<rect x="538.75" y="360" width="273.92" height="56" rx="4" fill="none" stroke="#984A34" stroke-width="3"/>
+<text x="518.75" y="402" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="end" font-weight="bold">standard deviation 4.47</text>
+<text x="688.75" y="690" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="middle" font-weight="bold">close, but not the same</text>
+</svg>

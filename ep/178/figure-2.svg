@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="186" y="621.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">0</text>
+<text x="186" y="141.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">1</text>
+<path d="M200,124V610H1066" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1060" y="660" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="end">ability</text>
+<text x="186" y="100" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start">probability</text>
+<path d="M200,514H1060" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 10"/>
+<path d="M200,513.79L207.17,513.77L214.33,513.74L221.5,513.71L228.67,513.67L235.83,513.64L243,513.59L250.17,513.55L257.33,513.49L264.5,513.43L271.67,513.37L278.83,513.3L286,513.21L293.17,513.12L300.33,513.02L307.5,512.9L314.67,512.78L321.83,512.63L329,512.48L336.17,512.3L343.33,512.1L350.5,511.88L357.67,511.63L364.83,511.36L372,511.05L379.17,510.71L386.33,510.33L393.5,509.91L400.67,509.43L407.83,508.91L415,508.32L422.17,507.67L429.33,506.94L436.5,506.13L443.67,505.24L450.83,504.24L458,503.13L465.17,501.9L472.33,500.54L479.5,499.03L486.67,497.35L493.83,495.5L501,493.45L508.17,491.2L515.33,488.71L522.5,485.97L529.67,482.96L536.83,479.66L544,476.04L551.17,472.09L558.33,467.78L565.5,463.1L572.67,458.02L579.83,452.52L587,446.6L594.17,440.24L601.33,433.43L608.5,426.17L615.67,418.46L622.83,410.31L630,401.74L637.17,392.76L644.33,383.41L651.5,373.73L658.67,363.75L665.83,353.54L673,343.13L680.17,332.6L687.33,322L694.5,311.4L701.67,300.87L708.83,290.46L716,280.25L723.17,270.27L730.33,260.59L737.5,251.24L744.67,242.26L751.83,233.69L759,225.54L766.17,217.83L773.33,210.57L780.5,203.76L787.67,197.4L794.83,191.48L802,185.98L809.17,180.9L816.33,176.22L823.5,171.91L830.67,167.96L837.83,164.34L845,161.04L852.17,158.03L859.33,155.29L866.5,152.8L873.67,150.55L880.83,148.5L888,146.65L895.17,144.97L902.33,143.46L909.5,142.1L916.67,140.87L923.83,139.76L931,138.76L938.17,137.87L945.33,137.06L952.5,136.33L959.67,135.68L966.83,135.09L974,134.57L981.17,134.09L988.33,133.67L995.5,133.29L1002.67,132.95L1009.83,132.64L1017,132.37L1024.17,132.12L1031.33,131.9L1038.5,131.7L1045.67,131.52L1052.83,131.37L1060,131.22" fill="none" stroke="#2F7F74" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M687.33,322V610" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
+<ellipse cx="687.33" cy="322" rx="12" ry="12" fill="#D9694A"/>
+<text x="687.33" y="660" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">difficulty</text>
+<path d="M608.5,438.69L766.17,205.31" fill="none" stroke="#2B1E16" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="718.75" cy="257.66" rx="6" ry="6" fill="#5C4B3E"/>
+<path d="M718.75,257.66L567.33,163.6" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="557.33" y="175.12" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="end">discrimination</text>
+<text x="945.33" y="496" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">guessing</text>
+</svg>

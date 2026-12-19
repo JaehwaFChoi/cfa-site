@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#CDE1DD"/><stop offset="1" stop-color="#B7CECA"/></radialGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5D989"/><stop offset="1" stop-color="#DABA60"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E2956A"/><stop offset="1" stop-color="#C56E3E"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<ellipse cx="400" cy="410" rx="170" ry="170" fill="url(#g0)"/>
+<ellipse cx="400" cy="410" rx="170" ry="170" fill="none" stroke="#6DA59E" stroke-width="4"/>
+<text x="400" y="400" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">construct:</text>
+<text x="400" y="446" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">mathematics</text>
+<text x="400" y="486" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">anxiety</text>
+<path d="M277.55,292.08L147.29,166.65" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400,240L400,144" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M541.45,315.7L680.03,223.31" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M569.93,414.72L736.01,419.33" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M533.19,515.64L671.2,625.09" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400,580L400,676" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M266.33,515.03L138.87,615.17" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130.0,128.0 L135.8,142.0 L150.9,143.2 L139.4,153.1 L142.9,167.8 L130.0,159.9 L117.1,167.8 L120.6,153.1 L109.1,143.2 L124.2,142.0 Z" fill="url(#g1)"/>
+<path d="M130.0,128.0 L135.8,142.0 L150.9,143.2 L139.4,153.1 L142.9,167.8 L130.0,159.9 L117.1,167.8 L120.6,153.1 L109.1,143.2 L124.2,142.0 Z" fill="none" stroke="#9D8746" stroke-width="1.5"/>
+<path d="M400.0,98.0 L405.8,112.0 L420.9,113.2 L409.4,123.1 L412.9,137.8 L400.0,129.9 L387.1,137.8 L390.6,123.1 L379.1,113.2 L394.2,112.0 Z" fill="url(#g1)"/>
+<path d="M400.0,98.0 L405.8,112.0 L420.9,113.2 L409.4,123.1 L412.9,137.8 L400.0,129.9 L387.1,137.8 L390.6,123.1 L379.1,113.2 L394.2,112.0 Z" fill="none" stroke="#9D8746" stroke-width="1.5"/>
+<path d="M700.0,188.0 L705.8,202.0 L720.9,203.2 L709.4,213.1 L712.9,227.8 L700.0,219.9 L687.1,227.8 L690.6,213.1 L679.1,203.2 L694.2,202.0 Z" fill="url(#g1)"/>
+<path d="M700.0,188.0 L705.8,202.0 L720.9,203.2 L709.4,213.1 L712.9,227.8 L700.0,219.9 L687.1,227.8 L690.6,213.1 L679.1,203.2 L694.2,202.0 Z" fill="none" stroke="#9D8746" stroke-width="1.5"/>
+<path d="M760.0,398.0 L765.8,412.0 L780.9,413.2 L769.4,423.1 L772.9,437.8 L760.0,429.9 L747.1,437.8 L750.6,423.1 L739.1,413.2 L754.2,412.0 Z" fill="url(#g1)"/>
+<path d="M760.0,398.0 L765.8,412.0 L780.9,413.2 L769.4,423.1 L772.9,437.8 L760.0,429.9 L747.1,437.8 L750.6,423.1 L739.1,413.2 L754.2,412.0 Z" fill="none" stroke="#9D8746" stroke-width="1.5"/>
+<path d="M690.0,618.0 L695.8,632.0 L710.9,633.2 L699.4,643.1 L702.9,657.8 L690.0,649.9 L677.1,657.8 L680.6,643.1 L669.1,633.2 L684.2,632.0 Z" fill="url(#g1)"/>
+<path d="M690.0,618.0 L695.8,632.0 L710.9,633.2 L699.4,643.1 L702.9,657.8 L690.0,649.9 L677.1,657.8 L680.6,643.1 L669.1,633.2 L684.2,632.0 Z" fill="none" stroke="#9D8746" stroke-width="1.5"/>
+<path d="M400.0,678.0 L405.8,692.0 L420.9,693.2 L409.4,703.1 L412.9,717.8 L400.0,709.9 L387.1,717.8 L390.6,703.1 L379.1,693.2 L394.2,692.0 Z" fill="url(#g1)"/>
+<path d="M400.0,678.0 L405.8,692.0 L420.9,693.2 L409.4,703.1 L412.9,717.8 L400.0,709.9 L387.1,717.8 L390.6,703.1 L379.1,693.2 L394.2,692.0 Z" fill="none" stroke="#9D8746" stroke-width="1.5"/>
+<path d="M120.0,608.0 L125.8,622.0 L140.9,623.2 L129.4,633.1 L132.9,647.8 L120.0,639.9 L107.1,647.8 L110.6,633.1 L99.1,623.2 L114.2,622.0 Z" fill="url(#g1)"/>
+<path d="M120.0,608.0 L125.8,622.0 L140.9,623.2 L129.4,633.1 L132.9,647.8 L120.0,639.9 L107.1,647.8 L110.6,633.1 L99.1,623.2 L114.2,622.0 Z" fill="none" stroke="#9D8746" stroke-width="1.5"/>
+<rect x="794" y="168" width="360" height="120" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="790" y="160" width="360" height="120" rx="18" fill="#FFFFFF"/>
+<rect x="790" y="160" width="360" height="120" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="970" y="208" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">I feel nervous before</text>
+<text x="970" y="250" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">a mathematics test</text>
+<path d="M724,212L790,220" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="794" y="478" width="360" height="120" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="790" y="470" width="360" height="120" rx="18" fill="#FFFFFF"/>
+<rect x="790" y="470" width="360" height="120" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="970" y="518" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">My mind goes blank</text>
+<text x="970" y="560" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">when I see an equation</text>
+<path d="M784,432L840,470" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M990.0,662.0 L997.4,679.8 L1016.6,681.3 L1002.0,693.9 L1006.5,712.7 L990.0,702.6 L973.5,712.7 L978.0,693.9 L963.4,681.3 L982.6,679.8 Z" fill="url(#g2)"/>
+<path d="M990.0,662.0 L997.4,679.8 L1016.6,681.3 L1002.0,693.9 L1006.5,712.7 L990.0,702.6 L973.5,712.7 L978.0,693.9 L963.4,681.3 L982.6,679.8 Z" fill="none" stroke="#834929" stroke-width="1.5"/>
+<text x="940" y="702" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">not part of it</text>
+</svg>

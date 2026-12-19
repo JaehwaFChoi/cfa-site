@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="74" y="68" width="1060" height="680" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="70" y="60" width="1060" height="680" rx="18" fill="#FFFFFF"/>
+<rect x="70" y="60" width="1060" height="680" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="110" y="140" font-family="Arial, Helvetica, sans-serif" font-size="42" fill="#2B1E16" text-anchor="start" font-weight="bold">What is 3/4 + 1/2?</text>
+<text x="130" y="250" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="start">A. 4/6</text>
+<path d="M270,238L352,238" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<rect x="263.7" y="231.7" width="12.6" height="12.6" rx="3" fill="url(#g0)"/>
+<rect x="360" y="204" width="571.91" height="60" rx="30" fill="#F9E8E4"/>
+<text x="380" y="244" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">adding numerators and denominators</text>
+<text x="130" y="378" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="start">B. 3/8</text>
+<path d="M270,366L352,366" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<rect x="263.7" y="359.7" width="12.6" height="12.6" rx="3" fill="url(#g0)"/>
+<rect x="360" y="332" width="443.82" height="60" rx="30" fill="#F9E8E4"/>
+<text x="380" y="372" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">multiplying instead of adding</text>
+<rect x="100" y="456" width="230" height="76" rx="12" fill="#D1E3E0"/>
+<path d="M290,492l12,14l24,-30" fill="none" stroke="#2F7F74" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="506" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="start" font-weight="bold">C. 5/4</text>
+<text x="130" y="634" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="start">D. 4/8</text>
+<path d="M270,622L352,622" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<rect x="263.7" y="615.7" width="12.6" height="12.6" rx="3" fill="url(#g0)"/>
+<rect x="360" y="588" width="678.58" height="60" rx="30" fill="#F9E8E4"/>
+<text x="380" y="628" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">adding numerators, multiplying denominators</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<ellipse cx="310" cy="380" rx="225" ry="225" fill="#F3EEE6"/>
+<ellipse cx="310" cy="380" rx="168.75" ry="168.75" fill="#E4DCCF"/>
+<ellipse cx="310" cy="380" rx="112.5" ry="112.5" fill="#F3EEE6"/>
+<ellipse cx="310" cy="380" rx="56.25" ry="56.25" fill="#E4DCCF"/>
+<ellipse cx="310" cy="380" rx="225" ry="225" fill="none" stroke="#9C8C7E" stroke-width="3"/>
+<ellipse cx="310" cy="380" rx="10" ry="10" fill="#2B1E16"/>
+<ellipse cx="383.78" cy="357.48" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="254.72" cy="338.52" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="260.59" cy="382.9" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="361.43" cy="453.19" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="304.78" cy="350.29" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="315.62" cy="315.37" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="310.88" cy="426.82" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="252.81" cy="406.96" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="338.55" cy="397.39" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="316.85" cy="371.07" rx="11" ry="11" fill="url(#g0)"/>
+<text x="310" y="96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">good net: sampling error</text>
+<text x="310" y="680" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="middle">accurate on average</text>
+<ellipse cx="890" cy="380" rx="225" ry="225" fill="#F3EEE6"/>
+<ellipse cx="890" cy="380" rx="168.75" ry="168.75" fill="#E4DCCF"/>
+<ellipse cx="890" cy="380" rx="112.5" ry="112.5" fill="#F3EEE6"/>
+<ellipse cx="890" cy="380" rx="56.25" ry="56.25" fill="#E4DCCF"/>
+<ellipse cx="890" cy="380" rx="225" ry="225" fill="none" stroke="#9C8C7E" stroke-width="3"/>
+<ellipse cx="890" cy="380" rx="10" ry="10" fill="#2B1E16"/>
+<rect x="935.96" y="301.33" width="19.8" height="19.8" rx="3" fill="url(#g1)"/>
+<rect x="934.32" y="322.14" width="19.8" height="19.8" rx="3" fill="url(#g1)"/>
+<rect x="959.45" y="271.94" width="19.8" height="19.8" rx="3" fill="url(#g1)"/>
+<rect x="995.8" y="292.32" width="19.8" height="19.8" rx="3" fill="url(#g1)"/>
+<rect x="982.04" y="280.86" width="19.8" height="19.8" rx="3" fill="url(#g1)"/>
+<rect x="928.44" y="305.09" width="19.8" height="19.8" rx="3" fill="url(#g1)"/>
+<rect x="977.53" y="282.17" width="19.8" height="19.8" rx="3" fill="url(#g1)"/>
+<rect x="958.13" y="261.07" width="19.8" height="19.8" rx="3" fill="url(#g1)"/>
+<rect x="951.83" y="328.34" width="19.8" height="19.8" rx="3" fill="url(#g1)"/>
+<rect x="987.67" y="280.28" width="19.8" height="19.8" rx="3" fill="url(#g1)"/>
+<text x="890" y="96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">holed net: sampling bias</text>
+<text x="890" y="680" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="middle">precise but wrong</text>
+</svg>

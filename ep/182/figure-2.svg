@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="84" y="238" width="300" height="330" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="80" y="230" width="300" height="330" rx="18" fill="#FFFFFF"/>
+<path d="M80,248a18,18 0 0 1 18,-18h264a18,18 0 0 1 18,18v-4v0h-300Z" fill="#2F7F74"/>
+<rect x="80" y="230" width="300" height="330" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<ellipse cx="196" cy="314" rx="20" ry="20" fill="#78ACA5"/>
+<path d="M164,374Q196,320 228,374Z" fill="#78ACA5"/>
+<rect x="238" y="290" width="70" height="46" rx="8" fill="#FFFFFF" stroke="#2F7F74" stroke-width="3"/>
+<path d="M246,334L238,348L260,334Z" fill="#2F7F74"/>
+<path d="M252,312l9,9l18,-20" fill="none" stroke="#2F7F74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="230" y="480" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">student model:</text>
+<text x="230" y="524" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">claims</text>
+<rect x="454" y="238" width="300" height="330" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="450" y="230" width="300" height="330" rx="18" fill="#FFFFFF"/>
+<path d="M450,248a18,18 0 0 1 18,-18h264a18,18 0 0 1 18,18v-4v0h-300Z" fill="#4F86B5"/>
+<rect x="450" y="230" width="300" height="330" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="540" y="296" width="90" height="88" rx="6" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<rect x="552" y="312" width="40" height="6" rx="3" fill="#C9C1B5"/>
+<path d="M602,314l5,6l10,-12" fill="none" stroke="#4F86B5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="552" y="336" width="40" height="6" rx="3" fill="#C9C1B5"/>
+<path d="M602,338l5,6l10,-12" fill="none" stroke="#4F86B5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="552" y="360" width="40" height="6" rx="3" fill="#C9C1B5"/>
+<path d="M602,362l5,6l10,-12" fill="none" stroke="#4F86B5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="634" cy="346" rx="26" ry="26" fill="#FFFFFF" opacity=".6"/>
+<ellipse cx="634" cy="346" rx="26" ry="26" fill="none" stroke="#4F86B5" stroke-width="7"/>
+<path d="M652,364l22,22" fill="none" stroke="#4F86B5" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="480" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">evidence model:</text>
+<text x="600" y="524" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">observations</text>
+<rect x="824" y="238" width="300" height="330" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="820" y="230" width="300" height="330" rx="18" fill="#FFFFFF"/>
+<path d="M820,248a18,18 0 0 1 18,-18h264a18,18 0 0 1 18,18v-4v0h-300Z" fill="#DB7A45"/>
+<rect x="820" y="230" width="300" height="330" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="920" y="290" width="100" height="100" rx="6" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<rect x="932" y="302" width="50" height="8" rx="4" fill="#C9C1B5"/>
+<rect x="932" y="316" width="70" height="8" rx="4" fill="#C9C1B5"/>
+<path d="M934,370L960,334L984,370Z" fill="#E9AF8F"/>
+<rect x="988" y="346" width="22" height="24" rx="3" fill="none" stroke="#DB7A45" stroke-width="3"/>
+<text x="970" y="480" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">task model:</text>
+<text x="970" y="524" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">situations</text>
+<path d="M442,395L402.4,395" fill="none" stroke="#5C4B3E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M388,395L410.5,382.76L410.5,407.24Z" fill="#5C4B3E"/>
+<path d="M812,395L772.4,395" fill="none" stroke="#5C4B3E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M758,395L780.5,382.76L780.5,407.24Z" fill="#5C4B3E"/>
+</svg>

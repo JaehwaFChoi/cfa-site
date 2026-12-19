@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M150,250L1050,250" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600,198L600,302" fill="none" stroke="#2B1E16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<path d="M150,560L1050,560" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600,508L600,612" fill="none" stroke="#2B1E16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<text x="150" y="188" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">parents</text>
+<text x="150" y="646" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">children</text>
+<text x="600" y="174" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">average</text>
+<text x="600" y="656" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">average</text>
+<path d="M190,250L395,560" fill="none" stroke="#D9694A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M272,250L436,560" fill="none" stroke="#D9694A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M456.5,250L528.25,560" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M661.5,250L630.75,560" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M805,250L702.5,560" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M948.5,250L774.25,560" fill="none" stroke="#D9694A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1030.5,250L815.25,560" fill="none" stroke="#D9694A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="178.3" y="238.3" width="23.4" height="23.4" rx="3" fill="url(#g0)"/>
+<rect x="383.3" y="548.3" width="23.4" height="23.4" rx="3" fill="url(#g0)"/>
+<rect x="260.3" y="238.3" width="23.4" height="23.4" rx="3" fill="url(#g0)"/>
+<rect x="424.3" y="548.3" width="23.4" height="23.4" rx="3" fill="url(#g0)"/>
+<ellipse cx="456.5" cy="250" rx="13" ry="13" fill="url(#g1)"/>
+<ellipse cx="528.25" cy="560" rx="13" ry="13" fill="url(#g1)"/>
+<ellipse cx="661.5" cy="250" rx="13" ry="13" fill="url(#g1)"/>
+<ellipse cx="630.75" cy="560" rx="13" ry="13" fill="url(#g1)"/>
+<ellipse cx="805" cy="250" rx="13" ry="13" fill="url(#g1)"/>
+<ellipse cx="702.5" cy="560" rx="13" ry="13" fill="url(#g1)"/>
+<rect x="936.8" y="238.3" width="23.4" height="23.4" rx="3" fill="url(#g0)"/>
+<rect x="762.55" y="548.3" width="23.4" height="23.4" rx="3" fill="url(#g0)"/>
+<rect x="1018.8" y="238.3" width="23.4" height="23.4" rx="3" fill="url(#g0)"/>
+<rect x="803.55" y="548.3" width="23.4" height="23.4" rx="3" fill="url(#g0)"/>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9A171"/><stop offset="1" stop-color="#BB7C46"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#54AEA2"/><stop offset="1" stop-color="#28867A"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EEBE8F"/><stop offset="1" stop-color="#D1975F"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8DCB8"/><stop offset="1" stop-color="#EAC89E"/></linearGradient>
+<radialGradient id="g4" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+<radialGradient id="g5" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="157.33" y="282" width="12" height="20" rx="3" fill="url(#g0)"/>
+<rect x="157.33" y="498" width="12" height="20" rx="3" fill="url(#g0)"/>
+<rect x="112" y="327.33" width="20" height="12" rx="3" fill="url(#g0)"/>
+<rect x="328" y="327.33" width="20" height="12" rx="3" fill="url(#g0)"/>
+<rect x="184" y="282" width="12" height="20" rx="3" fill="url(#g0)"/>
+<rect x="184" y="498" width="12" height="20" rx="3" fill="url(#g0)"/>
+<rect x="112" y="354" width="20" height="12" rx="3" fill="url(#g0)"/>
+<rect x="328" y="354" width="20" height="12" rx="3" fill="url(#g0)"/>
+<rect x="210.67" y="282" width="12" height="20" rx="3" fill="url(#g0)"/>
+<rect x="210.67" y="498" width="12" height="20" rx="3" fill="url(#g0)"/>
+<rect x="112" y="380.67" width="20" height="12" rx="3" fill="url(#g0)"/>
+<rect x="328" y="380.67" width="20" height="12" rx="3" fill="url(#g0)"/>
+<rect x="237.33" y="282" width="12" height="20" rx="3" fill="url(#g0)"/>
+<rect x="237.33" y="498" width="12" height="20" rx="3" fill="url(#g0)"/>
+<rect x="112" y="407.33" width="20" height="12" rx="3" fill="url(#g0)"/>
+<rect x="328" y="407.33" width="20" height="12" rx="3" fill="url(#g0)"/>
+<rect x="264" y="282" width="12" height="20" rx="3" fill="url(#g0)"/>
+<rect x="264" y="498" width="12" height="20" rx="3" fill="url(#g0)"/>
+<rect x="112" y="434" width="20" height="12" rx="3" fill="url(#g0)"/>
+<rect x="328" y="434" width="20" height="12" rx="3" fill="url(#g0)"/>
+<rect x="290.67" y="282" width="12" height="20" rx="3" fill="url(#g0)"/>
+<rect x="290.67" y="498" width="12" height="20" rx="3" fill="url(#g0)"/>
+<rect x="112" y="460.67" width="20" height="12" rx="3" fill="url(#g0)"/>
+<rect x="328" y="460.67" width="20" height="12" rx="3" fill="url(#g0)"/>
+<rect x="134" y="308" width="200" height="200" rx="16" fill="#2B1E16" opacity=".18"/>
+<rect x="130" y="300" width="200" height="200" rx="16" fill="url(#g1)"/>
+<rect x="174" y="344" width="112" height="112" rx="8" fill="url(#g2)"/>
+<rect x="200" y="370" width="60" height="60" rx="6" fill="url(#g3)"/>
+<ellipse cx="158" cy="328" rx="9" ry="9" fill="#96CEC6"/>
+<text x="230" y="428" font-family="Arial, Helvetica, sans-serif" font-size="72" fill="#2B1E16" text-anchor="middle" font-weight="bold">SS</text>
+<rect x="474" y="98" width="670" height="190" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="470" y="90" width="670" height="190" rx="18" fill="#FFFFFF"/>
+<rect x="470" y="90" width="670" height="190" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<path d="M355,400C390,400 400,185.0 470,185.0" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500,240H650" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="510" cy="230" rx="7" ry="7" fill="#2F7F74"/>
+<ellipse cx="560" cy="230" rx="7" ry="7" fill="#2F7F74"/>
+<ellipse cx="595" cy="230" rx="7" ry="7" fill="#2F7F74"/>
+<ellipse cx="630" cy="230" rx="7" ry="7" fill="#2F7F74"/>
+<path d="M575,200V250" fill="none" stroke="#2B1E16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M510,214H575" fill="none" stroke="#D9694A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M630,214H575" fill="none" stroke="#D9694A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="690" y="146" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">variance:</text>
+<text x="690" y="190" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">distances from the mean</text>
+<rect x="474" y="318" width="670" height="190" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="470" y="310" width="670" height="190" rx="18" fill="#FFFFFF"/>
+<rect x="470" y="310" width="670" height="190" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<path d="M355,400C390,400 400,405.0 470,405.0" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500,442L650,364" fill="none" stroke="#2B1E16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M510,440V436.8" fill="none" stroke="#D9694A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="510" cy="440" rx="7" ry="7" fill="#2F7F74"/>
+<path d="M540,410V421.2" fill="none" stroke="#D9694A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="540" cy="410" rx="7" ry="7" fill="#2F7F74"/>
+<path d="M570,418V405.6" fill="none" stroke="#D9694A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="570" cy="418" rx="7" ry="7" fill="#2F7F74"/>
+<path d="M600,382V390.0" fill="none" stroke="#D9694A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="600" cy="382" rx="7" ry="7" fill="#2F7F74"/>
+<path d="M630,376V374.4" fill="none" stroke="#D9694A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="630" cy="376" rx="7" ry="7" fill="#2F7F74"/>
+<text x="690" y="366" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">regression:</text>
+<text x="690" y="410" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">distances from</text>
+<text x="690" y="450" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">the fitted line</text>
+<rect x="474" y="538" width="670" height="190" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="470" y="530" width="670" height="190" rx="18" fill="#FFFFFF"/>
+<rect x="470" y="530" width="670" height="190" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<path d="M355,400C390,400 400,625.0 470,625.0" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="525" cy="660" rx="7" ry="7" fill="url(#g4)"/>
+<ellipse cx="539" cy="640" rx="7" ry="7" fill="url(#g4)"/>
+<ellipse cx="553" cy="650" rx="7" ry="7" fill="url(#g4)"/>
+<path d="M513,650.0H565" fill="none" stroke="#2B1E16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="593.7" y="603.7" width="12.6" height="12.6" rx="3" fill="url(#g5)"/>
+<rect x="607.7" y="587.7" width="12.6" height="12.6" rx="3" fill="url(#g5)"/>
+<rect x="621.7" y="595.7" width="12.6" height="12.6" rx="3" fill="url(#g5)"/>
+<path d="M588,602.0H640" fill="none" stroke="#2B1E16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500,625H650" fill="none" stroke="#5C4B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="690" y="586" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">ANOVA:</text>
+<text x="690" y="630" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">between groups and</text>
+<text x="690" y="670" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">within groups</text>
+</svg>

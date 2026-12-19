@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="184" y="118" width="840" height="576" rx="16" fill="#2B1E16" opacity=".08"/>
+<rect x="180" y="110" width="840" height="576" rx="16" fill="#FFFFFF"/>
+<path d="M180,206V126a16,16 0 0 1 16,-16H1004a16,16 0 0 1 16,16V206Z" fill="#F6EFE2"/>
+<rect x="603" y="209" width="414" height="90" rx="8" fill="#DAE8E6"/>
+<rect x="603" y="305" width="414" height="90" rx="8" fill="#DAE8E6"/>
+<rect x="603" y="401" width="414" height="90" rx="8" fill="#DAE8E6"/>
+<rect x="603" y="497" width="414" height="90" rx="8" fill="#DAE8E6"/>
+<rect x="603" y="593" width="414" height="90" rx="8" fill="#DAE8E6"/>
+<path d="M180,206h840" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180,302h840" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180,398h840" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180,494h840" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180,590h840" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600,110v576" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="180" y="110" width="840" height="576" rx="16" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="390" y="170.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">Value</text>
+<text x="810" y="170.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">Compatibility set</text>
+<text x="390" y="266.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle">numbers</text>
+<text x="810" y="266.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle">A, B, C</text>
+<text x="390" y="362.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle">named categories</text>
+<text x="810" y="362.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle">C</text>
+<text x="390" y="458.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle">roughly symmetric</text>
+<text x="810" y="458.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle">A</text>
+<text x="390" y="554.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle">strongly skewed</text>
+<text x="810" y="554.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle">B</text>
+<text x="390" y="650.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle">shape not given</text>
+<text x="810" y="650.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle">A, B, C</text>
+</svg>

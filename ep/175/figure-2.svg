@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6B625C"/><stop offset="1" stop-color="#271B14"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M170,640L1070,640" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170,170L170,640" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="160" y="130" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">probability of a correct answer</text>
+<text x="912.7" y="710" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">ability (</text>
+<text x="1035.72" y="710" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">θ</text>
+<text x="1058.68" y="710" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">)</text>
+<path d="M170,546L1070,546" fill="none" stroke="#D9694A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 10"/>
+<path d="M170.0,546.0 L176.0,546.0 L182.0,546.0 L188.0,546.0 L194.0,546.0 L200.0,546.0 L206.0,545.9 L212.0,545.9 L218.0,545.9 L224.0,545.9 L230.0,545.9 L236.0,545.9 L242.0,545.9 L248.0,545.9 L254.0,545.9 L260.0,545.8 L266.0,545.8 L272.0,545.8 L278.0,545.8 L284.0,545.8 L290.0,545.7 L296.0,545.7 L302.0,545.7 L308.0,545.6 L314.0,545.6 L320.0,545.5 L326.0,545.5 L332.0,545.4 L338.0,545.3 L344.0,545.2 L350.0,545.1 L356.0,545.0 L362.0,544.9 L368.0,544.8 L374.0,544.6 L380.0,544.5 L386.0,544.3 L392.0,544.1 L398.0,543.8 L404.0,543.6 L410.0,543.3 L416.0,542.9 L422.0,542.5 L428.0,542.1 L434.0,541.7 L440.0,541.1 L446.0,540.6 L452.0,539.9 L458.0,539.2 L464.0,538.3 L470.0,537.4 L476.0,536.4 L482.0,535.3 L488.0,534.0 L494.0,532.6 L500.0,531.0 L506.0,529.2 L512.0,527.3 L518.0,525.1 L524.0,522.7 L530.0,520.0 L536.0,517.1 L542.0,513.9 L548.0,510.3 L554.0,506.4 L560.0,502.1 L566.0,497.4 L572.0,492.3 L578.0,486.7 L584.0,480.7 L590.0,474.3 L596.0,467.3 L602.0,459.9 L608.0,452.0 L614.0,443.6 L620.0,434.7 L626.0,425.5 L632.0,415.8 L638.0,405.8 L644.0,395.5 L650.0,385.0 L656.0,374.3 L662.0,363.4 L668.0,352.6 L674.0,341.7 L680.0,331.0 L686.0,320.5 L692.0,310.2 L698.0,300.2 L704.0,290.5 L710.0,281.3 L716.0,272.4 L722.0,264.0 L728.0,256.1 L734.0,248.7 L740.0,241.7 L746.0,235.3 L752.0,229.3 L758.0,223.7 L764.0,218.6 L770.0,213.9 L776.0,209.6 L782.0,205.7 L788.0,202.1 L794.0,198.9 L800.0,196.0 L806.0,193.3 L812.0,190.9 L818.0,188.7 L824.0,186.8 L830.0,185.0 L836.0,183.4 L842.0,182.0 L848.0,180.7 L854.0,179.6 L860.0,178.6 L866.0,177.7 L872.0,176.8 L878.0,176.1 L884.0,175.4 L890.0,174.9 L896.0,174.3 L902.0,173.9 L908.0,173.5 L914.0,173.1 L920.0,172.7 L926.0,172.4 L932.0,172.2 L938.0,171.9 L944.0,171.7 L950.0,171.5 L956.0,171.4 L962.0,171.2 L968.0,171.1 L974.0,171.0 L980.0,170.9 L986.0,170.8 L992.0,170.7 L998.0,170.6 L1004.0,170.5 L1010.0,170.5 L1016.0,170.4 L1022.0,170.4 L1028.0,170.3 L1034.0,170.3 L1040.0,170.3 L1046.0,170.2 L1052.0,170.2 L1058.0,170.2 L1064.0,170.2 L1070.0,170.2" fill="none" stroke="#2F7F74" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170,405L638.49,405" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8"/>
+<path d="M638.49,405L638.49,640" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8"/>
+<ellipse cx="638.49" cy="405" rx="15" ry="15" fill="#FFFFFF"/>
+<ellipse cx="638.49" cy="405" rx="10" ry="10" fill="url(#g0)"/>
+<text x="658.49" y="616" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">difficulty</text>
+<path d="M570.99,519.61L705.99,290.39" fill="none" stroke="#2B1E16" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="721.99" y="298.39" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">discrimination</text>
+<text x="194" y="528" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#A34F38" text-anchor="start" font-weight="bold">guessing</text>
+</svg>

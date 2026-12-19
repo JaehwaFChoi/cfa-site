@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#A5CAC3"/><stop offset="1" stop-color="#72A198"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M110,114V640H766" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="110" y="120" width="130" height="520" rx="0" fill="#F6EFE2"/>
+<rect x="370" y="120" width="130" height="520" rx="0" fill="#F6EFE2"/>
+<rect x="630" y="120" width="130" height="520" rx="0" fill="#F6EFE2"/>
+<path d="M119.29,450.91 L123.93,447.35 L128.57,436.86 L133.21,419.97 L137.86,397.51 L142.5,370.62 L147.14,340.65 L151.79,309.09 L156.43,277.53 L161.07,247.56 L165.71,220.67 L170.36,198.21 L175,181.32 L179.64,170.83 L184.29,167.27 L188.93,170.83 L193.57,181.32 L198.21,198.21 L202.86,220.67 L207.5,247.56 L212.14,277.53 L216.79,309.09 L221.43,340.65 L226.07,370.62 L230.71,397.51 L235.36,419.97 L240,436.86 L244.64,447.35 L249.29,450.91 L253.93,447.35 L258.57,436.86 L263.21,419.97 L267.86,397.51 L272.5,370.62 L277.14,340.65 L281.79,309.09 L286.43,277.53 L291.07,247.56 L295.71,220.67 L300.36,198.21 L305,181.32 L309.64,170.83 L314.29,167.27 L318.93,170.83 L323.57,181.32 L328.21,198.21 L332.86,220.67 L337.5,247.56 L342.14,277.53 L346.79,309.09 L351.43,340.65 L356.07,370.62 L360.71,397.51 L365.36,419.97 L370,436.86 L374.64,447.35 L379.29,450.91 L383.93,447.35 L388.57,436.86 L393.21,419.97 L397.86,397.51 L402.5,370.62 L407.14,340.65 L411.79,309.09 L416.43,277.53 L421.07,247.56 L425.71,220.67 L430.36,198.21 L435,181.32 L439.64,170.83 L444.29,167.27 L448.93,170.83 L453.57,181.32 L458.21,198.21 L462.86,220.67 L467.5,247.56 L472.14,277.53 L476.79,309.09 L481.43,340.65 L486.07,370.62 L490.71,397.51 L495.36,419.97 L500,436.86 L504.64,447.35 L509.29,450.91 L513.93,447.35 L518.57,436.86 L523.21,419.97 L527.86,397.51 L532.5,370.62 L537.14,340.65 L541.79,309.09 L546.43,277.53 L551.07,247.56 L555.71,220.67 L560.36,198.21 L565,181.32 L569.64,170.83 L574.29,167.27 L578.93,170.83 L583.57,181.32 L588.21,198.21 L592.86,220.67 L597.5,247.56 L602.14,277.53 L606.79,309.09 L611.43,340.65 L616.07,370.62 L620.71,397.51 L625.36,419.97 L630,436.86 L634.64,447.35 L639.29,450.91 L643.93,447.35 L648.57,436.86 L653.21,419.97 L657.86,397.51 L662.5,370.62 L667.14,340.65 L671.79,309.09 L676.43,277.53 L681.07,247.56 L685.71,220.67 L690.36,198.21 L695,181.32 L699.64,170.83 L704.29,167.27 L708.93,170.83 L713.57,181.32 L718.21,198.21 L722.86,220.67 L727.5,247.56 L732.14,277.53 L736.79,309.09 L741.43,340.65 L746.07,370.62 L750.71,397.51" fill="none" stroke="#2F7F74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="119.29" cy="450.91" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="137.86" cy="397.51" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="156.43" cy="277.53" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="175" cy="181.32" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="193.57" cy="181.32" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="212.14" cy="277.53" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="230.71" cy="397.51" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="249.29" cy="450.91" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="267.86" cy="397.51" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="286.43" cy="277.53" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="305" cy="181.32" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="323.57" cy="181.32" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="342.14" cy="277.53" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="360.71" cy="397.51" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="379.29" cy="450.91" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="397.86" cy="397.51" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="416.43" cy="277.53" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="435" cy="181.32" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="453.57" cy="181.32" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="472.14" cy="277.53" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="490.71" cy="397.51" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="509.29" cy="450.91" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="527.86" cy="397.51" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="546.43" cy="277.53" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="565" cy="181.32" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="583.57" cy="181.32" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="602.14" cy="277.53" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="620.71" cy="397.51" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="639.29" cy="450.91" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="657.86" cy="397.51" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="676.43" cy="277.53" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="695" cy="181.32" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="713.57" cy="181.32" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="732.14" cy="277.53" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="750.71" cy="397.51" rx="6" ry="6" fill="url(#g0)"/>
+<ellipse cx="119.29" cy="450.91" rx="18" ry="18" fill="none" stroke="#D9694A" stroke-width="5"/>
+<rect x="111.19" y="442.81" width="16.2" height="16.2" rx="3" fill="url(#g1)"/>
+<ellipse cx="249.29" cy="450.91" rx="18" ry="18" fill="none" stroke="#D9694A" stroke-width="5"/>
+<rect x="241.19" y="442.81" width="16.2" height="16.2" rx="3" fill="url(#g1)"/>
+<ellipse cx="379.29" cy="450.91" rx="18" ry="18" fill="none" stroke="#D9694A" stroke-width="5"/>
+<rect x="371.19" y="442.81" width="16.2" height="16.2" rx="3" fill="url(#g1)"/>
+<ellipse cx="509.29" cy="450.91" rx="18" ry="18" fill="none" stroke="#D9694A" stroke-width="5"/>
+<rect x="501.19" y="442.81" width="16.2" height="16.2" rx="3" fill="url(#g1)"/>
+<ellipse cx="639.29" cy="450.91" rx="18" ry="18" fill="none" stroke="#D9694A" stroke-width="5"/>
+<rect x="631.19" y="442.81" width="16.2" height="16.2" rx="3" fill="url(#g1)"/>
+<path d="M110,309.09L1110,309.09" fill="none" stroke="#2B1E16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110,450.91L1110,450.91" fill="none" stroke="#D9694A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 12"/>
+<text x="800" y="291.09" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">true average</text>
+<text x="800" y="498.91" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#D9694A" text-anchor="start" font-weight="bold">what the sample</text>
+<text x="800" y="542.91" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#D9694A" text-anchor="start" font-weight="bold">says</text>
+</svg>

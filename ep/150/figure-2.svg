@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D7E6E4"/><stop offset="1" stop-color="#CADAD8"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8E5E0"/><stop offset="1" stop-color="#ECD9D3"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<ellipse cx="254" cy="441" rx="125" ry="125" fill="#2B1E16" opacity=".07"/>
+<ellipse cx="250" cy="433" rx="125" ry="125" fill="url(#g0)"/>
+<ellipse cx="250" cy="433" rx="125" ry="125" fill="none" stroke="#2F7F74" stroke-width="5"/>
+<text x="250" y="446" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">factor</text>
+<text x="750" y="112" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">indicators</text>
+<path d="M335,341.35L480,185" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480,185L643.2,185" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M656,185L636,195.88L636,174.12Z" fill="#5C4B3E"/>
+<text x="564" y="169" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">loading</text>
+<rect x="663" y="156" width="180" height="70" rx="8" fill="#2B1E16" opacity=".07"/>
+<rect x="660" y="150" width="180" height="70" rx="8" fill="#FFFFFF"/>
+<rect x="660" y="150" width="180" height="70" rx="8" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="1052" cy="185" rx="48" ry="48" fill="url(#g1)"/>
+<ellipse cx="1052" cy="185" rx="48" ry="48" fill="none" stroke="#D9694A" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="1052" y="196" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">error</text>
+<path d="M1000,185L856.8,185" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M844,185L864,174.12L864,195.88Z" fill="#5C4B3E"/>
+<path d="M360.03,373.68L480,309" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480,309L643.2,309" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M656,309L636,319.88L636,298.12Z" fill="#5C4B3E"/>
+<text x="564" y="293" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">loading</text>
+<rect x="663" y="280" width="180" height="70" rx="8" fill="#2B1E16" opacity=".07"/>
+<rect x="660" y="274" width="180" height="70" rx="8" fill="#FFFFFF"/>
+<rect x="660" y="274" width="180" height="70" rx="8" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="1052" cy="309" rx="48" ry="48" fill="url(#g1)"/>
+<ellipse cx="1052" cy="309" rx="48" ry="48" fill="none" stroke="#D9694A" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="1052" y="320" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">error</text>
+<path d="M1000,309L856.8,309" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M844,309L864,298.12L864,319.88Z" fill="#5C4B3E"/>
+<path d="M375,433L480,433" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480,433L643.2,433" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M656,433L636,443.88L636,422.12Z" fill="#5C4B3E"/>
+<text x="564" y="417" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">loading</text>
+<rect x="663" y="404" width="180" height="70" rx="8" fill="#2B1E16" opacity=".07"/>
+<rect x="660" y="398" width="180" height="70" rx="8" fill="#FFFFFF"/>
+<rect x="660" y="398" width="180" height="70" rx="8" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="1052" cy="433" rx="48" ry="48" fill="url(#g1)"/>
+<ellipse cx="1052" cy="433" rx="48" ry="48" fill="none" stroke="#D9694A" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="1052" y="444" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">error</text>
+<path d="M1000,433L856.8,433" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M844,433L864,422.12L864,443.88Z" fill="#5C4B3E"/>
+<path d="M360.03,492.32L480,557" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480,557L643.2,557" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M656,557L636,567.88L636,546.12Z" fill="#5C4B3E"/>
+<text x="564" y="541" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">loading</text>
+<rect x="663" y="528" width="180" height="70" rx="8" fill="#2B1E16" opacity=".07"/>
+<rect x="660" y="522" width="180" height="70" rx="8" fill="#FFFFFF"/>
+<rect x="660" y="522" width="180" height="70" rx="8" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="1052" cy="557" rx="48" ry="48" fill="url(#g1)"/>
+<ellipse cx="1052" cy="557" rx="48" ry="48" fill="none" stroke="#D9694A" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="1052" y="568" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">error</text>
+<path d="M1000,557L856.8,557" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M844,557L864,546.12L864,567.88Z" fill="#5C4B3E"/>
+<path d="M335,524.65L480,681" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480,681L643.2,681" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M656,681L636,691.88L636,670.12Z" fill="#5C4B3E"/>
+<text x="564" y="665" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">loading</text>
+<rect x="663" y="652" width="180" height="70" rx="8" fill="#2B1E16" opacity=".07"/>
+<rect x="660" y="646" width="180" height="70" rx="8" fill="#FFFFFF"/>
+<rect x="660" y="646" width="180" height="70" rx="8" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="1052" cy="681" rx="48" ry="48" fill="url(#g1)"/>
+<ellipse cx="1052" cy="681" rx="48" ry="48" fill="none" stroke="#D9694A" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="1052" y="692" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">error</text>
+<path d="M1000,681L856.8,681" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M844,681L864,670.12L864,691.88Z" fill="#5C4B3E"/>
+</svg>

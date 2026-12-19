@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<pattern id="g0" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1C6BA"/><rect width="6" height="14" fill="#D9694A"/></pattern>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6B625C"/><stop offset="1" stop-color="#271B14"/></radialGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#448C82"/><stop offset="1" stop-color="#2B756B"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="136" y="589.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">100</text>
+<text x="136" y="349.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">150</text>
+<path d="M245,650v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="245" y="689.6" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">20</text>
+<path d="M340,650v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="340" y="689.6" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">25</text>
+<path d="M435,650v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="435" y="689.6" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">30</text>
+<path d="M150,164V650H536" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M138,624l24,-8v8l-24,8Z" fill="#FFFFFF"/>
+<path d="M138,624l24,-8M138,632l24,-8" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M172,662l8,-24h8l-8,24Z" fill="#FFFFFF"/>
+<path d="M172,662l8,-24M180,662l8,-24" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178.5,630.8 L473,184.4" fill="none" stroke="#D9694A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 9"/>
+<rect x="245" y="530" width="48" height="48" rx="2" fill="url(#g0)" opacity=".85"/>
+<path d="M245,578 L245,530" fill="none" stroke="#2B1E16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="245" cy="578" rx="10" ry="10" fill="url(#g1)"/>
+<rect x="340" y="338" width="48" height="48" rx="2" fill="url(#g0)" opacity=".85"/>
+<path d="M340,338 L340,386" fill="none" stroke="#2B1E16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="340" cy="338" rx="10" ry="10" fill="url(#g1)"/>
+<ellipse cx="435" cy="242" rx="10" ry="10" fill="url(#g1)"/>
+<text x="340" y="104" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">a guess</text>
+<text x="240.48" y="150" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="start" font-style="italic">y</text>
+<text x="267.68" y="150" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="start">= −10 + 6</text>
+<text x="422.52" y="150" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="start" font-style="italic">x</text>
+<text x="526" y="610" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="end" font-weight="bold">sum 200</text>
+<text x="726" y="589.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">100</text>
+<text x="726" y="349.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">150</text>
+<path d="M835,650v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="835" y="689.6" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">20</text>
+<path d="M930,650v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="930" y="689.6" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">25</text>
+<path d="M1025,650v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1025" y="689.6" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">30</text>
+<path d="M740,164V650H1126" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M728,624l24,-8v8l-24,8Z" fill="#FFFFFF"/>
+<path d="M728,624l24,-8M728,632l24,-8" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M762,662l8,-24h8l-8,24Z" fill="#FFFFFF"/>
+<path d="M762,662l8,-24M770,662l8,-24" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M788.86,635.6 L1044,184.4" fill="none" stroke="#2F7F74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="835" y="554" width="24" height="24" rx="2" fill="url(#g2)" opacity=".85"/>
+<path d="M835,578 L835,554" fill="none" stroke="#2B1E16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="835" cy="578" rx="10" ry="10" fill="url(#g1)"/>
+<rect x="930" y="338" width="48" height="48" rx="2" fill="url(#g2)" opacity=".85"/>
+<path d="M930,338 L930,386" fill="none" stroke="#2B1E16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="930" cy="338" rx="10" ry="10" fill="url(#g1)"/>
+<rect x="1025" y="218" width="24" height="24" rx="2" fill="url(#g2)" opacity=".85"/>
+<path d="M1025,242 L1025,218" fill="none" stroke="#2B1E16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1025" cy="242" rx="10" ry="10" fill="url(#g1)"/>
+<text x="930" y="104" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">least squares</text>
+<text x="830.48" y="150" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="start" font-style="italic">y</text>
+<text x="857.68" y="150" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="start">= −35 + 7</text>
+<text x="1012.52" y="150" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="start" font-style="italic">x</text>
+<text x="1116" y="610" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="end" font-weight="bold">sum 150</text>
+</svg>

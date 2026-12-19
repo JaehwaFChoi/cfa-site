@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DE7B60"/><stop offset="1" stop-color="#CC6346"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M300,140V680" fill="none" stroke="#D8CFC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300" y="732" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">before</text>
+<path d="M700,140V680" fill="none" stroke="#D8CFC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="732" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">after</text>
+<path d="M300,562.22L700,444.44" fill="none" stroke="#2F7F74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="300" cy="562.22" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="700" cy="444.44" rx="11" ry="11" fill="url(#g0)"/>
+<text x="278" y="574.22" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">10</text>
+<text x="722" y="456.44" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">12</text>
+<path d="M770,444.44H900" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<rect x="910.55" y="423.94" width="62.91" height="51" rx="25.5" fill="#2B1E16" opacity=".08"/>
+<rect x="908.55" y="418.94" width="62.91" height="51" rx="25.5" fill="url(#g1)"/>
+<text x="940" y="456.68" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+<path d="M300,444.44L700,267.78" fill="none" stroke="#2F7F74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="300" cy="444.44" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="700" cy="267.78" rx="11" ry="11" fill="url(#g0)"/>
+<text x="278" y="456.44" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">12</text>
+<text x="722" y="279.78" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">15</text>
+<path d="M770,267.78H900" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<rect x="910.55" y="247.28" width="62.91" height="51" rx="25.5" fill="#2B1E16" opacity=".08"/>
+<rect x="908.55" y="242.28" width="62.91" height="51" rx="25.5" fill="url(#g1)"/>
+<text x="940" y="280.02" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+<path d="M300,621.11L700,621.11" fill="none" stroke="#2F7F74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="300" cy="621.11" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="700" cy="621.11" rx="11" ry="11" fill="url(#g0)"/>
+<text x="278" y="633.11" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">9</text>
+<text x="722" y="633.11" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">9</text>
+<path d="M770,621.11H900" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<rect x="910.55" y="600.61" width="62.91" height="51" rx="25.5" fill="#2B1E16" opacity=".08"/>
+<rect x="908.55" y="595.61" width="62.91" height="51" rx="25.5" fill="url(#g1)"/>
+<text x="940" y="633.35" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#FFFFFF" text-anchor="middle" font-weight="bold">0</text>
+<path d="M300,326.67L700,208.89" fill="none" stroke="#2F7F74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="300" cy="326.67" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="700" cy="208.89" rx="11" ry="11" fill="url(#g0)"/>
+<text x="278" y="338.67" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">14</text>
+<text x="722" y="220.89" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">16</text>
+<path d="M770,208.89H900" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<rect x="910.55" y="188.39" width="62.91" height="51" rx="25.5" fill="#2B1E16" opacity=".08"/>
+<rect x="908.55" y="183.39" width="62.91" height="51" rx="25.5" fill="url(#g1)"/>
+<text x="940" y="221.13" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+<path d="M300,503.33L700,326.67" fill="none" stroke="#2F7F74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="300" cy="503.33" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="700" cy="326.67" rx="11" ry="11" fill="url(#g0)"/>
+<text x="278" y="515.33" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">11</text>
+<text x="722" y="338.67" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">14</text>
+<path d="M770,326.67H900" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<rect x="910.55" y="306.17" width="62.91" height="51" rx="25.5" fill="#2B1E16" opacity=".08"/>
+<rect x="908.55" y="301.17" width="62.91" height="51" rx="25.5" fill="url(#g1)"/>
+<text x="940" y="338.91" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+<text x="940" y="120" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">mean difference 2</text>
+</svg>

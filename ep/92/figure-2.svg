@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCE9E7"/><stop offset="1" stop-color="#CFDCDA"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#488E85"/><stop offset="1" stop-color="#2C776D"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M600,160L240,640L960,640Z" fill="url(#g0)"/>
+<path d="M600,160L240,640L960,640Z" fill="none" stroke="#2F7F74" stroke-width="8" stroke-linejoin="round"/>
+<ellipse cx="600" cy="160" rx="14" ry="14" fill="#2F7F74"/>
+<ellipse cx="240" cy="640" rx="14" ry="14" fill="#2F7F74"/>
+<ellipse cx="960" cy="640" rx="14" ry="14" fill="#2F7F74"/>
+<rect x="517.97" y="82" width="168.05" height="54" rx="27" fill="#2B1E16" opacity=".08"/>
+<rect x="515.97" y="77" width="168.05" height="54" rx="27" fill="url(#g1)"/>
+<text x="600" y="116.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#FFFFFF" text-anchor="middle" font-weight="bold">validity</text>
+<rect x="150.96" y="678" width="182.08" height="54" rx="27" fill="#2B1E16" opacity=".08"/>
+<rect x="148.96" y="673" width="182.08" height="54" rx="27" fill="url(#g1)"/>
+<text x="240" y="712.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#FFFFFF" text-anchor="middle" font-weight="bold">security</text>
+<rect x="852.95" y="678" width="218.1" height="54" rx="27" fill="#2B1E16" opacity=".08"/>
+<rect x="850.95" y="673" width="218.1" height="54" rx="27" fill="url(#g1)"/>
+<text x="960" y="712.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#FFFFFF" text-anchor="middle" font-weight="bold">scalability</text>
+<ellipse cx="420" cy="400" rx="30" ry="30" fill="#FFFFFF"/>
+<g transform="translate(420,400) rotate(216.87) scale(1.0,1.0)" >
+<path d="M-22,-16 L-6,-4 L-16,4 L0,16 L-2,4 L10,8 Z" fill="#D9694A"/>
+<path d="M22,-16 L6,-4 L16,4 L0,16" fill="none" stroke="#D9694A" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<ellipse cx="780" cy="400" rx="30" ry="30" fill="#FFFFFF"/>
+<g transform="translate(780,400) rotate(143.13) scale(1.0,1.0)" >
+<path d="M-22,-16 L-6,-4 L-16,4 L0,16 L-2,4 L10,8 Z" fill="#D9694A"/>
+<path d="M22,-16 L6,-4 L16,4 L0,16" fill="none" stroke="#D9694A" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<ellipse cx="600" cy="640" rx="30" ry="30" fill="#FFFFFF"/>
+<g transform="translate(600,640) rotate(90) scale(1.0,1.0)" >
+<path d="M-22,-16 L-6,-4 L-16,4 L0,16 L-2,4 L10,8 Z" fill="#D9694A"/>
+<path d="M22,-16 L6,-4 L16,4 L0,16" fill="none" stroke="#D9694A" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<text x="380" y="350" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">field testing</text>
+<text x="380" y="390" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">shows items to</text>
+<text x="380" y="430" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">field testers</text>
+<text x="820" y="350" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">field testing</text>
+<text x="820" y="390" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">every item</text>
+<text x="820" y="430" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">is slow</text>
+<text x="600" y="548" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">mass delivery:</text>
+<text x="600" y="588" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">many people see each item</text>
+</svg>

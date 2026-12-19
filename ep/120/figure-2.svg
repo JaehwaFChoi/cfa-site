@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B5967D"/><stop offset="1" stop-color="#97775C"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#846B55"/><stop offset="1" stop-color="#6F5743"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#AACBC6"/><stop offset="1" stop-color="#94B5B1"/></linearGradient>
+<pattern id="g3" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1CCB8"/><rect width="6" height="14" fill="#DB7A45"/></pattern>
+<linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0C3B6"/><stop offset="1" stop-color="#DBADA0"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="496" y="90" width="220" height="120" rx="18" fill="#000000" opacity=".10"/>
+<rect x="490" y="80" width="220" height="120" rx="18" fill="url(#g0)"/>
+<rect x="516" y="102" width="168" height="76" rx="10" fill="url(#g1)"/>
+<text x="600" y="252" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">anchor test model</text>
+<rect x="118" y="342" width="400" height="380" rx="26" fill="#000000" opacity=".10"/>
+<rect x="110" y="330" width="400" height="380" rx="26" fill="url(#g2)"/>
+<rect x="110" y="330" width="400" height="380" rx="26" fill="none" stroke="#2D796E" stroke-width="4"/>
+<path d="M140,430h340" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140,472h340" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140,514h340" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="140" y="560" width="340" height="112" rx="12" fill="url(#g3)"/>
+<rect x="140" y="560" width="340" height="112" rx="12" fill="#FFFFFF" opacity=".55"/>
+<rect x="140" y="560" width="340" height="112" rx="12" fill="none" stroke="#2B1E16" stroke-width="4"/>
+<text x="310" y="392" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">Form A</text>
+<text x="310" y="628" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">anchor test A</text>
+<rect x="698" y="342" width="400" height="380" rx="26" fill="#000000" opacity=".10"/>
+<rect x="690" y="330" width="400" height="380" rx="26" fill="url(#g4)"/>
+<rect x="690" y="330" width="400" height="380" rx="26" fill="none" stroke="#CE6446" stroke-width="4" stroke-dasharray="16 10"/>
+<path d="M720,430h340" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M720,472h340" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M720,514h340" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="720" y="560" width="340" height="112" rx="12" fill="url(#g3)"/>
+<rect x="720" y="560" width="340" height="112" rx="12" fill="#FFFFFF" opacity=".55"/>
+<rect x="720" y="560" width="340" height="112" rx="12" fill="none" stroke="#2B1E16" stroke-width="4"/>
+<text x="890" y="392" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">Form B</text>
+<text x="890" y="628" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">anchor test B</text>
+<path d="M540,272L377.47,539.69" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370,552L371.21,526.41L392.14,539.12Z" fill="#5C4B3E"/>
+<path d="M660,272L822.53,539.69" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M830,552L807.86,539.12L828.79,526.41Z" fill="#5C4B3E"/>
+</svg>

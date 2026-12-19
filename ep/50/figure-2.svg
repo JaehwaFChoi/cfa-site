@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#8D8178"/><stop offset="1" stop-color="#534438"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M90,570L400.4,570" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M410,570L395,578.16L395,561.84Z" fill="#5C4B3E"/>
+<path d="M90,570L90,139.6" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90,130L98.16,145L81.84,145Z" fill="#5C4B3E"/>
+<path d="M99,360 L381,360" fill="none" stroke="#2F7F74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="119.98" cy="237.47" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="133.9" cy="497.89" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="153.24" cy="363.78" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="165.68" cy="340.8" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="183.76" cy="312.23" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="204.23" cy="402.52" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="212.27" cy="298.88" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="230.36" cy="400.74" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="249.59" cy="467.82" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="260.27" cy="400.52" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="276.88" cy="266.21" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="298.93" cy="338.55" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="316.32" cy="408.27" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="326.37" cy="312.73" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="341.2" cy="330.96" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="364.25" cy="380.63" rx="8" ry="8" fill="url(#g0)"/>
+<text x="190.4" y="640" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">R²</text>
+<text x="238.47" y="640" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">=</text>
+<text x="269.57" y="640" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">0</text>
+<path d="M460,570L770.4,570" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M780,570L765,578.16L765,561.84Z" fill="#5C4B3E"/>
+<path d="M460,570L460,139.6" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460,130L468.16,145L451.84,145Z" fill="#5C4B3E"/>
+<path d="M469,478.29 L751,241.41" fill="none" stroke="#2F7F74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="489.98" cy="547.92" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="503.9" cy="553.58" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="523.24" cy="416.05" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="535.68" cy="231.85" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="553.76" cy="448.74" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="574.23" cy="297.91" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="582.27" cy="391.98" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="600.36" cy="449.24" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="619.59" cy="233.23" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="630.27" cy="366.48" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="646.88" cy="328.94" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="668.93" cy="280.2" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="686.32" cy="275.97" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="696.37" cy="340.16" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="711.2" cy="402.96" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="734.25" cy="194.81" rx="8" ry="8" fill="url(#g0)"/>
+<text x="535.38" y="640" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">R²</text>
+<text x="583.45" y="640" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">=</text>
+<text x="614.55" y="640" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">0.36</text>
+<path d="M830,570L1140.4,570" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1150,570L1135,578.16L1135,561.84Z" fill="#5C4B3E"/>
+<path d="M830,570L830,139.6" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M830,130L838.16,145L821.84,145Z" fill="#5C4B3E"/>
+<path d="M839,478.29 L1121,241.41" fill="none" stroke="#2F7F74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="859.98" cy="460.67" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="873.9" cy="448.98" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="893.24" cy="432.73" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="905.68" cy="422.28" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="923.76" cy="407.1" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="944.23" cy="389.9" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="952.27" cy="383.15" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="970.36" cy="367.95" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="989.59" cy="351.8" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="1000.27" cy="342.83" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="1016.88" cy="328.87" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="1038.93" cy="310.35" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="1056.32" cy="295.75" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="1066.37" cy="287.3" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="1081.2" cy="274.85" rx="8" ry="8" fill="url(#g0)"/>
+<ellipse cx="1104.25" cy="255.48" rx="8" ry="8" fill="url(#g0)"/>
+<text x="930.4" y="640" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">R²</text>
+<text x="978.47" y="640" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">=</text>
+<text x="1009.57" y="640" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">1</text>
+</svg>

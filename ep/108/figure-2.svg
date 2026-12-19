@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<pattern id="g0" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1C6BA"/><rect width="6" height="14" fill="#D9694A"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="84" y="118" width="250" height="170" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="80" y="110" width="250" height="170" rx="18" fill="#FFFFFF"/>
+<path d="M80,128a18,18 0 0 1 18,-18h214a18,18 0 0 1 18,18v-4v0h-250Z" fill="#5C4B3E"/>
+<rect x="80" y="110" width="250" height="170" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="135.79" y="222" font-family="Arial, Helvetica, sans-serif" font-size="60" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">a</text>
+<text x="185.84" y="222" font-family="Arial, Helvetica, sans-serif" font-size="60" fill="#2B1E16" text-anchor="start" font-weight="bold">+</text>
+<text x="237.55" y="222" font-family="Arial, Helvetica, sans-serif" font-size="60" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">b</text>
+<path d="M334,195L385.6,195" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400,195L377.5,207.24L377.5,182.76Z" fill="#5C4B3E"/>
+<rect x="414" y="78" width="710" height="370" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="410" y="70" width="710" height="370" rx="18" fill="#FFFFFF"/>
+<rect x="410" y="70" width="710" height="370" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<ellipse cx="462" cy="123" rx="13" ry="13" fill="#2F7F74"/>
+<text x="500" y="135" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">key:</text>
+<text x="582.03" y="135" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">a</text>
+<text x="612.05" y="135" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">+</text>
+<text x="643.08" y="135" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">b</text>
+<rect x="450" y="177" width="24" height="24" rx="3" fill="url(#g0)"/>
+<text x="500" y="201" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-style="italic">a</text>
+<text x="530.02" y="201" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">−</text>
+<text x="561.05" y="201" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-style="italic">b</text>
+<rect x="450" y="243" width="24" height="24" rx="3" fill="url(#g0)"/>
+<text x="500" y="267" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-style="italic">a</text>
+<text x="530.02" y="267" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">×</text>
+<text x="561.05" y="267" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-style="italic">b</text>
+<rect x="450" y="309" width="24" height="24" rx="3" fill="url(#g0)"/>
+<text x="500" y="333" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-style="italic">a</text>
+<text x="530.02" y="333" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">+</text>
+<text x="561.05" y="333" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-style="italic">b</text>
+<text x="591.06" y="333" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">− 1 or</text>
+<text x="694.11" y="333" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-style="italic">a</text>
+<text x="724.12" y="333" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">+</text>
+<text x="755.16" y="333" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-style="italic">b</text>
+<text x="785.17" y="333" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">+ 1</text>
+<rect x="450" y="375" width="24" height="24" rx="3" fill="url(#g0)"/>
+<text x="500" y="399" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">digits joined</text>
+<rect x="84" y="498" width="1040" height="100" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="80" y="490" width="1040" height="100" rx="18" fill="#FFFFFF"/>
+<rect x="80" y="490" width="1040" height="100" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="293.48" y="554" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="start" font-style="italic">a</text>
+<text x="326.84" y="554" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="start">= 7,</text>
+<text x="405.77" y="554" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="start" font-style="italic">b</text>
+<text x="439.13" y="554" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="start">= 5: 12; 2, 35, 11 or 13, 75</text>
+<rect x="84" y="628" width="1040" height="100" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="80" y="620" width="1040" height="100" rx="18" fill="#FFFFFF"/>
+<rect x="80" y="620" width="1040" height="100" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="291.99" y="684" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="start" font-style="italic">a</text>
+<text x="325.35" y="684" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="start">= 9,</text>
+<text x="404.29" y="684" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="start" font-style="italic">b</text>
+<text x="437.65" y="684" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="start">= 4: 13; 5, 36, 12 or 14, 94</text>
+</svg>

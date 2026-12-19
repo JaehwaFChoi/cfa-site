@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="176" y="591.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">1.8</text>
+<path d="M190,475.56H1090" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="176" y="487.08" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">2.0</text>
+<path d="M190,371.11H1090" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="176" y="382.63" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">2.2</text>
+<path d="M190,266.67H1090" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="176" y="278.19" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">2.4</text>
+<path d="M190,162.22H1090" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="176" y="173.74" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">2.6</text>
+<path d="M190,104V580H1096" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M178,554l24,-8v8l-24,8Z" fill="#FFFFFF"/>
+<path d="M178,554l24,-8M178,562l24,-8" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M280,580v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="280" y="630" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">5 df</text>
+<path d="M460,580v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="460" y="630" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">10 df</text>
+<path d="M640,580v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="640" y="630" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">30 df</text>
+<path d="M820,580v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="820" y="630" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">100 df</text>
+<path d="M1000,580v10" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1000" y="630" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">1,000 df</text>
+<path d="M190,496.44H1090" fill="none" stroke="#2F7F74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 10"/>
+<text x="965.9" y="542.44" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2F7F74" text-anchor="start" font-weight="bold" font-style="italic">z</text>
+<text x="988.94" y="542.44" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2F7F74" text-anchor="start" font-weight="bold">: 1.96</text>
+<path d="M280,177.89L460,355.44L640,454.67L820,486L1000,496.44" fill="none" stroke="#D9694A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 9"/>
+<rect x="269.2" y="167.09" width="21.6" height="21.6" rx="3" fill="url(#g0)"/>
+<rect x="449.2" y="344.64" width="21.6" height="21.6" rx="3" fill="url(#g0)"/>
+<rect x="629.2" y="443.87" width="21.6" height="21.6" rx="3" fill="url(#g0)"/>
+<rect x="809.2" y="475.2" width="21.6" height="21.6" rx="3" fill="url(#g0)"/>
+<rect x="989.2" y="485.64" width="21.6" height="21.6" rx="3" fill="url(#g0)"/>
+<text x="304" y="159.89" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">2.57</text>
+<text x="484" y="337.44" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">2.23</text>
+<text x="664" y="436.67" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">2.04</text>
+<text x="810" y="458" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">1.98</text>
+<text x="1000" y="464.44" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">1.96</text>
+<text x="478" y="198.78" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="start">early ones cost a lot</text>
+<path d="M470,188.78L400.02,254.12" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M393,260.67L398.4,244.47L409.53,256.39Z" fill="#5C4B3E"/>
+<text x="910" y="386.78" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">later ones hardly matter</text>
+<path d="M919,400.78L919,467.18" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M919,476.78L910.84,461.78L927.16,461.78Z" fill="#5C4B3E"/>
+</svg>

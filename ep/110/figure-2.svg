@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<ellipse cx="175" cy="230" rx="108" ry="108" fill="#A1C5C0" opacity="0.42000000000000004"/>
+<ellipse cx="175" cy="230" rx="108" ry="108" fill="none" stroke="#2A7268" stroke-width="5"/>
+<text x="175" y="241" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">curriculum</text>
+<ellipse cx="425" cy="300" rx="108" ry="108" fill="#EEBCAE" opacity="0.42000000000000004"/>
+<ellipse cx="425" cy="300" rx="108" ry="108" fill="none" stroke="#C35E43" stroke-width="5" stroke-dasharray="14 9"/>
+<text x="425" y="311" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">instruction</text>
+<ellipse cx="215" cy="590" rx="108" ry="108" fill="#B0C9DE" opacity="0.42000000000000004"/>
+<ellipse cx="215" cy="590" rx="108" ry="108" fill="none" stroke="#4779A3" stroke-width="5" stroke-dasharray="4 8"/>
+<text x="215" y="601" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">assessment</text>
+<path d="M560,430L629.2,430" fill="none" stroke="#5C4B3E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M650,430L617.5,447.68L617.5,412.32Z" fill="#5C4B3E"/>
+<ellipse cx="798.4" cy="370" rx="165" ry="165" fill="#A1C5C0" opacity="0.32"/>
+<ellipse cx="798.4" cy="370" rx="165" ry="165" fill="none" stroke="#2A7268" stroke-width="5"/>
+<ellipse cx="971.6" cy="370" rx="165" ry="165" fill="#EEBCAE" opacity="0.32"/>
+<ellipse cx="971.6" cy="370" rx="165" ry="165" fill="none" stroke="#C35E43" stroke-width="5" stroke-dasharray="14 9"/>
+<ellipse cx="885" cy="520" rx="165" ry="165" fill="#B0C9DE" opacity="0.32"/>
+<ellipse cx="885" cy="520" rx="165" ry="165" fill="none" stroke="#4779A3" stroke-width="5" stroke-dasharray="4 8"/>
+<text x="760" y="186" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">curriculum</text>
+<text x="1010" y="186" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">instruction</text>
+<text x="885" y="625" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">assessment</text>
+<rect x="803" y="390" width="164" height="60" rx="14" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<text x="885" y="431" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">textbook</text>
+</svg>

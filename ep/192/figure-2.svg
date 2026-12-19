@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4E9289"/><stop offset="1" stop-color="#2A7268"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M190,144V670H1096" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="640" y="749.6" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">spring</text>
+<text x="190" y="128" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="start">season</text>
+<rect x="766" y="150" width="324" height="520" rx="0" fill="#DEEBE9"/>
+<path d="M766,150L766,670" fill="none" stroke="#2F7F74" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8"/>
+<ellipse cx="270.17" cy="539.21" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="288.36" cy="507.54" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="319.57" cy="527.5" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="341.81" cy="489.11" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="356.02" cy="498.69" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="379.75" cy="460.67" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="408.6" cy="435.38" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="427.69" cy="446.93" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="457.82" cy="365.02" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="476.38" cy="414.08" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="509.7" cy="310.53" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="519.96" cy="353.13" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="540.08" cy="340.4" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="575.08" cy="325.68" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="586.27" cy="387.04" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="612.53" cy="356.16" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="638.49" cy="308.73" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="655.03" cy="309.52" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="686.43" cy="332.04" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="707.47" cy="283.07" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="727.82" cy="310.79" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="755.07" cy="221.67" rx="11" ry="11" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="769.55" cy="319.13" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="803.8" cy="291.12" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="823.91" cy="290.62" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="835.54" cy="170.8" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="863.77" cy="257.37" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="887.83" cy="274.66" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="902.4" cy="281.62" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="934.89" cy="299.7" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="963.16" cy="263.37" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="980.81" cy="187.3" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="1003.31" cy="303.02" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="1032.72" cy="213.37" rx="11" ry="11" fill="url(#g0)"/>
+<path d="M190,516.58L1090,176.45" fill="none" stroke="#2B1E16" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M766,285.71L1090,230.07" fill="none" stroke="#D9694A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
+<text x="928" y="104" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">kept players only:</text>
+<text x="928" y="140" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">range restriction</text>
+</svg>

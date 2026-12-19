@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0"><stop offset="0" stop-color="#2B1E16" stop-opacity="0.3"/><stop offset="1" stop-color="#2B1E16" stop-opacity="0"/></radialGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#494C53"/><stop offset="1" stop-color="#2C3036"/></linearGradient>
+<clipPath id="c1"><rect x="-43" y="-60" width="86" height="120" rx="8"/></clipPath>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3D47A"/><stop offset="1" stop-color="#DABA60"/></linearGradient>
+<radialGradient id="g3"><stop offset="0" stop-color="#2B1E16" stop-opacity="0.25"/><stop offset="1" stop-color="#2B1E16" stop-opacity="0"/></radialGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F0F0F0"/></linearGradient>
+<linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5D989"/><stop offset="1" stop-color="#DABA60"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="94" y="98" width="480" height="470" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="90" y="90" width="480" height="470" rx="18" fill="#FFFFFF"/>
+<path d="M90,108a18,18 0 0 1 18,-18h444a18,18 0 0 1 18,18v-4v0h-480Z" fill="#D9694A"/>
+<rect x="90" y="90" width="480" height="470" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="634" y="98" width="480" height="470" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="630" y="90" width="480" height="470" rx="18" fill="#FFFFFF"/>
+<path d="M630,108a18,18 0 0 1 18,-18h444a18,18 0 0 1 18,18v-4v0h-480Z" fill="#2F7F74"/>
+<rect x="630" y="90" width="480" height="470" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<g transform="translate(290,340) rotate(-6) scale(1,1)" >
+<rect x="-113" y="-79.8" width="230" height="165.6" rx="18.4" fill="#C2BAB0" opacity="0.5"/>
+<rect x="-115" y="-82.8" width="230" height="165.6" rx="18.4" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="4.6" opacity="1"/>
+<rect x="-92" y="-56.3" width="115" height="16.56" rx="8.28" fill="#B6AEA8" opacity="1"/>
+<rect x="-92" y="-3.31" width="69" height="56.3" rx="2" fill="#E1876E" opacity="1"/>
+<rect x="4.6" y="-3.31" width="82.8" height="11.59" rx="4.97" fill="#CEC9C5" opacity="1"/>
+<rect x="4.6" y="19.87" width="64.4" height="11.59" rx="4.97" fill="#CEC9C5" opacity="1"/>
+<rect x="4.6" y="43.06" width="82.8" height="11.59" rx="4.97" fill="#CEC9C5" opacity="1"/>
+</g>
+<g transform="translate(450,300) rotate(14) scale(1,1)" >
+<ellipse cx="8" cy="110" rx="60.5" ry="12" fill="url(#g0)"/>
+<rect x="-55" y="-100" width="110" height="200" rx="14.3" fill="url(#g1)"/>
+<g clip-path="url(#c1)">
+<rect x="-43" y="-60" width="86" height="120" rx="0" fill="#6F675D"/>
+<g transform="translate(0,0) rotate(0) scale(1,1)" >
+<rect x="-34.55" y="-23.32" width="73.1" height="52.63" rx="5.85" fill="#C2BAB0" opacity="0.5"/>
+<rect x="-36.55" y="-26.32" width="73.1" height="52.63" rx="5.85" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="1.46" opacity="1"/>
+<rect x="-29.24" y="-17.89" width="36.55" height="5.26" rx="2.63" fill="#B6AEA8" opacity="1"/>
+<rect x="-29.24" y="-1.05" width="21.93" height="17.89" rx="2" fill="#E1876E" opacity="1"/>
+<rect x="1.46" y="-1.05" width="26.32" height="3.68" rx="1.58" fill="#CEC9C5" opacity="1"/>
+<rect x="1.46" y="6.32" width="20.47" height="3.68" rx="1.58" fill="#CEC9C5" opacity="1"/>
+<rect x="1.46" y="13.68" width="26.32" height="3.68" rx="1.58" fill="#CEC9C5" opacity="1"/>
+</g>
+</g>
+<rect x="-28" y="-84" width="56" height="8" rx="4" fill="#555B63"/>
+</g>
+<path d="M170,170L220,255L120,255Z" fill="url(#g2)" stroke="#9D8746" stroke-width="5" stroke-linejoin="round"/>
+<rect x="166" y="192" width="8" height="36" rx="3" fill="#2B1E16"/>
+<ellipse cx="170" cy="242" rx="5" ry="5" fill="#2B1E16"/>
+<ellipse cx="870" cy="470" rx="180" ry="10" fill="url(#g3)"/>
+<path d="M870,456Q795,440 720,452L730,250Q795,236 870,252Z" fill="url(#g4)" stroke="#D8CFC4" stroke-width="2"/>
+<path d="M870,456Q945,440 1020,452L1010,250Q945,236 870,252Z" fill="url(#g4)" stroke="#D8CFC4" stroke-width="2"/>
+<g transform="translate(792,330) rotate(-3) scale(1,1)" >
+<rect x="-58" y="-40.2" width="120" height="86.4" rx="9.6" fill="#C2BAB0" opacity="0.5"/>
+<rect x="-60" y="-43.2" width="120" height="86.4" rx="9.6" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="2.4" opacity="1"/>
+<rect x="-48" y="-29.38" width="60" height="8.64" rx="4.32" fill="#B6AEA8" opacity="1"/>
+<rect x="-48" y="-1.73" width="36" height="29.38" rx="2" fill="#E1876E" opacity="1"/>
+<rect x="2.4" y="-1.73" width="43.2" height="6.05" rx="2.59" fill="#CEC9C5" opacity="1"/>
+<rect x="2.4" y="10.37" width="33.6" height="6.05" rx="2.59" fill="#CEC9C5" opacity="1"/>
+<rect x="2.4" y="22.46" width="43.2" height="6.05" rx="2.59" fill="#CEC9C5" opacity="1"/>
+</g>
+<g transform="translate(948,330) rotate(3) scale(1,1)" >
+<rect x="-58" y="-40.2" width="120" height="86.4" rx="9.6" fill="#C2BAB0" opacity="0.5"/>
+<rect x="-60" y="-43.2" width="120" height="86.4" rx="9.6" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="2.4" opacity="1"/>
+<rect x="-48" y="-29.38" width="60" height="8.64" rx="4.32" fill="#B6AEA8" opacity="1"/>
+<path d="M-48,27.65L-28.8,-5.18L-9.6,27.65Z" fill="#729EC4" opacity="1"/>
+<rect x="2.4" y="-1.73" width="43.2" height="6.05" rx="2.59" fill="#CEC9C5" opacity="1"/>
+<rect x="2.4" y="10.37" width="33.6" height="6.05" rx="2.59" fill="#CEC9C5" opacity="1"/>
+<rect x="2.4" y="22.46" width="43.2" height="6.05" rx="2.59" fill="#CEC9C5" opacity="1"/>
+</g>
+<g transform="translate(930,420) rotate(-20) scale(1,1)" >
+<rect x="-33.71" y="-4.04" width="55.28" height="8.09" rx="1.69" fill="url(#g5)"/>
+<path d="M21.57,-4.04 33.71,0 21.57,4.04Z" fill="#D5B38F"/>
+<path d="M30.34,-1.21 33.71,0 30.34,1.21Z" fill="#2B1E16"/>
+<rect x="-42.13" y="-4.04" width="11.24" height="8.09" rx="2.25" fill="#E38C9A"/>
+</g>
+<text x="330" y="618" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">exposed item:</text>
+<text x="330" y="664" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">a threat</text>
+<text x="870" y="618" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">released item:</text>
+<text x="870" y="664" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">a learning resource</text>
+</svg>

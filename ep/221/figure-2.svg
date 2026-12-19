@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2E4C1"/><stop offset="1" stop-color="#DED0AD"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#775039"/><stop offset="1" stop-color="#623C25"/></linearGradient>
+<pattern id="g2" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#FFF9D8"/><rect width="6" height="14" fill="#DCC946"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="280" y="110" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">if weather did</text>
+<text x="280" y="152" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">not matter</text>
+<rect x="158" y="472.3" width="104" height="167.7" rx="0" fill="url(#g0)"/>
+<path d="M158,472.3L262,472.3" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="158" y="330.4" width="104" height="141.9" rx="0" fill="url(#g1)"/>
+<path d="M158,330.4L262,330.4" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="158" y="210" width="104" height="120.4" rx="0" fill="url(#g2)"/>
+<path d="M158,210L262,210" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="210" y="686" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">sunny</text>
+<rect x="298" y="472.3" width="104" height="167.7" rx="0" fill="url(#g0)"/>
+<path d="M298,472.3L402,472.3" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="298" y="330.4" width="104" height="141.9" rx="0" fill="url(#g1)"/>
+<path d="M298,330.4L402,330.4" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="298" y="210" width="104" height="120.4" rx="0" fill="url(#g2)"/>
+<path d="M298,210L402,210" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="350" y="686" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">rainy</text>
+<text x="660" y="110" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">what was sold</text>
+<rect x="538" y="489.5" width="104" height="150.5" rx="0" fill="url(#g0)"/>
+<path d="M538,489.5L642,489.5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="538" y="382" width="104" height="107.5" rx="0" fill="url(#g1)"/>
+<path d="M538,382L642,382" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="538" y="210" width="104" height="172" rx="0" fill="url(#g2)"/>
+<path d="M538,210L642,210" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590" y="686" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">sunny</text>
+<rect x="678" y="446.5" width="104" height="193.5" rx="0" fill="url(#g0)"/>
+<path d="M678,446.5L782,446.5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="678" y="253" width="104" height="193.5" rx="0" fill="url(#g1)"/>
+<path d="M678,253L782,253" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="678" y="210" width="104" height="43" rx="0" fill="url(#g2)"/>
+<path d="M678,210L782,210" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="730" y="686" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">rainy</text>
+<path d="M470,100L470,700" fill="none" stroke="#D8CFC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="860" y="272" width="44" height="44" rx="6" fill="url(#g2)"/>
+<text x="920" y="304" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start">lemon sorbet</text>
+<rect x="860" y="342" width="44" height="44" rx="6" fill="url(#g1)"/>
+<text x="920" y="374" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start">chocolate</text>
+<rect x="860" y="412" width="44" height="44" rx="6" fill="url(#g0)"/>
+<text x="920" y="444" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start">vanilla</text>
+</svg>

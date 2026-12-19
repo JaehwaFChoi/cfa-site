@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="324" y="103" width="560" height="110" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="320" y="95" width="560" height="110" rx="18" fill="#FFFFFF"/>
+<path d="M320,113a18,18 0 0 1 18,-18h524a18,18 0 0 1 18,18v-4v0h-560Z" fill="#2F7F74"/>
+<rect x="320" y="95" width="560" height="110" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="600" y="164" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">the earth turns toward the light</text>
+<rect x="104" y="473" width="400" height="110" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="100" y="465" width="400" height="110" rx="18" fill="#FFFFFF"/>
+<path d="M100,483a18,18 0 0 1 18,-18h364a18,18 0 0 1 18,18v-4v0h-400Z" fill="#D9694A"/>
+<rect x="100" y="465" width="400" height="110" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="300" y="534" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">the rooster crows</text>
+<rect x="704" y="473" width="400" height="110" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="700" y="465" width="400" height="110" rx="18" fill="#FFFFFF"/>
+<path d="M700,483a18,18 0 0 1 18,-18h364a18,18 0 0 1 18,18v-4v0h-400Z" fill="#D9694A"/>
+<rect x="700" y="465" width="400" height="110" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="900" y="534" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">the sun rises</text>
+<path d="M500,213L347.99,441.02" fill="none" stroke="#2B1E16" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M340,453L342.3,427.49L362.67,441.07Z" fill="#2B1E16"/>
+<path d="M700,213L852.01,441.02" fill="none" stroke="#2B1E16" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M860,453L837.33,441.07L857.7,427.49Z" fill="#2B1E16"/>
+<path d="M510,520L690,520" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 10"/>
+<text x="600" y="650" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">correlated, not causal</text>
+</svg>

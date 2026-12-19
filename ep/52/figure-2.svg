@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<clipPath id="c1"><rect x="90" y="130" width="440" height="460"/></clipPath>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#8D8178"/><stop offset="1" stop-color="#534438"/></radialGradient>
+<clipPath id="c2"><rect x="670" y="130" width="440" height="460"/></clipPath>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M90,590L530,590" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90,130L90,590" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g clip-path="url(#c1)">
+<path d="M102,553.67L518,195.08" fill="none" stroke="#2F7F74" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<ellipse cx="130" cy="502.29" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="170" cy="511.44" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="210" cy="486.56" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="250" cy="376.01" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="290" cy="399.54" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="330" cy="422.51" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="370" cy="302.01" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="410" cy="273.69" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="450" cy="276.01" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="490" cy="193.65" rx="10" ry="10" fill="url(#g0)"/>
+<path d="M670,590L1110,590" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M670,130L670,590" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g clip-path="url(#c2)">
+<path d="M702.0 520.9 L704.0 516.7 L706.0 512.1 L708.0 507.2 L710.0 502.3 L712.0 497.7 L714.0 493.4 L716.0 489.8 L718.0 486.7 L720.0 484.4 L722.0 482.7 L724.0 481.8 L726.0 481.6 L728.0 482.0 L730.0 483.0 L732.0 484.6 L734.0 486.7 L736.0 489.2 L738.0 492.0 L740.0 495.1 L742.0 498.3 L744.0 501.7 L746.0 505.0 L748.0 508.3 L750.0 511.4 L752.0 514.4 L754.0 517.0 L756.0 519.4 L758.0 521.3 L760.0 522.9 L762.0 524.0 L764.0 524.6 L766.0 524.7 L768.0 524.2 L770.0 523.3 L772.0 521.8 L774.0 519.8 L776.0 517.2 L778.0 514.2 L780.0 510.6 L782.0 506.6 L784.0 502.2 L786.0 497.3 L788.0 492.1 L790.0 486.6 L792.0 480.7 L794.0 474.7 L796.0 468.4 L798.0 462.0 L800.0 455.5 L802.0 449.0 L804.0 442.4 L806.0 435.9 L808.0 429.5 L810.0 423.2 L812.0 417.1 L814.0 411.2 L816.0 405.6 L818.0 400.3 L820.0 395.3 L822.0 390.6 L824.0 386.3 L826.0 382.5 L828.0 379.0 L830.0 376.0 L832.0 373.5 L834.0 371.4 L836.0 369.7 L838.0 368.6 L840.0 367.8 L842.0 367.6 L844.0 367.8 L846.0 368.4 L848.0 369.4 L850.0 370.8 L852.0 372.6 L854.0 374.7 L856.0 377.1 L858.0 379.8 L860.0 382.7 L862.0 385.8 L864.0 389.1 L866.0 392.5 L868.0 396.0 L870.0 399.5 L872.0 403.1 L874.0 406.6 L876.0 410.0 L878.0 413.3 L880.0 416.5 L882.0 419.4 L884.0 422.1 L886.0 424.5 L888.0 426.6 L890.0 428.4 L892.0 429.8 L894.0 430.8 L896.0 431.4 L898.0 431.6 L900.0 431.3 L902.0 430.5 L904.0 429.2 L906.0 427.5 L908.0 425.2 L910.0 422.5 L912.0 419.3 L914.0 415.6 L916.0 411.5 L918.0 406.9 L920.0 402.0 L922.0 396.6 L924.0 390.8 L926.0 384.8 L928.0 378.4 L930.0 371.8 L932.0 365.0 L934.0 358.0 L936.0 350.9 L938.0 343.7 L940.0 336.5 L942.0 329.3 L944.0 322.3 L946.0 315.3 L948.0 308.5 L950.0 302.0 L952.0 295.8 L954.0 289.9 L956.0 284.4 L958.0 279.3 L960.0 274.7 L962.0 270.6 L964.0 267.0 L966.0 264.0 L968.0 261.6 L970.0 259.8 L972.0 258.6 L974.0 258.0 L976.0 258.0 L978.0 258.7 L980.0 259.9 L982.0 261.7 L984.0 264.0 L986.0 266.8 L988.0 270.1 L990.0 273.7 L992.0 277.6 L994.0 281.7 L996.0 286.0 L998.0 290.3 L1000.0 294.6 L1002.0 298.7 L1004.0 302.5 L1006.0 306.0 L1008.0 308.9 L1010.0 311.2 L1012.0 312.8 L1014.0 313.5 L1016.0 313.3 L1018.0 311.9 L1020.0 309.4 L1022.0 305.5 L1024.0 300.3 L1026.0 293.7 L1028.0 285.6 L1030.0 276.0 L1032.0 264.9 L1034.0 252.5 L1036.0 238.6 L1038.0 223.5 L1040.0 207.4 L1042.0 190.5 L1044.0 173.0 L1046.0 155.3 L1048.0 138.0 L1050.0 121.4 L1052.0 106.2 L1054.0 93.2 L1056.0 83.1 L1058.0 76.9 L1060.0 75.7 L1062.0 80.7 L1064.0 93.4 L1066.0 115.2 L1068.0 148.0 L1070.0 193.6 L1072.0 254.3 L1074.0 332.4 L1076.0 430.6 L1078.0 551.7 L1080.0 699.0 L1082.0 876.0 L1084.0 990.0 L1086.0 990.0 L1088.0 990.0 L1090.0 990.0 L1092.0 990.0 L1094.0 990.0 L1096.0 990.0 L1098.0 990.0" fill="none" stroke="#D9694A" stroke-width="6" stroke-linejoin="round" stroke-dasharray="14 8"/>
+</g>
+<ellipse cx="710" cy="502.29" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="750" cy="511.44" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="790" cy="486.56" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="830" cy="376.01" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="870" cy="399.54" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="910" cy="422.51" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="950" cy="302.01" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="990" cy="273.69" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="1030" cy="276.01" rx="10" ry="10" fill="url(#g0)"/>
+<ellipse cx="1070" cy="193.65" rx="10" ry="10" fill="url(#g0)"/>
+<text x="310" y="660" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">2 coefficients</text>
+<text x="890" y="660" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">10 coefficients,</text>
+<text x="836.98" y="708" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">R</text>
+<text x="866.48" y="708" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">² = 1</text>
+</svg>

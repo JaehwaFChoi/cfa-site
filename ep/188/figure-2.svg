@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M190,124V630H816" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="500" y="709.6" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">first test</text>
+<text x="190" y="108" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="start">second test</text>
+<path d="M239.6,606.01L779,128.66" fill="none" stroke="#D9694A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 10"/>
+<ellipse cx="494.95" cy="338.87" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="691.6" cy="196.56" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="387.89" cy="514.88" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="764.41" cy="171.48" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="452.89" cy="383.81" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="552.81" cy="360.41" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="554.42" cy="337.55" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="442.56" cy="397.1" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="516.48" cy="369.7" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="580.53" cy="273.07" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="558.88" cy="339.57" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="348.28" cy="521.42" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="547.39" cy="304.06" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="387.68" cy="465.51" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="367.51" cy="495.27" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="522.89" cy="354.85" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="629.79" cy="249.99" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="448.05" cy="420.84" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="542.27" cy="356.91" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="512.9" cy="380.53" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="474.05" cy="407.37" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="564.62" cy="322.9" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="597.91" cy="275.08" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="401.67" cy="436.09" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="582.13" cy="256.66" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="586.37" cy="337.09" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="409.63" cy="500.03" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="575.51" cy="307" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="479.95" cy="388.69" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="527.49" cy="358.05" rx="11" ry="11" fill="url(#g0)"/>
+<ellipse cx="745.8" cy="165.58" rx="6" ry="6" fill="#5C4B3E"/>
+<path d="M745.8,165.58L850,300" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="866" y="290" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="start" font-weight="bold">coefficient</text>
+<text x="866" y="336" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="start" font-weight="bold">of stability</text>
+</svg>
