@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#448C82"/><stop offset="1" stop-color="#2B756B"/></linearGradient>
+<pattern id="g1" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1C6BA"/><rect width="6" height="14" fill="#D9694A"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M120,200L1080,200" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="185" y="200" width="190" height="354" rx="0" fill="url(#g0)"/>
+<text x="280" y="610" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">with water: −3</text>
+<rect x="825" y="200" width="190" height="118" rx="0" fill="url(#g1)"/>
+<text x="920" y="374" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">with milk: −1</text>
+<path d="M375,554L700,554" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8"/>
+<path d="M700,318L825,318" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8"/>
+<path d="M702 318 q18 0 18 18 L720 418.0 q0 18 18 18 q-18 0 -18 18 L720 536 q0 18 -18 18" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="690" y="412" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="end" font-weight="bold">milk weakens</text>
+<text x="690" y="456" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="end" font-weight="bold">the effect by 2</text>
+</svg>

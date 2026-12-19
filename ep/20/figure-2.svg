@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#448C82"/><stop offset="1" stop-color="#2B756B"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="420" y="110" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">covariance, about</text>
+<text x="934.67" y="110" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">r</text>
+<text x="953.9" y="110" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">, about</text>
+<path d="M60,135L1140,135" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="227" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start">Celsius, dollars</text>
+<rect x="420" y="189" width="224.89" height="52" rx="6" fill="url(#g0)"/>
+<text x="658.89" y="227" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">405</text>
+<text x="1000" y="227" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">0.97</text>
+<path d="M60,315L1140,315" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="397" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start">Fahrenheit, dollars</text>
+<rect x="420" y="359" width="404.8" height="52" rx="6" fill="url(#g0)"/>
+<text x="838.8" y="397" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">729</text>
+<text x="1000" y="397" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">0.97</text>
+<path d="M60,485L1140,485" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="567" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start">Celsius, cents</text>
+<rect x="420" y="529" width="480" height="52" rx="6" fill="url(#g0)"/>
+<path d="M740 521 l18 0 l-10 68 l-18 0 Z" fill="#FFFFFF"/>
+<path d="M740 521 l-10 68 M758 521 l-10 68" fill="none" stroke="#2B1E16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="440" y="629" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">40,500</text>
+<text x="1000" y="567" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">0.97</text>
+<path d="M925,135L925,690" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

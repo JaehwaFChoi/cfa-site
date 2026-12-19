@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#488E85"/><stop offset="1" stop-color="#2B756B"/></linearGradient>
+<pattern id="g1" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1C6BA"/><rect width="6" height="14" fill="#D9694A"/></pattern>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DAE8E6"/><stop offset="1" stop-color="#C8D7D5"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="330" y="120" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#5C4B3E" text-anchor="start" font-weight="bold">points per hour</text>
+<rect x="330" y="156" width="640" height="68" rx="6" fill="url(#g0)"/>
+<text x="306" y="202" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="end" font-weight="bold">study 2.0</text>
+<rect x="330" y="256" width="480" height="68" rx="6" fill="url(#g1)"/>
+<text x="306" y="302" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="end" font-weight="bold">sleep 1.5</text>
+<path d="M330,140L330,340" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80,378L1120,378" fill="none" stroke="#D8CFC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<text x="330" y="440" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#5C4B3E" text-anchor="start" font-weight="bold">beta weights</text>
+<rect x="330" y="476" width="640" height="68" rx="6" fill="url(#g0)"/>
+<text x="306" y="522" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="end" font-weight="bold">study 0.60</text>
+<rect x="330" y="576" width="160" height="68" rx="6" fill="url(#g1)"/>
+<text x="306" y="622" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="end" font-weight="bold">sleep 0.15</text>
+<path d="M330,460L330,660" fill="none" stroke="#9C8C7E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="668.3" y="679.5" width="327.39" height="51" rx="25.5" fill="#2B1E16" opacity=".08"/>
+<rect x="666.3" y="674.5" width="327.39" height="51" rx="25.5" fill="url(#g2)"/>
+<text x="830" y="712.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">now on one scale</text>
+</svg>

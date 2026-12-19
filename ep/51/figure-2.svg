@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<clipPath id="c1"><circle cx="880" cy="450" r="122"/></clipPath>
+<clipPath id="c2"><circle cx="810" cy="542" r="122"/></clipPath>
+<pattern id="hC1" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F6DAD2"/><rect width="5.9" height="14" fill="#D9694A" opacity="0.75"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<ellipse cx="173.14" cy="538.83" rx="122" ry="122" fill="#F9E7DE" opacity="0.75"/>
+<ellipse cx="446.23" cy="552.39" rx="122" ry="122" fill="#F9E7DE" opacity="0.75"/>
+<ellipse cx="300" cy="450" rx="122" ry="122" fill="#D1E3E0" opacity="0.6"/>
+<ellipse cx="173.14" cy="538.83" rx="122" ry="122" fill="none" stroke="#DB7A45" stroke-width="3"/>
+<ellipse cx="446.23" cy="552.39" rx="122" ry="122" fill="none" stroke="#DB7A45" stroke-width="3"/>
+<ellipse cx="300" cy="450" rx="122" ry="122" fill="none" stroke="#2F7F74" stroke-width="4"/>
+<text x="221.35" y="506.41" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">0.25</text>
+<text x="390.67" y="513.2" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">0.16</text>
+<text x="300" y="372" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold" font-style="italic">Y</text>
+<text x="113.05" y="630.83" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">X₁</text>
+<text x="465.61" y="644.39" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">X₂</text>
+<text x="300" y="128" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">uncorrelated</text>
+<text x="217.82" y="182" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2F7F74" text-anchor="start" font-weight="bold" font-style="italic">R</text>
+<text x="248.76" y="182" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2F7F74" text-anchor="start" font-weight="bold">² = 0.41</text>
+<ellipse cx="810" cy="542" rx="122" ry="122" fill="#F9E7DE" opacity="0.75"/>
+<ellipse cx="950" cy="542" rx="122" ry="122" fill="#F9E7DE" opacity="0.75"/>
+<ellipse cx="880" cy="450" rx="122" ry="122" fill="#D1E3E0" opacity="0.6"/>
+<g clip-path="url(#c1)"><g clip-path="url(#c2)">
+<ellipse cx="950" cy="542" rx="122" ry="122" fill="url(#hC1)"/>
+</g></g>
+<ellipse cx="810" cy="542" rx="122" ry="122" fill="none" stroke="#DB7A45" stroke-width="3"/>
+<ellipse cx="950" cy="542" rx="122" ry="122" fill="none" stroke="#DB7A45" stroke-width="3"/>
+<ellipse cx="880" cy="450" rx="122" ry="122" fill="none" stroke="#2F7F74" stroke-width="4"/>
+<text x="880" y="372" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold" font-style="italic">Y</text>
+<text x="739.91" y="634" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">X₁</text>
+<text x="979.38" y="634" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">X₂</text>
+<text x="880" y="128" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">correlated</text>
+<text x="797.82" y="182" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2F7F74" text-anchor="start" font-weight="bold" font-style="italic">R</text>
+<text x="828.76" y="182" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2F7F74" text-anchor="start" font-weight="bold">² = 0.28</text>
+<path d="M590,110L590,720" fill="none" stroke="#D8CFC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

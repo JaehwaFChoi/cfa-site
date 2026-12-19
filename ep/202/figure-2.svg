@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M130,250L1070,250" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130,250L130,262" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="224" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">0</text>
+<path d="M338.89,250L338.89,262" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="338.89" y="224" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">10</text>
+<path d="M547.78,250L547.78,262" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="547.78" y="224" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">20</text>
+<path d="M756.67,250L756.67,262" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="756.67" y="224" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">30</text>
+<path d="M965.56,250L965.56,262" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="965.56" y="224" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">40</text>
+<path d="M160,560L1040,560" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M422.44,250L200,560" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M443.33,250L400,560" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M464.22,250L600,560" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M485.11,250L800,560" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M986.44,250L1000,560" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="422.44" cy="250" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="200" cy="560" rx="14" ry="14" fill="url(#g0)"/>
+<text x="200" y="612" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">1</text>
+<ellipse cx="443.33" cy="250" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="400" cy="560" rx="14" ry="14" fill="url(#g0)"/>
+<text x="400" y="612" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">2</text>
+<ellipse cx="464.22" cy="250" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="600" cy="560" rx="14" ry="14" fill="url(#g0)"/>
+<text x="600" y="612" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">3</text>
+<ellipse cx="485.11" cy="250" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="800" cy="560" rx="14" ry="14" fill="url(#g0)"/>
+<text x="800" y="612" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">4</text>
+<rect x="975.64" y="239.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<rect x="987.4" y="547.4" width="25.2" height="25.2" rx="3" fill="url(#g1)"/>
+<text x="1000" y="612" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">5</text>
+<text x="958.44" y="336" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#D9694A" text-anchor="end" font-weight="bold">a far outlier</text>
+<text x="1000" y="662" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#D9694A" text-anchor="middle" font-weight="bold">simply last</text>
+</svg>

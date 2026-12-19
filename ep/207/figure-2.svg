@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="64" y="158" width="1080" height="500" rx="16" fill="#2B1E16" opacity=".08"/>
+<rect x="60" y="150" width="1080" height="500" rx="16" fill="#FFFFFF"/>
+<path d="M60,250V166a16,16 0 0 1 16,-16H1124a16,16 0 0 1 16,16V250Z" fill="#F6EFE2"/>
+<rect x="63" y="453" width="299" height="94" rx="8" fill="#F6D9CF"/>
+<rect x="368" y="453" width="292" height="94" rx="8" fill="#F6D9CF"/>
+<rect x="666" y="453" width="216" height="94" rx="8" fill="#F6D9CF"/>
+<rect x="888" y="453" width="249" height="94" rx="8" fill="#F6D9CF"/>
+<path d="M60,250h1080" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60,350h1080" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60,450h1080" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60,550h1080" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M365,150v500" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M663,150v500" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M885,150v500" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="150" width="1080" height="500" rx="16" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="212.5" y="211.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">Data type</text>
+<text x="514" y="211.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">Shape</text>
+<text x="774" y="211.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">Key by hand</text>
+<text x="1012.5" y="211.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">Key by engine</text>
+<text x="212.5" y="311.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">numbers</text>
+<text x="514" y="311.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">roughly symmetric</text>
+<text x="774" y="311.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">A</text>
+<text x="1012.5" y="311.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">A</text>
+<text x="212.5" y="411.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">numbers</text>
+<text x="514" y="411.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">strongly skewed</text>
+<text x="774" y="411.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">B</text>
+<text x="1012.5" y="411.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">B</text>
+<text x="212.5" y="511.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">numbers</text>
+<text x="514" y="511.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">one extreme value</text>
+<text x="774" y="511.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">B</text>
+<text x="1012.5" y="511.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">A</text>
+<text x="212.5" y="611.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">named categories</text>
+<text x="514" y="611.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">(none)</text>
+<text x="774" y="611.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">C</text>
+<text x="1012.5" y="611.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">C</text>
+<rect x="54" y="446" width="1092" height="108" rx="12" fill="none" stroke="#D9694A" stroke-width="7"/>
+</svg>

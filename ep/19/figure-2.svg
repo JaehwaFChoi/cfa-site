@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A6BCCE"/><stop offset="1" stop-color="#8CA3B5"/></linearGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E9BE9E"/><stop offset="1" stop-color="#CC9D79"/></radialGradient>
+<radialGradient id="g2" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#A57B61"/><stop offset="1" stop-color="#815134"/></radialGradient>
+<radialGradient id="g3" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#D1A17E"/><stop offset="1" stop-color="#B17C55"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="234" y="88" width="740" height="320" rx="16" fill="#2B1E16" opacity=".08"/>
+<rect x="230" y="80" width="740" height="320" rx="16" fill="#FFFFFF"/>
+<path d="M230,160V96a16,16 0 0 1 16,-16H954a16,16 0 0 1 16,16V160Z" fill="#F6EFE2"/>
+<rect x="753" y="163" width="214" height="74" rx="8" fill="#DCEBE7"/>
+<rect x="753" y="243" width="214" height="74" rx="8" fill="#DCEBE7"/>
+<rect x="753" y="323" width="214" height="74" rx="8" fill="#DCEBE7"/>
+<path d="M230,160h740" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230,240h740" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230,320h740" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M490,80v320" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M750,80v320" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="230" y="80" width="740" height="320" rx="16" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="360" y="132.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">z on quiz 1</text>
+<text x="620" y="132.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">z on quiz 2</text>
+<text x="860" y="132.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">product</text>
+<text x="360" y="212.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">−1</text>
+<text x="620" y="212.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">−1</text>
+<text x="860" y="212.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">1</text>
+<text x="360" y="292.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">0</text>
+<text x="620" y="292.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">1</text>
+<text x="860" y="292.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">0</text>
+<text x="360" y="372.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">1</text>
+<text x="620" y="372.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">0</text>
+<text x="860" y="372.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">0</text>
+<ellipse cx="174" cy="218" rx="26" ry="26" fill="url(#g0)"/>
+<ellipse cx="174" cy="186" rx="20" ry="20" fill="url(#g1)"/>
+<ellipse cx="174" cy="298" rx="26" ry="26" fill="url(#g0)"/>
+<ellipse cx="174" cy="266" rx="20" ry="20" fill="url(#g2)"/>
+<ellipse cx="174" cy="378" rx="26" ry="26" fill="url(#g0)"/>
+<ellipse cx="174" cy="346" rx="20" ry="20" fill="url(#g3)"/>
+<text x="383.87" y="525" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="start">sum 1, divided by</text>
+<text x="674.02" y="525" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="start" font-style="italic">n</text>
+<text x="704.04" y="525" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="start">− 1 = 2</text>
+<text x="477.41" y="660" font-family="Arial, Helvetica, sans-serif" font-size="84" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">r</text>
+<text x="533.43" y="660" font-family="Arial, Helvetica, sans-serif" font-size="84" fill="#2B1E16" text-anchor="start" font-weight="bold">= 0.5</text>
+</svg>

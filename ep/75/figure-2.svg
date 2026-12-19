@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#599990"/><stop offset="1" stop-color="#2D796E"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#538982"/><stop offset="1" stop-color="#26675E"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A39E99"/><stop offset="1" stop-color="#7E7973"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E1876E"/><stop offset="1" stop-color="#C35E43"/></linearGradient>
+<radialGradient id="g4"><stop offset="0" stop-color="#2B1E16" stop-opacity="0.22"/><stop offset="1" stop-color="#2B1E16" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="195.14" y="457.5" width="124" height="82.5" rx="8" fill="url(#g0)"/>
+<text x="257.14" y="439.5" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">0.1</text>
+<rect x="423.71" y="210" width="124" height="330" rx="8" fill="url(#g1)"/>
+<text x="485.71" y="192" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">0.4</text>
+<rect x="652.29" y="292.5" width="124" height="247.5" rx="8" fill="url(#g0)"/>
+<text x="714.29" y="274.5" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">0.3</text>
+<rect x="880.86" y="375" width="124" height="165" rx="8" fill="url(#g0)"/>
+<text x="942.86" y="357" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">0.2</text>
+<text x="485.71" y="140" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">MAP = 0</text>
+<rect x="120" y="540" width="960" height="16" rx="6" fill="url(#g2)"/>
+<text x="257.14" y="602" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">−1</text>
+<text x="485.71" y="602" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">0</text>
+<text x="714.29" y="602" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">1</text>
+<text x="942.86" y="602" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">2</text>
+<path d="M622.86,558L666.86,636L578.86,636Z" fill="url(#g3)"/>
+<ellipse cx="622.86" cy="640" rx="70" ry="8" fill="url(#g4)"/>
+<text x="622.86" y="690" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">EAP = 0.6</text>
+</svg>

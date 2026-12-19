@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="80" y="340" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#2B1E16" text-anchor="start" font-weight="bold">IMIC =</text>
+<rect x="246.72" y="290" width="454.06" height="72" rx="14" fill="#D1E3E0"/>
+<text x="473.75" y="340" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">between-model variance</text>
+<text x="730.78" y="340" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#2B1E16" text-anchor="start" font-weight="bold">÷</text>
+<text x="80" y="484" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#5C4B3E" text-anchor="start">(</text>
+<rect x="106.66" y="430" width="454.06" height="72" rx="14" fill="#D1E3E0"/>
+<text x="333.69" y="480" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">between-model variance</text>
+<text x="582.72" y="480" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#2B1E16" text-anchor="start" font-weight="bold">+</text>
+<rect x="632.75" y="430" width="414.0" height="72" rx="14" fill="#FFFFFF" stroke="#D9694A" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="839.76" y="480" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">within-model variance</text>
+<text x="1054.77" y="484" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#5C4B3E" text-anchor="start">)</text>
+</svg>

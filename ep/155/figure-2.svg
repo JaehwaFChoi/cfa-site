@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="60" y="60" width="1080" height="520" rx="14" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<rect x="420" y="60" width="370" height="130" rx="0" fill="#DAE8E6"/>
+<rect x="790" y="60" width="350" height="130" rx="0" fill="#F8E4DE"/>
+<rect x="418.5" y="60" width="3" height="520" rx="0" fill="#D8CFC4"/>
+<rect x="788.5" y="60" width="3" height="520" rx="0" fill="#D8CFC4"/>
+<rect x="60" y="188.5" width="1080" height="3" rx="0" fill="#D8CFC4"/>
+<rect x="60" y="318.5" width="1080" height="3" rx="0" fill="#D8CFC4"/>
+<rect x="60" y="448.5" width="1080" height="3" rx="0" fill="#D8CFC4"/>
+<text x="605" y="116" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">population:</text>
+<text x="605" y="160" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">Greek letters</text>
+<text x="965" y="116" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">sample:</text>
+<text x="965" y="160" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">Latin letters</text>
+<text x="90" y="267" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start">mean</text>
+<text x="605" y="273" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="middle" font-style="italic">μ</text>
+<text x="965" y="273" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="middle" font-style="italic">x</text>
+<rect x="953" y="221" width="30" height="4.5" rx="2" fill="#2B1E16"/>
+<text x="90" y="379" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start">standard</text>
+<text x="90" y="421" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start">deviation</text>
+<text x="605" y="403" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="middle" font-style="italic">σ</text>
+<text x="965" y="403" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="middle" font-style="italic">s</text>
+<text x="90" y="527" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start">correlation</text>
+<text x="605" y="533" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="middle" font-style="italic">ρ</text>
+<text x="965" y="533" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="middle" font-style="italic">r</text>
+<path d="M1010,660L580.8,660" fill="none" stroke="#5C4B3E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,660L592.5,642.32L592.5,677.68Z" fill="#5C4B3E"/>
+<text x="785" y="726" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">estimates</text>
+</svg>

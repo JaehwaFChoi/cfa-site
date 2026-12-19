@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E6F2F0"/><stop offset="1" stop-color="#C6D5D3"/></radialGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE6DE"/><stop offset="1" stop-color="#ECD5CD"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="74" y="218" width="470" height="420" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="70" y="210" width="470" height="420" rx="18" fill="#FFFFFF"/>
+<path d="M70,228a18,18 0 0 1 18,-18h434a18,18 0 0 1 18,18v-4v0h-470Z" fill="#2F7F74"/>
+<rect x="70" y="210" width="470" height="420" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="305" y="280" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">the study</text>
+<ellipse cx="305" cy="378" rx="52" ry="52" fill="url(#g0)"/>
+<ellipse cx="305" cy="378" rx="52" ry="52" fill="none" stroke="#2F7F74" stroke-width="10"/>
+<path d="M343,416L383,456" fill="none" stroke="#2F7F74" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="305" y="510" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2F7F74" text-anchor="middle" font-weight="bold">internal validity:</text>
+<text x="305" y="550" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">did the treatment</text>
+<text x="305" y="590" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle">cause it?</text>
+<path d="M554,420L805.68,240.23" fill="none" stroke="#D9694A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M820,230L806.32,258.16L788.93,233.81Z" fill="#D9694A"/>
+<rect x="845.21" y="209.5" width="153.57" height="51" rx="25.5" fill="#2B1E16" opacity=".08"/>
+<rect x="843.21" y="204.5" width="153.57" height="51" rx="25.5" fill="url(#g1)"/>
+<text x="920" y="242.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">people</text>
+<path d="M554,420L803.15,345.07" fill="none" stroke="#D9694A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M820,340L797.97,362.25L789.36,333.59Z" fill="#D9694A"/>
+<rect x="834.82" y="319.5" width="174.36" height="51" rx="25.5" fill="#2B1E16" opacity=".08"/>
+<rect x="832.82" y="314.5" width="174.36" height="51" rx="25.5" fill="url(#g1)"/>
+<text x="920" y="352.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">settings</text>
+<path d="M554,420L802.51,448.03" fill="none" stroke="#D9694A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M820,450L791,461.78L794.35,432.05Z" fill="#D9694A"/>
+<rect x="855.59" y="429.5" width="132.82" height="51" rx="25.5" fill="#2B1E16" opacity=".08"/>
+<rect x="853.59" y="424.5" width="132.82" height="51" rx="25.5" fill="url(#g1)"/>
+<text x="920" y="462.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">times</text>
+<path d="M554,420L804.43,551.8" fill="none" stroke="#D9694A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M820,560L788.7,560.43L802.63,533.95Z" fill="#D9694A"/>
+<rect x="820.61" y="539.5" width="202.78" height="51" rx="25.5" fill="#2B1E16" opacity=".08"/>
+<rect x="818.61" y="534.5" width="202.78" height="51" rx="25.5" fill="url(#g1)"/>
+<text x="920" y="572.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">measures</text>
+<text x="1130" y="92" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#D9694A" text-anchor="end" font-weight="bold">external validity:</text>
+<text x="1130" y="134" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="end">does it hold elsewhere?</text>
+</svg>

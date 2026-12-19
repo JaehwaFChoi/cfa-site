@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<clipPath id="c1"><rect x="60" y="110" width="70" height="160" rx="18"/></clipPath>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C15D53"/><stop offset="1" stop-color="#A23E34"/></linearGradient>
+<clipPath id="c2"><rect x="60" y="320" width="70" height="160" rx="18"/></clipPath>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9BC1E2"/><stop offset="1" stop-color="#82A9CC"/></linearGradient>
+<clipPath id="c3"><rect x="60" y="530" width="70" height="160" rx="18"/></clipPath>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F1E5"/><stop offset="1" stop-color="#EAE3D7"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="64" y="118" width="650" height="160" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="60" y="110" width="650" height="160" rx="18" fill="#FFFFFF"/>
+<rect x="60" y="110" width="650" height="160" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<g clip-path="url(#c1)">
+<rect x="60" y="110" width="100" height="160" rx="0" fill="url(#g0)"/>
+</g>
+<rect x="110" y="110" width="20" height="160" rx="0" fill="#FFFFFF"/>
+<text x="150" y="205" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">strongly skewed test scores</text>
+<rect x="64" y="328" width="650" height="160" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="60" y="320" width="650" height="160" rx="18" fill="#FFFFFF"/>
+<rect x="60" y="320" width="650" height="160" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<g clip-path="url(#c2)">
+<rect x="60" y="320" width="100" height="160" rx="0" fill="url(#g1)"/>
+</g>
+<rect x="110" y="320" width="20" height="160" rx="0" fill="#FFFFFF"/>
+<text x="150" y="415" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">strongly skewed commute times</text>
+<rect x="64" y="538" width="650" height="160" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="60" y="530" width="650" height="160" rx="18" fill="#FFFFFF"/>
+<rect x="60" y="530" width="650" height="160" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<g clip-path="url(#c3)">
+<rect x="60" y="530" width="100" height="160" rx="0" fill="url(#g2)"/>
+<path d="M-117.78,690L42.22,530L47.22,530L-112.78,690Z" fill="#2D796E"/>
+<path d="M-106.67,690L53.33,530L58.33,530L-101.67,690Z" fill="#2D796E"/>
+<path d="M-95.56,690L64.44,530L69.44,530L-90.56,690Z" fill="#2D796E"/>
+<path d="M-84.44,690L75.56,530L80.56,530L-79.44,690Z" fill="#2D796E"/>
+<path d="M-73.33,690L86.67,530L91.67,530L-68.33,690Z" fill="#2D796E"/>
+<path d="M-62.22,690L97.78,530L102.78,530L-57.22,690Z" fill="#2D796E"/>
+<path d="M-51.11,690L108.89,530L113.89,530L-46.11,690Z" fill="#2D796E"/>
+<path d="M-40,690L120,530L125,530L-35,690Z" fill="#2D796E"/>
+<path d="M-28.89,690L131.11,530L136.11,530L-23.89,690Z" fill="#2D796E"/>
+<path d="M-17.78,690L142.22,530L147.22,530L-12.78,690Z" fill="#2D796E"/>
+<path d="M-6.67,690L153.33,530L158.33,530L-1.67,690Z" fill="#2D796E"/>
+<path d="M4.44,690L164.44,530L169.44,530L9.44,690Z" fill="#2D796E"/>
+<path d="M15.56,690L175.56,530L180.56,530L20.56,690Z" fill="#2D796E"/>
+<path d="M26.67,690L186.67,530L191.67,530L31.67,690Z" fill="#2D796E"/>
+<path d="M37.78,690L197.78,530L202.78,530L42.78,690Z" fill="#2D796E"/>
+<path d="M48.89,690L208.89,530L213.89,530L53.89,690Z" fill="#2D796E"/>
+<path d="M60,690L220,530L225,530L65,690Z" fill="#2D796E"/>
+<path d="M71.11,690L231.11,530L236.11,530L76.11,690Z" fill="#2D796E"/>
+<path d="M82.22,690L242.22,530L247.22,530L87.22,690Z" fill="#2D796E"/>
+<path d="M93.33,690L253.33,530L258.33,530L98.33,690Z" fill="#2D796E"/>
+<path d="M104.44,690L264.44,530L269.44,530L109.44,690Z" fill="#2D796E"/>
+<path d="M115.56,690L275.56,530L280.56,530L120.56,690Z" fill="#2D796E"/>
+<path d="M126.67,690L286.67,530L291.67,530L131.67,690Z" fill="#2D796E"/>
+<path d="M137.78,690L297.78,530L302.78,530L142.78,690Z" fill="#2D796E"/>
+<path d="M148.89,690L308.89,530L313.89,530L153.89,690Z" fill="#2D796E"/>
+<path d="M160,690L320,530L325,530L165,690Z" fill="#2D796E"/>
+<path d="M171.11,690L331.11,530L336.11,530L176.11,690Z" fill="#2D796E"/>
+<path d="M182.22,690L342.22,530L347.22,530L187.22,690Z" fill="#2D796E"/>
+</g>
+<rect x="110" y="530" width="20" height="160" rx="0" fill="#FFFFFF"/>
+<text x="150" y="625" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">strongly skewed house prices</text>
+<rect x="884" y="308" width="260" height="200" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="880" y="300" width="260" height="200" rx="18" fill="#FFFFFF"/>
+<path d="M880,318a18,18 0 0 1 18,-18h224a18,18 0 0 1 18,18v-4v0h-260Z" fill="#2F7F74"/>
+<rect x="880" y="300" width="260" height="200" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<ellipse cx="983" cy="372" rx="16.5" ry="16.5" fill="none" stroke="#2F7F74" stroke-width="8.4"/>
+<rect x="999.5" y="367.8" width="45" height="8.4" rx="3" fill="#2F7F74"/>
+<rect x="1031" y="372" width="6.6" height="13.5" rx="0" fill="#2F7F74"/>
+<rect x="1038.5" y="372" width="6.6" height="10.5" rx="0" fill="#2F7F74"/>
+<text x="1010" y="460" font-family="Arial, Helvetica, sans-serif" font-size="46" fill="#2B1E16" text-anchor="middle" font-weight="bold">median</text>
+<path d="M722,190L856.28,336.87" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M866,347.5L841.78,339.15L859.85,322.64Z" fill="#5C4B3E"/>
+<path d="M722,400L851.6,400" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M866,400L843.5,412.24L843.5,387.76Z" fill="#5C4B3E"/>
+<path d="M722,610L856.28,463.13" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M866,452.5L859.85,477.36L841.78,460.85Z" fill="#5C4B3E"/>
+</svg>

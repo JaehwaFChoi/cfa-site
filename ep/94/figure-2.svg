@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9DEE3"/><stop offset="1" stop-color="#9AA3AD"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#757980"/><stop offset="1" stop-color="#545860"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D46F66"/><stop offset="1" stop-color="#AC3D33"/></linearGradient>
+<radialGradient id="g3" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E2E6EA"/><stop offset="1" stop-color="#B6BABF"/></radialGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F1E5"/><stop offset="1" stop-color="#E7E1D4"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<g transform="translate(600,530) rotate(0) scale(1,1)" >
+<ellipse cx="9.2" cy="74.06" rx="220.8" ry="18.4" fill="#2B1E16" opacity="0.12"/>
+<g transform="translate(-177.1,0) rotate(215.0) scale(1,-1)">
+<path d="M0 -20.7 L276.0 -20.7 C326.59999999999997 -20.7 349.59999999999997 -4.6 363.4 13.799999999999999 L345.0 20.7 L0 20.7 Z" fill="url(#g0)"/>
+<path d="M18.4 -6.8999999999999995 L271.4 -6.8999999999999995" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+<ellipse cx="41.4" cy="-11.5" rx="16.1" ry="5.75" fill="#9AA3AD"/>
+</g>
+<g transform="translate(177.1,0) rotate(-78.0)">
+<path d="M0 -11.5 L161.0 -11.5 L179.39999999999998 -6.8999999999999995 L179.39999999999998 6.8999999999999995 L161.0 11.5 L0 11.5 Z" fill="url(#g0)"/>
+<rect x="161" y="-2.3" width="18.4" height="4.6" rx="0" fill="#9AA3AD"/>
+</g>
+<g transform="translate(177.1,0) rotate(-22.0)">
+<rect x="0" y="-23" width="105.8" height="46" rx="9.2" fill="url(#g1)"/>
+<rect x="105.8" y="-18.4" width="69" height="36.8" rx="4.6" fill="url(#g0)"/>
+<rect x="128.8" y="-11.5" width="13.8" height="9.2" rx="0" fill="#5B6068"/>
+<rect x="151.8" y="-11.5" width="13.8" height="9.2" rx="0" fill="#5B6068"/>
+</g>
+<rect x="-220.8" y="-46" width="441.6" height="92" rx="52.9" fill="#9AA3AD"/>
+<rect x="-230" y="-52.9" width="460" height="96.6" rx="52.9" fill="url(#g2)"/>
+<path d="M-177.09999999999997 -41.4 L177.09999999999997 -41.4" fill="none" stroke="#FFFFFF" stroke-width="6.9" stroke-linecap="round" opacity="0.35"/>
+<ellipse cx="-177.1" cy="-4.6" rx="13.8" ry="13.8" fill="url(#g3)"/>
+<ellipse cx="177.1" cy="-4.6" rx="13.8" ry="13.8" fill="url(#g3)"/>
+<ellipse cx="-55.2" cy="19.04" rx="20.7" ry="5.75" fill="#8C3229" opacity="0.6"/>
+<ellipse cx="73.6" cy="19.04" rx="20.7" ry="5.75" fill="#8C3229" opacity="0.6"/>
+</g>
+<ellipse cx="169.87" cy="352.83" rx="6" ry="6" fill="#5C4B3E"/>
+<path d="M169.87,352.83L210,226" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="98.97" y="168" width="226.06" height="54" rx="27" fill="#2B1E16" opacity=".08"/>
+<rect x="96.97" y="163" width="226.06" height="54" rx="27" fill="url(#g4)"/>
+<text x="210" y="202.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">theoretical</text>
+<ellipse cx="808.8" cy="380.84" rx="6" ry="6" fill="#5C4B3E"/>
+<path d="M808.8,380.84L790,186" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="695.96" y="128" width="192.08" height="54" rx="27" fill="#2B1E16" opacity=".08"/>
+<rect x="693.96" y="123" width="192.08" height="54" rx="27" fill="url(#g4)"/>
+<text x="790" y="162.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">practical</text>
+<ellipse cx="914.86" cy="474.34" rx="6" ry="6" fill="#5C4B3E"/>
+<path d="M914.86,474.34L1000,336" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="863.98" y="278" width="276.04" height="54" rx="27" fill="#2B1E16" opacity=".08"/>
+<rect x="861.98" y="273" width="276.04" height="54" rx="27" fill="url(#g4)"/>
+<text x="1000" y="312.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">technological</text>
+</svg>

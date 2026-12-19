@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0"><stop offset="0" stop-color="#2B1E16" stop-opacity="0.25"/><stop offset="1" stop-color="#2B1E16" stop-opacity="0"/></radialGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D38B6B"/><stop offset="1" stop-color="#AB613F"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D79779"/><stop offset="1" stop-color="#B8704F"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7EB17B"/><stop offset="1" stop-color="#538B4F"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8BB988"/><stop offset="1" stop-color="#63975F"/></linearGradient>
+<radialGradient id="g5" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E1876E"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<ellipse cx="600" cy="690" rx="67.2" ry="8.4" fill="url(#g0)"/>
+<path d="M547.2 596.4 L652.8 596.4 L640.8 690 L559.2 690 Z" fill="url(#g1)"/>
+<rect x="537.6" y="574.8" width="124.8" height="26.4" rx="6" fill="url(#g2)"/>
+<ellipse cx="600" cy="576" rx="55.2" ry="7.2" fill="#6E4A33"/>
+<rect x="564" y="606" width="9.6" height="72" rx="4.8" fill="#D99C80" opacity=".5"/>
+<path d="M600 579.6 C592.8 520.1 609.6 460.6 600 409.6" fill="none" stroke="#4E8A4A" stroke-width="10.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600 546.9076923076923 Q626.9584615384615 517.2533846153846 653.9169230769231 541.516 Q629.6543076923077 556.6127384615385 600 546.9076923076923 Z" fill="url(#g3)"/>
+<path d="M600 514.2153846153847 Q574.4030769230769 486.05876923076926 548.8061538461538 509.09600000000006 Q571.8433846153846 523.4302769230769 600 514.2153846153847 Z" fill="url(#g3)"/>
+<path d="M600 481.5230769230769 Q624.2353846153846 454.86415384615384 648.4707692307693 476.676 Q626.6589230769231 490.24781538461536 600 481.5230769230769 Z" fill="url(#g3)"/>
+<path d="M600 448.8307692307693 Q577.1261538461539 423.66953846153854 554.2523076923077 444.2560000000001 Q574.8387692307692 457.0653538461539 600 448.8307692307693 Z" fill="url(#g3)"/>
+<path d="M600 416.13846153846157 Q621.5123076923077 392.4749230769231 643.0246153846153 411.836 Q623.6635384615385 423.8828923076923 600 416.13846153846157 Z" fill="url(#g3)"/>
+<path d="M600 409.6 Q582.528 374.656 556.32 387.76000000000005 Q573.792 413.968 600 409.6 Z" fill="url(#g4)"/>
+<path d="M600 409.6 Q617.472 374.656 643.68 387.76000000000005 Q626.208 413.968 600 409.6 Z" fill="url(#g4)"/>
+<ellipse cx="722" cy="394" rx="36" ry="36" fill="#2B1E16" opacity=".1"/>
+<ellipse cx="720" cy="390" rx="36" ry="36" fill="url(#g5)"/>
+<text x="720" y="406.56" font-family="Arial, Helvetica, sans-serif" font-size="45" fill="#FFFFFF" text-anchor="middle" font-weight="bold">?</text>
+<text x="230" y="150" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">talking:</text>
+<text x="230" y="194" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2F7F74" text-anchor="middle" font-weight="bold">the treatment</text>
+<path d="M350,220L517.2,377.92" fill="none" stroke="#5C4B3E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M530,390L499.74,381.99L520.28,360.24Z" fill="#5C4B3E"/>
+<text x="970" y="150" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">spring sun:</text>
+<text x="970" y="194" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#DB7A45" text-anchor="middle" font-weight="bold">history</text>
+<path d="M850,220L683.89,349.19" fill="none" stroke="#5C4B3E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M670,360L682.52,331.31L700.89,354.93Z" fill="#5C4B3E"/>
+<text x="230" y="470" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">growing anyway:</text>
+<text x="230" y="514" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#4F86B5" text-anchor="middle" font-weight="bold">maturation</text>
+<path d="M350,540L492.43,531.1" fill="none" stroke="#5C4B3E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M510,530L483.49,546.65L481.62,516.78Z" fill="#5C4B3E"/>
+</svg>

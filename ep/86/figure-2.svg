@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DFE2E6"/><stop offset="1" stop-color="#A5AAAF"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#907464"/><stop offset="1" stop-color="#603F2B"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E2BC84"/><stop offset="1" stop-color="#BF9150"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCE0E4"/><stop offset="1" stop-color="#979BA0"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#76726E"/><stop offset="1" stop-color="#35302B"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="565" y="134" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">slice a loaf</text>
+<text x="795" y="134" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">peel an apple</text>
+<text x="1025" y="134" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">split a bone</text>
+<rect x="40" y="170" width="1100" height="158" rx="12" fill="#F6EFE2"/>
+<g transform="translate(110,216) rotate(0) scale(1,1)" >
+<path d="M0,-12.75L100.1,-12.75Q108.8,-12.75 108.8,-2.55L105.54,4.46L0,4.46Z" fill="url(#g0)"/>
+<path d="M0,3.82Q2.93,9.56 5.86,3.82Q8.79,9.56 11.73,3.82Q14.66,9.56 17.59,3.82Q20.52,9.56 23.45,3.82Q26.38,9.56 29.32,3.82Q32.25,9.56 35.18,3.82Q38.11,9.56 41.04,3.82Q43.97,9.56 46.9,3.82Q49.84,9.56 52.77,3.82Q55.7,9.56 58.63,3.82Q61.56,9.56 64.49,3.82Q67.43,9.56 70.36,3.82Q73.29,9.56 76.22,3.82Q79.15,9.56 82.08,3.82Q85.02,9.56 87.95,3.82Q90.88,9.56 93.81,3.82Q96.74,9.56 99.67,3.82Q102.6,9.56 105.54,3.82L105.54,3.82L0,3.82Z" fill="#B5BAC1"/>
+<rect x="0" y="-9.56" width="97.92" height="2.29" rx="0" fill="#FFFFFF" opacity=".45"/>
+<path d="M0,-8.06L-57.8,-8.8Q-65.13,0 -57.8,8.8L0,8.06Z" fill="url(#g1)"/>
+<ellipse cx="-17.34" cy="0" rx="2.35" ry="2.35" fill="#D9DDE2"/>
+<ellipse cx="-37.57" cy="0" rx="2.35" ry="2.35" fill="#D9DDE2"/>
+</g>
+<text x="70" y="302" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="start">bread knife</text>
+<rect x="515" y="199" width="100" height="100" rx="16" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<path d="M537.5,249L557.5,271.5L597.5,221.5" fill="none" stroke="#2F7F74" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="745" y="199" width="100" height="100" rx="16" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<rect x="975" y="199" width="100" height="100" rx="16" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<rect x="40" y="340" width="1100" height="158" rx="12" fill="#FFFFFF"/>
+<g transform="translate(140,386) rotate(0) scale(1,1)" >
+<path d="M0,-6.05L33,-5.5Q49.5,-4.4 55,-0.55Q38.5,6.05 0,6.05Z" fill="url(#g0)"/>
+<path d="M0,4.18Q38.5,4.4 52.8,0.22Q38.5,6.05 0,6.05Z" fill="#E7E9ED"/>
+<path d="M0,-5.78L-50.6,-6.35Q-55.8,0 -50.6,6.35L0,5.78Z" fill="url(#g2)"/>
+<rect x="-3.3" y="-6.35" width="3.3" height="12.71" rx="2" fill="#B5BAC1"/>
+</g>
+<text x="70" y="472" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="start">paring knife</text>
+<rect x="515" y="369" width="100" height="100" rx="16" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<rect x="745" y="369" width="100" height="100" rx="16" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<path d="M767.5,419L787.5,441.5L827.5,391.5" fill="none" stroke="#2F7F74" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="975" y="369" width="100" height="100" rx="16" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<rect x="40" y="510" width="1100" height="158" rx="12" fill="#F6EFE2"/>
+<g transform="translate(110,556) rotate(0) scale(1,1)" >
+<path d="M0,-8.58L72.8,-8.58Q74.98,-8.58 74.98,-3.9L74.98,27.3Q36.4,31.98 2.91,28.86L0,5.46Z" fill="url(#g3)"/>
+<path d="M2.91,24.96Q36.4,28.08 74.98,23.4L74.98,27.3Q36.4,31.98 2.91,28.86Z" fill="#E9ECEF"/>
+<ellipse cx="61.15" cy="-0.78" rx="3.51" ry="3.51" fill="#FFFFFF"/>
+<rect x="7.28" y="-6.63" width="43.68" height="2.34" rx="0" fill="#FFFFFF" opacity=".4"/>
+<path d="M0,-5.85L-54.6,-6.82Q-60.45,0 -54.6,6.82L0,5.85Z" fill="url(#g4)"/>
+<ellipse cx="-13.65" cy="0" rx="1.66" ry="1.66" fill="#D4D9DE"/>
+<ellipse cx="-27.3" cy="0" rx="1.66" ry="1.66" fill="#D4D9DE"/>
+<ellipse cx="-40.95" cy="0" rx="1.66" ry="1.66" fill="#D4D9DE"/>
+</g>
+<text x="70" y="642" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="start">cleaver</text>
+<rect x="515" y="539" width="100" height="100" rx="16" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<rect x="745" y="539" width="100" height="100" rx="16" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<rect x="975" y="539" width="100" height="100" rx="16" fill="#FFFFFF" stroke="#D8CFC4" stroke-width="3"/>
+<path d="M997.5,589L1017.5,611.5L1057.5,561.5" fill="none" stroke="#2F7F74" stroke-width="12.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

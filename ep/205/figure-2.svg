@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#488E85"/><stop offset="1" stop-color="#2C776D"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DE7B60"/><stop offset="1" stop-color="#CC6346"/></linearGradient>
+<radialGradient id="g2" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#639F97"/><stop offset="1" stop-color="#276B61"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="64" y="592" width="280" height="112" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="60" y="584" width="280" height="112" rx="18" fill="#FFFFFF"/>
+<path d="M60,602a18,18 0 0 1 18,-18h244a18,18 0 0 1 18,18v-4v0h-280Z" fill="#9C8C7E"/>
+<rect x="60" y="584" width="280" height="112" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="200" y="632.18" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">existing</text>
+<text x="200" y="672.3" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">knowledge</text>
+<rect x="439" y="72" width="330" height="112" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="435" y="64" width="330" height="112" rx="18" fill="#FFFFFF"/>
+<path d="M435,82a18,18 0 0 1 18,-18h294a18,18 0 0 1 18,18v-4v0h-330Z" fill="#2F7F74"/>
+<rect x="435" y="64" width="330" height="112" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="600" y="112.18" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">verified</text>
+<text x="600" y="152.3" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">ontology model</text>
+<rect x="834" y="386" width="260" height="84" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="830" y="378" width="260" height="84" rx="18" fill="#FFFFFF"/>
+<path d="M830,396a18,18 0 0 1 18,-18h224a18,18 0 0 1 18,18v-4v0h-260Z" fill="#D9694A"/>
+<rect x="830" y="378" width="260" height="84" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="960" y="432.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">Item Model</text>
+<rect x="834" y="602" width="260" height="112" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="830" y="594" width="260" height="112" rx="18" fill="#FFFFFF"/>
+<path d="M830,612a18,18 0 0 1 18,-18h224a18,18 0 0 1 18,18v-4v0h-260Z" fill="#D9694A"/>
+<rect x="830" y="594" width="260" height="112" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="960" y="642.18" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">generated</text>
+<text x="960" y="682.3" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">items</text>
+<path d="M200,582 L200,478" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 10"/>
+<path d="M200,480L200,478" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200,462L213.6,487L186.4,487Z" fill="#5C4B3E"/>
+<rect x="52.19" y="409.5" width="299.62" height="51" rx="25.5" fill="#2B1E16" opacity=".08"/>
+<rect x="50.19" y="404.5" width="299.62" height="51" rx="25.5" fill="url(#g0)"/>
+<text x="200" y="442.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#FFFFFF" text-anchor="middle" font-weight="bold">AREA (OMEGA)</text>
+<path d="M200,398 L200,230 C200,160 250,120 330,120 L402,120" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 10"/>
+<path d="M400,120L417,120" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M433,120L408,133.6L408,106.4Z" fill="#5C4B3E"/>
+<path d="M765,120 L890,120 C940,120 960,150 960,196" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M960,190L960,198" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M960,214L946.4,189L973.6,189Z" fill="#5C4B3E"/>
+<rect x="899.39" y="227.5" width="125.21" height="51" rx="25.5" fill="#2B1E16" opacity=".08"/>
+<rect x="897.39" y="222.5" width="125.21" height="51" rx="25.5" fill="url(#g1)"/>
+<text x="960" y="260.24" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#FFFFFF" text-anchor="middle" font-weight="bold">OMG</text>
+<path d="M960,282L960,360" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M960,376L946.4,351L973.6,351Z" fill="#5C4B3E"/>
+<path d="M960,464L960,576" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M960,592L946.4,567L973.6,567Z" fill="#5C4B3E"/>
+<ellipse cx="200" cy="530" rx="19" ry="19" fill="url(#g2)"/>
+<path d="M191.4,530.4 L198.1,537.2 L209.5,522.4" fill="none" stroke="#FFFFFF" stroke-width="4.18" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="232" y="542" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">seam</text>
+<ellipse cx="200" cy="300" rx="19" ry="19" fill="url(#g2)"/>
+<path d="M191.4,300.4 L198.1,307.2 L209.5,292.4" fill="none" stroke="#FFFFFF" stroke-width="4.18" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="232" y="312" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">seam</text>
+<ellipse cx="830" cy="120" rx="19" ry="19" fill="url(#g2)"/>
+<path d="M821.5,120.4 L828.1,127.2 L839.5,112.4" fill="none" stroke="#FFFFFF" stroke-width="4.18" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="830" y="180" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">seam</text>
+<ellipse cx="960" cy="330" rx="19" ry="19" fill="url(#g2)"/>
+<path d="M951.5,330.4 L958.1,337.2 L969.5,322.4" fill="none" stroke="#FFFFFF" stroke-width="4.18" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="992" y="342" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">seam</text>
+<ellipse cx="960" cy="528" rx="19" ry="19" fill="url(#g2)"/>
+<path d="M951.5,528.4 L958.1,535.2 L969.5,520.4" fill="none" stroke="#FFFFFF" stroke-width="4.18" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="992" y="540" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">seam</text>
+</svg>

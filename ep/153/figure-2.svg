@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M130,660L830,660" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130,660L130,90" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M830 651 L848 660 L830 669 Z" fill="#5C4B3E"/>
+<path d="M121 90 L130 72 L139 90 Z" fill="#5C4B3E"/>
+<path d="M130.0 495.0 L297.5 456.5 L465.0 418.0 L632.5 379.5 L800.0 341.0" fill="none" stroke="#D9694A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 12"/>
+<path d="M130.0 495.0 L297.5 423.5 L465.0 352.0 L632.5 280.5 L800.0 209.0" fill="none" stroke="#2F7F74" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="287.6" y="446.6" width="19.8" height="19.8" rx="3" fill="url(#g0)"/>
+<rect x="455.1" y="408.1" width="19.8" height="19.8" rx="3" fill="url(#g0)"/>
+<rect x="622.6" y="369.6" width="19.8" height="19.8" rx="3" fill="url(#g0)"/>
+<rect x="790.1" y="331.1" width="19.8" height="19.8" rx="3" fill="url(#g0)"/>
+<ellipse cx="297.5" cy="423.5" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="465" cy="352" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="632.5" cy="280.5" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="800" cy="209" rx="12" ry="12" fill="url(#g1)"/>
+<ellipse cx="130" cy="495" rx="15" ry="15" fill="#2B1E16"/>
+<path d="M830.0 209.0 q16 0 16 16 L846.0 259.0 q0 16 16 16 q-16 0 -16 16 L846.0 325.0 q0 16 -16 16" fill="none" stroke="#2B1E16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="876" y="287" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">value added</text>
+<text x="481.75" y="296.85" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2F7F74" text-anchor="end" font-weight="bold">actual growth</text>
+<text x="532" y="466.6" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#B8593F" text-anchor="start" font-weight="bold">expected growth</text>
+</svg>

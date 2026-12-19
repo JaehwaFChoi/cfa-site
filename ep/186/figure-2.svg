@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#448C82"/><stop offset="1" stop-color="#2B756B"/></linearGradient>
+<pattern id="g1" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1C6BA"/><rect width="6" height="14" fill="#D9694A"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M400,90V714" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="110" width="710" height="62" rx="6" fill="url(#g0)"/>
+<text x="376" y="153" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="end" font-weight="bold">person</text>
+<rect x="400" y="214" width="93.42" height="62" rx="6" fill="url(#g1)"/>
+<text x="376" y="257" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="end">rater</text>
+<rect x="400" y="318" width="298.95" height="62" rx="6" fill="url(#g1)"/>
+<text x="376" y="361" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="end">task</text>
+<rect x="400" y="422" width="130.79" height="62" rx="6" fill="url(#g1)"/>
+<text x="376" y="465" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="end">occasion</text>
+<rect x="400" y="526" width="411.05" height="62" rx="6" fill="url(#g1)"/>
+<text x="376" y="569" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="end">person × task</text>
+<rect x="400" y="630" width="224.21" height="62" rx="6" fill="url(#g1)"/>
+<text x="376" y="673" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="end">other error</text>
+</svg>

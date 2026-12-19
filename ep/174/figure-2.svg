@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4E9289"/><stop offset="1" stop-color="#2A7268"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6998C0"/><stop offset="1" stop-color="#4779A3"/></linearGradient>
+<clipPath id="c1"><rect x="765" y="646" width="70" height="44" rx="4"/></clipPath>
+<clipPath id="c2"><rect x="870" y="660" width="70" height="30" rx="4"/></clipPath>
+<clipPath id="c3"><rect x="975" y="674" width="70" height="16" rx="4"/></clipPath>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="74" y="98" width="1060" height="620" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="70" y="90" width="1060" height="620" rx="18" fill="#FFFFFF"/>
+<rect x="70" y="90" width="1060" height="620" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="100" y="330" width="1000" height="3" rx="0" fill="#9C8C7E"/>
+<rect x="100" y="530" width="1000" height="3" rx="0" fill="#9C8C7E"/>
+<text x="130" y="208" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="start" font-weight="bold" font-style="italic">p</text>
+<text x="160" y="208" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold"> = proportion correct</text>
+<rect x="640" y="172" width="420" height="48" rx="8" fill="#EFEDEC"/>
+<rect x="640" y="172" width="302.4" height="48" rx="8" fill="url(#g0)"/>
+<rect x="640" y="172" width="420" height="48" rx="8" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<text x="130" y="390" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">discrimination:</text>
+<text x="130" y="436" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">item–total correlation</text>
+<rect x="640" y="380" width="420" height="48" rx="8" fill="#EFEDEC"/>
+<rect x="850" y="380" width="94.5" height="48" rx="0" fill="url(#g1)"/>
+<rect x="640" y="380" width="420" height="48" rx="8" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<rect x="848" y="368" width="4" height="72" rx="0" fill="#2B1E16"/>
+<text x="130" y="614" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">distractor choices</text>
+<rect x="660" y="580" width="70" height="110" rx="4" fill="url(#g0)"/>
+<rect x="765" y="646" width="70" height="44" rx="4" fill="#E7E4E2"/>
+<g clip-path="url(#c1)">
+<path d="M721,690 l44,-44" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M735,690 l44,-44" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M749,690 l44,-44" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M763,690 l44,-44" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M777,690 l44,-44" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M791,690 l44,-44" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M805,690 l44,-44" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M819,690 l44,-44" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M833,690 l44,-44" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="765" y="646" width="70" height="44" rx="4" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<rect x="870" y="660" width="70" height="30" rx="4" fill="#E7E4E2"/>
+<g clip-path="url(#c2)">
+<path d="M840,690 l30,-30" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M854,690 l30,-30" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M868,690 l30,-30" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M882,690 l30,-30" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M896,690 l30,-30" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M910,690 l30,-30" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M924,690 l30,-30" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M938,690 l30,-30" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="870" y="660" width="70" height="30" rx="4" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<rect x="975" y="674" width="70" height="16" rx="4" fill="#E7E4E2"/>
+<g clip-path="url(#c3)">
+<path d="M959,690 l16,-16" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M973,690 l16,-16" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M987,690 l16,-16" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1001,690 l16,-16" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1015,690 l16,-16" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1029,690 l16,-16" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1043,690 l16,-16" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="975" y="674" width="70" height="16" rx="4" fill="none" stroke="#5C4B3E" stroke-width="3"/>
+<rect x="640" y="690" width="420" height="3" rx="0" fill="#2B1E16"/>
+</svg>

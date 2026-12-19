@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#448C82"/><stop offset="1" stop-color="#2B756B"/></linearGradient>
+<pattern id="g1" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1C6BA"/><rect width="6" height="14" fill="#D9694A"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#CADBE9"/><circle cx="7" cy="7" r="3" fill="#4F86B5"/></pattern></defs>
+<rect x="84" y="158" width="320" height="470" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="80" y="150" width="320" height="470" rx="18" fill="#FFFFFF"/>
+<path d="M80,168a18,18 0 0 1 18,-18h284a18,18 0 0 1 18,18v-4v0h-320Z" fill="#2F7F74"/>
+<rect x="80" y="150" width="320" height="470" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="240" y="240" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">surely knows:</text>
+<text x="240" y="286" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="middle">has it</text>
+<rect x="110" y="417" width="260" height="6" rx="3" fill="#D8CFC4"/>
+<rect x="323.2" y="393" width="41.6" height="54" rx="8" fill="url(#g0)"/>
+<rect x="323.2" y="393" width="41.6" height="54" rx="8" fill="none" stroke="#5C4B3E" stroke-width="2.5"/>
+<path d="M114,490 l16,16 M130,490 l-16,16" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350,500 l7,7 l14,-16" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="444" y="158" width="320" height="470" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="440" y="150" width="320" height="470" rx="18" fill="#FFFFFF"/>
+<path d="M440,168a18,18 0 0 1 18,-18h284a18,18 0 0 1 18,18v-4v0h-320Z" fill="#D9694A"/>
+<rect x="440" y="150" width="320" height="470" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="600" y="240" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">surely knows:</text>
+<text x="600" y="286" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#5C4B3E" text-anchor="middle">does not</text>
+<rect x="470" y="417" width="260" height="6" rx="3" fill="#D8CFC4"/>
+<rect x="475.2" y="393" width="41.6" height="54" rx="8" fill="url(#g1)"/>
+<rect x="475.2" y="393" width="41.6" height="54" rx="8" fill="none" stroke="#5C4B3E" stroke-width="2.5"/>
+<path d="M474,490 l16,16 M490,490 l-16,16" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M710,500 l7,7 l14,-16" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="804" y="158" width="320" height="470" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="800" y="150" width="320" height="470" rx="18" fill="#FFFFFF"/>
+<path d="M800,168a18,18 0 0 1 18,-18h284a18,18 0 0 1 18,18v-4v0h-320Z" fill="#4F86B5"/>
+<rect x="800" y="150" width="320" height="470" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="960" y="240" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">cannot tell yet</text>
+<rect x="830" y="417" width="260" height="6" rx="3" fill="#D8CFC4"/>
+<rect x="882" y="393" width="156" height="54" rx="8" fill="url(#dots)"/>
+<rect x="882" y="393" width="156" height="54" rx="8" fill="none" stroke="#5C4B3E" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M834,490 l16,16 M850,490 l-16,16" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1070,500 l7,7 l14,-16" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

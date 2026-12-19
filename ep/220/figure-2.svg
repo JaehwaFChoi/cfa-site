@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M527.27,110L527.27,650" fill="none" stroke="#2B1E16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M614.55,150L614.55,650" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 8"/>
+<path d="M120,650L1080,650" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M527.27,650L527.27,664" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M614.55,650L614.55,664" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="515.27" y="704" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">0</text>
+<text x="638.55" y="704" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">0.3</text>
+<text x="120" y="200" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">2,000 students</text>
+<path d="M232.06,250L997.04,250" fill="none" stroke="#2F7F74" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232.06,230L232.06,270" fill="none" stroke="#2F7F74" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M997.04,230L997.04,270" fill="none" stroke="#2F7F74" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="614.55" cy="250" rx="13" ry="13" fill="url(#g0)"/>
+<text x="1080" y="320" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="end">not significant</text>
+<text x="120" y="430" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">200,000 students</text>
+<path d="M576.3,480L652.79,480" fill="none" stroke="#D9694A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 10"/>
+<path d="M576.3,460L576.3,500" fill="none" stroke="#D9694A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M652.79,460L652.79,500" fill="none" stroke="#D9694A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="602.85" y="468.3" width="23.4" height="23.4" rx="3" fill="url(#g1)"/>
+<text x="1080" y="550" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="end">significant, and just as small</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#448C82"/><stop offset="1" stop-color="#2B756B"/></linearGradient>
+<pattern id="g1" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1C6BA"/><rect width="6" height="14" fill="#D9694A"/></pattern>
+<pattern id="g2" patternUnits="userSpaceOnUse" width="10" height="10"><rect width="10" height="10" fill="#CEDDEA"/><circle cx="5" cy="5" r="2.6" fill="#4F86B5"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M90,440L1090,440" fill="none" stroke="#5C4B3E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1120,440 L1086,423 L1086,457 Z" fill="#5C4B3E"/>
+<path d="M600,350L600,530" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<ellipse cx="600" cy="440" rx="11" ry="11" fill="#5C4B3E"/>
+<rect x="90" y="396" width="494" height="24" rx="8" fill="url(#g0)"/>
+<rect x="94" y="118" width="470" height="190" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="90" y="110" width="470" height="190" rx="18" fill="#FFFFFF"/>
+<rect x="90" y="110" width="470" height="190" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="104" y="124" width="22" height="162" rx="6" fill="url(#g0)"/>
+<text x="347" y="172.7" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">achievement:</text>
+<text x="347" y="216.9" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">what has been</text>
+<text x="347" y="261.1" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">learned</text>
+<rect x="616" y="396" width="440" height="24" rx="8" fill="url(#g1)"/>
+<path d="M1090,408 L1052,386 L1052,430 Z" fill="#D9694A"/>
+<rect x="634" y="118" width="480" height="190" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="630" y="110" width="480" height="190" rx="18" fill="#FFFFFF"/>
+<rect x="630" y="110" width="480" height="190" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="644" y="124" width="22" height="162" rx="6" fill="url(#g1)"/>
+<text x="892" y="194.8" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">aptitude:</text>
+<text x="892" y="239" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">capacity to learn</text>
+<rect x="90" y="462" width="1000" height="24" rx="8" fill="url(#g2)"/>
+<rect x="264" y="568" width="690" height="150" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="260" y="560" width="690" height="150" rx="18" fill="#FFFFFF"/>
+<rect x="260" y="560" width="690" height="150" rx="18" fill="none" stroke="#C2BAB0" stroke-width="2" stroke-dasharray="12 8"/>
+<rect x="274" y="574" width="22" height="122" rx="6" fill="url(#g2)"/>
+<text x="627" y="624.8" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">personality:</text>
+<text x="627" y="669" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">how one usually behaves</text>
+</svg>

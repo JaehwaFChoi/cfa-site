@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="600" y="150" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">rule stated in advance, applied to everyone</text>
+<rect x="770" y="280" width="310" height="150" rx="8" fill="#D5E5E3"/>
+<path d="M770,260L770,454" fill="none" stroke="#2F7F74" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="925" y="366" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#215951" text-anchor="middle" font-weight="bold">90 and above: A</text>
+<path d="M150,430L1110,430" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1110,418 L1132,430 L1110,442 Z" fill="#5C4B3E"/>
+<path d="M136,448 L146,412 M154,448 L164,412" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,418L150,442" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M305,418L305,442" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460,418L460,442" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M615,418L615,442" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M770,418L770,442" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M925,418L925,442" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1080,418L1080,442" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,425L150,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M181,425L181,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M212,425L212,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M243,425L243,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M274,425L274,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M305,425L305,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M336,425L336,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M367,425L367,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M398,425L398,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M429,425L429,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M460,425L460,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M491,425L491,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M522,425L522,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M553,425L553,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M584,425L584,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M615,425L615,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M646,425L646,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M677,425L677,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M708,425L708,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M739,425L739,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M770,425L770,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M801,425L801,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M832,425L832,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M863,425L863,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M894,425L894,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M925,425L925,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M956,425L956,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M987,425L987,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1018,425L1018,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1049,425L1049,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1080,425L1080,435" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="725.5" y="416.5" width="27" height="27" rx="3" fill="url(#g0)"/>
+<path d="M739,450L739,520" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="739" y="562" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">89: B</text>
+</svg>

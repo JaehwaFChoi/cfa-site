@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#AACBC6"/><stop offset="1" stop-color="#94B5B1"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0C3B6"/><stop offset="1" stop-color="#DBADA0"/></linearGradient>
+<pattern id="g2" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1CCB8"/><rect width="6" height="14" fill="#DB7A45"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="118" y="232" width="560" height="420" rx="26" fill="#000000" opacity=".10"/>
+<rect x="110" y="220" width="560" height="420" rx="26" fill="url(#g0)"/>
+<rect x="110" y="220" width="560" height="420" rx="26" fill="none" stroke="#2D796E" stroke-width="4"/>
+<rect x="160" y="340" width="26" height="26" rx="5" fill="#FFFFFF" stroke="#9C8C7E" stroke-width="3"/>
+<path d="M200,353h260" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160" y="386" width="26" height="26" rx="5" fill="#FFFFFF" stroke="#9C8C7E" stroke-width="3"/>
+<path d="M200,399h260" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160" y="432" width="26" height="26" rx="5" fill="#FFFFFF" stroke="#9C8C7E" stroke-width="3"/>
+<path d="M200,445h260" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160" y="478" width="26" height="26" rx="5" fill="#FFFFFF" stroke="#9C8C7E" stroke-width="3"/>
+<path d="M200,491h260" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160" y="524" width="26" height="26" rx="5" fill="#FFFFFF" stroke="#9C8C7E" stroke-width="3"/>
+<path d="M200,537h260" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="538" y="172" width="560" height="420" rx="26" fill="#000000" opacity=".10"/>
+<rect x="530" y="160" width="560" height="420" rx="26" fill="url(#g1)"/>
+<rect x="530" y="160" width="560" height="420" rx="26" fill="none" stroke="#CE6446" stroke-width="4" stroke-dasharray="16 10"/>
+<rect x="530" y="220" width="140" height="360" rx="0" fill="url(#g2)"/>
+<rect x="530" y="220" width="140" height="360" rx="0" fill="none" stroke="#2B1E16" stroke-width="4"/>
+<rect x="564" y="270" width="72" height="46" rx="8" fill="#FFFFFF" stroke="#2B1E16" stroke-width="3"/>
+<rect x="564" y="346" width="72" height="46" rx="8" fill="#FFFFFF" stroke="#2B1E16" stroke-width="3"/>
+<rect x="564" y="422" width="72" height="46" rx="8" fill="#FFFFFF" stroke="#2B1E16" stroke-width="3"/>
+<rect x="564" y="498" width="72" height="46" rx="8" fill="#FFFFFF" stroke="#2B1E16" stroke-width="3"/>
+<rect x="730" y="280" width="26" height="26" rx="5" fill="#FFFFFF" stroke="#9C8C7E" stroke-width="3"/>
+<path d="M770,293h260" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="730" y="326" width="26" height="26" rx="5" fill="#FFFFFF" stroke="#9C8C7E" stroke-width="3"/>
+<path d="M770,339h260" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="730" y="372" width="26" height="26" rx="5" fill="#FFFFFF" stroke="#9C8C7E" stroke-width="3"/>
+<path d="M770,385h260" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="730" y="418" width="26" height="26" rx="5" fill="#FFFFFF" stroke="#9C8C7E" stroke-width="3"/>
+<path d="M770,431h260" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="730" y="464" width="26" height="26" rx="5" fill="#FFFFFF" stroke="#9C8C7E" stroke-width="3"/>
+<path d="M770,477h260" fill="none" stroke="#D8CFC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="300" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="start" font-weight="bold">Form A</text>
+<text x="1050" y="240" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="end" font-weight="bold">Form B</text>
+<ellipse cx="600" cy="586" rx="6" ry="6" fill="#5C4B3E"/>
+<path d="M600,586L600,720" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="610" y="732.96" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start">anchor items</text>
+</svg>

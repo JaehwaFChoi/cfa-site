@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B1CFCA"/><stop offset="1" stop-color="#A2C0BB"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8AB7B1"/><stop offset="1" stop-color="#7AA7A2"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#639F97"/><stop offset="1" stop-color="#549087"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B877C"/><stop offset="1" stop-color="#2C776D"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="60" y="595" width="1080" height="125" rx="0" fill="url(#g0)"/>
+<path d="M60,595L330,595" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="330" y="470" width="810" height="125" rx="0" fill="url(#g1)"/>
+<path d="M330,470L560,470" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="560" y="345" width="580" height="125" rx="0" fill="url(#g2)"/>
+<path d="M560,345L840,345" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="840" y="220" width="300" height="125" rx="0" fill="url(#g3)"/>
+<path d="M840,220L1140,220" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="195" y="533" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">1. the middle or</text>
+<text x="195" y="573" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">most common</text>
+<text x="445" y="408" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">2. add up</text>
+<text x="445" y="448" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">and divide</text>
+<text x="700" y="283" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">3. a balance point</text>
+<text x="700" y="323" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">or fair share</text>
+<text x="990" y="118" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">4. one summary</text>
+<text x="990" y="158" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">among several,</text>
+<text x="990" y="198" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">sensitive to outliers</text>
+</svg>

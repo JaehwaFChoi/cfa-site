@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9CA2AA"/><stop offset="1" stop-color="#7E848C"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#828890"/><stop offset="1" stop-color="#636971"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6E747E"/><stop offset="1" stop-color="#555B65"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3D47A"/><stop offset="1" stop-color="#DABA60"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M393,190L793.57,343.7" fill="none" stroke="#9C8C7E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M810,350L778.97,354.12L789.68,326.18Z" fill="#9C8C7E"/>
+<g transform="translate(559.8,254) rotate(20.99) scale(1.5,1.5)" >
+<path d="M-14 -30 L14 -30 L14 -21 L-6 -21 L-6 -12 L-14 -12 Z" fill="url(#g0)"/>
+<path d="M-14 30 L14 30 L14 21 L-6 21 L-6 12 L-14 12 Z" fill="url(#g0)"/>
+<rect x="-24" y="-30" width="10" height="60" rx="3" fill="url(#g1)"/>
+<rect x="2" y="-44" width="8" height="20" rx="2" fill="url(#g2)"/>
+<rect x="-6" y="-52" width="20" height="9" rx="3" fill="url(#g3)"/>
+<rect x="-4" y="-12" width="16" height="6" rx="2" fill="#5E6570"/>
+<rect x="-4" y="6" width="16" height="6" rx="2" fill="#5E6570"/>
+</g>
+<path d="M393,400L774.8,400" fill="none" stroke="#D9694A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M810,400L755,429.92L755,370.08Z" fill="#D9694A"/>
+<path d="M393,610L793.57,456.3" fill="none" stroke="#9C8C7E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M810,450L789.68,473.82L778.97,445.88Z" fill="#9C8C7E"/>
+<g transform="translate(559.8,546) rotate(-20.99) scale(1.5,1.5)" >
+<path d="M-14 -30 L14 -30 L14 -21 L-6 -21 L-6 -12 L-14 -12 Z" fill="url(#g0)"/>
+<path d="M-14 30 L14 30 L14 21 L-6 21 L-6 12 L-14 12 Z" fill="url(#g0)"/>
+<rect x="-24" y="-30" width="10" height="60" rx="3" fill="url(#g1)"/>
+<rect x="2" y="-44" width="8" height="20" rx="2" fill="url(#g2)"/>
+<rect x="-6" y="-52" width="20" height="9" rx="3" fill="url(#g3)"/>
+<rect x="-4" y="-12" width="16" height="6" rx="2" fill="#5E6570"/>
+<rect x="-4" y="6" width="16" height="6" rx="2" fill="#5E6570"/>
+</g>
+<rect x="99" y="144" width="290" height="108" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="95" y="136" width="290" height="108" rx="18" fill="#FFFFFF"/>
+<path d="M95,154a18,18 0 0 1 18,-18h254a18,18 0 0 1 18,18v-4v0h-290Z" fill="#9C8C7E"/>
+<rect x="95" y="136" width="290" height="108" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="240" y="204" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">area</text>
+<rect x="99" y="354" width="290" height="108" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="95" y="346" width="290" height="108" rx="18" fill="#FFFFFF"/>
+<path d="M95,364a18,18 0 0 1 18,-18h254a18,18 0 0 1 18,18v-4v0h-290Z" fill="#D9694A"/>
+<rect x="95" y="346" width="290" height="108" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="240" y="414" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">bedrooms</text>
+<rect x="99" y="564" width="290" height="108" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="95" y="556" width="290" height="108" rx="18" fill="#FFFFFF"/>
+<path d="M95,574a18,18 0 0 1 18,-18h254a18,18 0 0 1 18,18v-4v0h-290Z" fill="#9C8C7E"/>
+<rect x="95" y="556" width="290" height="108" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="240" y="624" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">roof age</text>
+<rect x="824" y="338" width="280" height="140" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="820" y="330" width="280" height="140" rx="18" fill="#F6EFE2"/>
+<path d="M820,348a18,18 0 0 1 18,-18h244a18,18 0 0 1 18,18v-4v0h-280Z" fill="#2F7F74"/>
+<rect x="820" y="330" width="280" height="140" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="960" y="415" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#2B1E16" text-anchor="middle" font-weight="bold">price</text>
+<text x="600" y="150" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">held constant</text>
+<text x="600" y="690" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">held constant</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="74" y="418" width="280" height="120" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="70" y="410" width="280" height="120" rx="18" fill="#E9F2EF"/>
+<rect x="70" y="410" width="280" height="120" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="210" y="461" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">family</text>
+<text x="210" y="503" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">background</text>
+<rect x="469" y="150" width="270" height="96" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="465" y="142" width="270" height="96" rx="18" fill="#F6EFE2"/>
+<rect x="465" y="142" width="270" height="96" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="600" y="202" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">reading time</text>
+<rect x="874" y="430" width="240" height="96" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="870" y="422" width="240" height="96" rx="18" fill="#FBEDE7"/>
+<rect x="870" y="422" width="240" height="96" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<text x="990" y="482" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">learning</text>
+<path d="M300,408L457.18,260.06" fill="none" stroke="#2F7F74" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M470,248L460.23,277.74L439.72,255.95Z" fill="#2F7F74"/>
+<path d="M730,248L887.55,405.55" fill="none" stroke="#2F7F74" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M900,418L869.98,409.13L891.13,387.98Z" fill="#2F7F74"/>
+<path d="M352,470L850,470" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M866,470L841,483.6L841,456.4Z" fill="#5C4B3E"/>
+<text x="345" y="300" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">0.5</text>
+<text x="855" y="300" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">0.4</text>
+<text x="600" y="452" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#5C4B3E" text-anchor="middle" font-weight="bold">0.10</text>
+<rect x="270" y="590" width="660" height="84" rx="14" fill="#F6EFE2"/>
+<text x="600" y="646" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#2B1E16" text-anchor="middle" font-weight="bold">indirect: 0.5 × 0.4 = 0.20</text>
+</svg>

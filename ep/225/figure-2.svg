@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="96" y="110" width="672" height="564" rx="6" fill="#FFFFFF"/>
+<path d="M241.6,280 L204.4,340 L254,410 L192,480 L229.2,550 L179.6,610 L204.4,650 L750,650 L750,280Z" fill="#E3EDD2"/>
+<path d="M241.6,280 L204.4,340 L254,410 L192,480 L229.2,550 L179.6,610 L204.4,650 L130,650 L130,280Z" fill="#CFE3EC"/>
+<path d="M241.6,280C235.4,290 202.33,318.33 204.4,340C206.47,361.67 256.07,386.67 254,410C251.93,433.33 196.13,456.67 192,480C187.87,503.33 231.27,528.33 229.2,550C227.13,571.67 183.73,593.33 179.6,610C175.47,626.67 200.27,643.33 204.4,650" fill="none" stroke="#5C6E7C" stroke-width="4.96" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M292.75,385L314.45,340L336.15,385" fill="none" stroke="#5C6E7C" stroke-width="4.34" stroke-linejoin="round"/>
+<path d="M326.85,400L348.55,355L370.25,400" fill="none" stroke="#5C6E7C" stroke-width="4.34" stroke-linejoin="round"/>
+<path d="M360.95,385L382.65,340L404.35,385" fill="none" stroke="#5C6E7C" stroke-width="4.34" stroke-linejoin="round"/>
+<path d="M395.05,400L416.75,355L438.45,400" fill="none" stroke="#5C6E7C" stroke-width="4.34" stroke-linejoin="round"/>
+<path d="M536.1,485L557.8,440L579.5,485" fill="none" stroke="#5C6E7C" stroke-width="4.34" stroke-linejoin="round"/>
+<path d="M570.2,500L591.9,455L613.6,500" fill="none" stroke="#5C6E7C" stroke-width="4.34" stroke-linejoin="round"/>
+<path d="M604.3,485L626,440L647.7,485" fill="none" stroke="#5C6E7C" stroke-width="4.34" stroke-linejoin="round"/>
+<path d="M638.4,500L660.1,455L681.8,500" fill="none" stroke="#5C6E7C" stroke-width="4.34" stroke-linejoin="round"/>
+<path d="M672.5,485L694.2,440L715.9,485" fill="none" stroke="#5C6E7C" stroke-width="4.34" stroke-linejoin="round"/>
+<path d="M514.4,310C507.17,320.83 473.07,353.33 471,375C468.93,396.67 509.23,419.17 502,440C494.77,460.83 446.2,478.33 427.6,500C409,521.67 409,548.33 390.4,570C371.8,591.67 328.4,620 316,630" fill="none" stroke="#4F86B5" stroke-width="8.68" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M167.2,280L725.2,280" fill="none" stroke="#AEB6BE" stroke-width="2.48" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<rect x="96" y="110" width="672" height="564" rx="6" fill="none" stroke="#9AA8B4" stroke-width="2.5"/>
+<rect x="108" y="119" width="672" height="564" rx="6" fill="#FFFFFF" opacity=".14"/>
+<rect x="108" y="119" width="672" height="564" rx="6" fill="none" stroke="#9AA8B4" stroke-width="2.5"/>
+<rect x="120" y="128" width="672" height="564" rx="6" fill="#FFFFFF" opacity=".14"/>
+<rect x="120" y="128" width="672" height="564" rx="6" fill="none" stroke="#9AA8B4" stroke-width="2.5"/>
+<rect x="132" y="137" width="672" height="564" rx="6" fill="#FFFFFF" opacity=".14"/>
+<rect x="132" y="137" width="672" height="564" rx="6" fill="none" stroke="#9AA8B4" stroke-width="2.5"/>
+<path d="M514.4,310C507.17,320.83 473.07,353.33 471,375C468.93,396.67 509.23,419.17 502,440C494.77,460.83 446.2,478.33 427.6,500C409,521.67 409,548.33 390.4,570C371.8,591.67 328.4,620 316,630" fill="none" stroke="#4F86B5" stroke-width="8.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M514.4,310C507.17,320.83 473.07,353.33 471,375C468.93,396.67 509.23,419.17 502,440C494.77,460.83 446.2,478.33 427.6,500C409,521.67 409,548.33 390.4,570C371.8,591.67 328.4,620 316,630" fill="none" stroke="#4F86B5" stroke-width="8.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M514.4,310C507.17,320.83 473.07,353.33 471,375C468.93,396.67 486.5,419.17 502,440C517.5,460.83 557.8,478.33 564,500C570.2,521.67 551.6,548.33 539.2,570C526.8,591.67 497.87,620 489.6,630" fill="none" stroke="#4F86B5" stroke-width="8.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M514.4,310C507.17,320.83 473.07,353.33 471,375C468.93,396.67 486.5,419.17 502,440C517.5,460.83 557.8,478.33 564,500C570.2,521.67 551.6,548.33 539.2,570C526.8,591.67 497.87,620 489.6,630" fill="none" stroke="#4F86B5" stroke-width="8.7" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="365.6" cy="370" rx="120" ry="60" fill="none" stroke="#5C4B3E" stroke-width="4"/>
+<ellipse cx="526.8" cy="500" rx="70" ry="70" fill="none" stroke="#5C4B3E" stroke-width="4"/>
+<ellipse cx="471" cy="210" rx="230" ry="46" fill="none" stroke="#D9694A" stroke-width="5" stroke-dasharray="14 10"/>
+<path d="M485.6,366L830,330" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="840" y="342" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="start" font-weight="bold">consensus</text>
+<path d="M596.8,500L830,520" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="840" y="508" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="start" font-weight="bold">conflicting</text>
+<text x="840" y="552" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="start" font-weight="bold">findings</text>
+<path d="M701,210L830,210" fill="none" stroke="#D9694A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="840" y="223" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="start" font-weight="bold">gap</text>
+</svg>

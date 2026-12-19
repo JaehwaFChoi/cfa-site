@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#639F97"/><stop offset="1" stop-color="#2A7268"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5DB90"/><stop offset="1" stop-color="#DABA60"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M416,150L416,700" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 0"/>
+<path d="M140,300L1060,300" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140,284L140,316" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255,290L255,310" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370,284L370,316" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M485,290L485,310" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600,284L600,316" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M715,290L715,310" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M830,284L830,316" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M945,290L945,310" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1060,284L1060,316" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="278" cy="264" rx="22" ry="22" fill="url(#g0)"/>
+<ellipse cx="347" cy="264" rx="22" ry="22" fill="url(#g0)"/>
+<ellipse cx="416" cy="264" rx="22" ry="22" fill="url(#g1)"/>
+<ellipse cx="485" cy="264" rx="22" ry="22" fill="url(#g0)"/>
+<ellipse cx="554" cy="264" rx="22" ry="22" fill="url(#g0)"/>
+<path d="M416.0 322 L396.0 358 L436.0 358 Z" fill="#D9694A"/>
+<text x="1060" y="200" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="end" font-weight="bold">median 12, mean 12</text>
+<path d="M140,590L1060,590" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140,574L140,606" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255,580L255,600" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370,574L370,606" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M485,580L485,600" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600,574L600,606" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M715,580L715,600" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M830,574L830,606" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M945,580L945,600" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1060,574L1060,606" fill="none" stroke="#9C8C7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="278" cy="554" rx="22" ry="22" fill="url(#g0)"/>
+<ellipse cx="347" cy="554" rx="22" ry="22" fill="url(#g0)"/>
+<ellipse cx="416" cy="554" rx="22" ry="22" fill="url(#g1)"/>
+<ellipse cx="485" cy="554" rx="22" ry="22" fill="url(#g0)"/>
+<ellipse cx="1060" cy="554" rx="22" ry="22" fill="url(#g0)"/>
+<path d="M517.1999999999999 612 L497.19999999999993 648 L537.1999999999999 648 Z" fill="#D9694A"/>
+<text x="1060" y="490" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="end" font-weight="bold">median 12, mean 16.4</text>
+</svg>

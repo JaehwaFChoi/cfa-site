@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+<pattern id="g1" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1C6BA"/><rect width="6" height="14" fill="#D9694A"/></pattern>
+<radialGradient id="g2" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M130,300L1070,300" fill="none" stroke="#D8CFC4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="712.8" cy="300" rx="9" ry="9" fill="url(#g0)"/>
+<ellipse cx="741" cy="300" rx="9" ry="9" fill="url(#g0)"/>
+<ellipse cx="769.2" cy="300" rx="9" ry="9" fill="url(#g0)"/>
+<ellipse cx="788" cy="300" rx="9" ry="9" fill="url(#g0)"/>
+<ellipse cx="835" cy="300" rx="9" ry="9" fill="url(#g0)"/>
+<path d="M756.1999999999999 256 L782.1999999999999 256 L769.1999999999999 276 Z" fill="#2B1E16"/>
+<text x="610" y="230" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle">0.62, 0.65, 0.68, 0.70, 0.75: mean 0.68</text>
+<path d="M130,510L1070,510" fill="none" stroke="#D8CFC4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="412" y="494" width="564" height="32" rx="8" fill="url(#g1)"/>
+<rect x="412" y="494" width="564" height="32" rx="8" fill="none" stroke="#D9694A" stroke-width="3" stroke-dasharray="12 8"/>
+<rect x="399.4" y="497.4" width="25.2" height="25.2" rx="3" fill="url(#g2)"/>
+<rect x="963.4" y="497.4" width="25.2" height="25.2" rx="3" fill="url(#g2)"/>
+<text x="694" y="460" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle">0.30 to 0.90</text>
+<path d="M130,650L1070,650" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130,638L130,662" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="702" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">0</text>
+<path d="M1070,638L1070,662" fill="none" stroke="#5C4B3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1070" y="702" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">1</text>
+<path d="M130,320L130,630" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
+<path d="M1070,320L1070,630" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
+<path d="M130,530L130,630" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
+<path d="M1070,530L1070,630" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
+<text x="600" y="702" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#5C4B3E" text-anchor="middle">proportion correct</text>
+</svg>

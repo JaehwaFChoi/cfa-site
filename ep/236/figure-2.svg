@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#6DA59E"/><stop offset="1" stop-color="#2A7268"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#E49680"/><stop offset="1" stop-color="#C35E43"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="186" y="671.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">0</text>
+<path d="M200,530H1100" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="186" y="541.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">10</text>
+<path d="M200,400H1100" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="186" y="411.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">20</text>
+<path d="M200,270H1100" fill="none" stroke="#D8CFC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="186" y="281.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">30</text>
+<path d="M200,264V660H1106" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="222" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">minutes of protest</text>
+<path d="M232.14,335L296.43,270L360.71,400L425,296" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="232.14" cy="335" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="296.43" cy="270" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="360.71" cy="400" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="425" cy="296" rx="12" ry="12" fill="url(#g0)"/>
+<text x="328.57" y="112" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#2B1E16" text-anchor="middle" font-weight="bold">A</text>
+<text x="328.57" y="166" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">no story</text>
+<path d="M457.14,78V660" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 9"/>
+<path d="M489.29,465L553.57,530L617.86,582L682.14,595" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="478.49" y="454.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<rect x="542.77" y="519.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<rect x="607.06" y="571.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<rect x="671.34" y="584.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<text x="585.71" y="112" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#2B1E16" text-anchor="middle" font-weight="bold">B</text>
+<text x="585.71" y="166" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">story</text>
+<path d="M714.29,78V660" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 9"/>
+<path d="M746.43,504L810.71,426L875,374" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="746.43" cy="504" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="810.71" cy="426" rx="12" ry="12" fill="url(#g0)"/>
+<ellipse cx="875" cy="374" rx="12" ry="12" fill="url(#g0)"/>
+<text x="810.71" y="112" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#2B1E16" text-anchor="middle" font-weight="bold">A</text>
+<text x="810.71" y="166" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">no story</text>
+<path d="M907.14,78V660" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 9"/>
+<path d="M939.29,543L1003.57,595L1067.86,608" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="928.49" y="532.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<rect x="992.77" y="584.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<rect x="1057.06" y="597.2" width="21.6" height="21.6" rx="3" fill="url(#g1)"/>
+<text x="1003.57" y="112" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#2B1E16" text-anchor="middle" font-weight="bold">B</text>
+<text x="1003.57" y="166" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">story</text>
+</svg>

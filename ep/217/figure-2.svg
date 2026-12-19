@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<pattern id="g0" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F1C6BA"/><rect width="6" height="14" fill="#D9694A"/></pattern>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#448C82"/><stop offset="1" stop-color="#2B756B"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="300" y="110" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">bar chart: categories</text>
+<rect x="70" y="368" width="100" height="252" rx="0" fill="url(#g0)"/>
+<text x="120" y="664" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">lemon</text>
+<rect x="212" y="242" width="100" height="378" rx="0" fill="url(#g0)"/>
+<text x="262" y="664" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">cherry</text>
+<rect x="354" y="452" width="100" height="168" rx="0" fill="url(#g0)"/>
+<text x="404" y="664" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">grape</text>
+<rect x="496" y="326" width="100" height="294" rx="0" fill="url(#g0)"/>
+<text x="546" y="664" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">mint</text>
+<path d="M54,620L612,620" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M632,90L632,700" fill="none" stroke="#D8CFC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="880" y="110" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">histogram:</text>
+<text x="880" y="154" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="middle" font-weight="bold">class intervals</text>
+<rect x="680" y="410" width="124" height="210" rx="0" fill="url(#g1)"/>
+<rect x="680" y="410" width="124" height="210" rx="0" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="804" y="242" width="124" height="378" rx="0" fill="url(#g1)"/>
+<rect x="804" y="242" width="124" height="378" rx="0" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="928" y="368" width="124" height="252" rx="0" fill="url(#g1)"/>
+<rect x="928" y="368" width="124" height="252" rx="0" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M664,620L1068,620" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M680,620L680,634" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="680" y="670" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">110</text>
+<path d="M804,620L804,634" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="804" y="670" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">120</text>
+<path d="M928,620L928,634" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="928" y="670" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">130</text>
+<path d="M1052,620L1052,634" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1052" y="670" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="middle">140</text>
+<text x="1082" y="670" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">cm</text>
+</svg>

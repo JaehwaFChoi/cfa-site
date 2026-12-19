@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6EFE2"/><stop offset="1" stop-color="#E7E1D4"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="150" y="66" width="300" height="64" rx="32" fill="url(#g0)" stroke="#D8CFC4" stroke-width="3"/>
+<text x="300" y="110" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">responses</text>
+<rect x="150" y="690" width="300" height="64" rx="32" fill="url(#g0)" stroke="#D8CFC4" stroke-width="3"/>
+<text x="300" y="734" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">use</text>
+<path d="M300,132V160" fill="none" stroke="#5C4B3E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300,656V688" fill="none" stroke="#5C4B3E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="150" y="164" width="300" height="96" rx="48" fill="none" stroke="#5C4B3E" stroke-width="15" stroke-dasharray="None"/>
+<path d="M300,248V306" fill="none" stroke="#5C4B3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300" y="224" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">scoring</text>
+<path d="M460,212L504,212" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="224" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">rubrics, trained raters</text>
+<rect x="150" y="294" width="300" height="96" rx="48" fill="none" stroke="#5C4B3E" stroke-width="15" stroke-dasharray="None"/>
+<path d="M300,378V436" fill="none" stroke="#5C4B3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300" y="354" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">generalization</text>
+<path d="M460,342L504,342" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="354" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">reliability, enough items</text>
+<rect x="150" y="424" width="300" height="96" rx="48" fill="none" stroke="#5C4B3E" stroke-width="15" stroke-dasharray="None"/>
+<path d="M300,508V566" fill="none" stroke="#5C4B3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300" y="484" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">extrapolation</text>
+<path d="M460,472L504,472" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="484" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">relations with teacher ratings</text>
+<rect x="150" y="554" width="300" height="96" rx="48" fill="none" stroke="#5C4B3E" stroke-width="15" stroke-dasharray="None"/>
+<text x="300" y="614" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">decision</text>
+<path d="M460,602L504,602" fill="none" stroke="#9C8C7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="614" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="start">a defensible cut point</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<radialGradient id="g0"><stop offset="0" stop-color="#2F7F74" stop-opacity="0.18"/><stop offset="1" stop-color="#2F7F74" stop-opacity="0"/></radialGradient>
+<radialGradient id="g1" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#BDD6D3"/><stop offset="1" stop-color="#91B1AD"/></radialGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="300" y="116" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">seen: the responses</text>
+<path d="M600.27,499.41L350.53,261.18" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M343,254L360.86,258.82L348.66,271.61Z" fill="#5C4B3E"/>
+<path d="M617.01,484.76L455.12,262.41" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M449,254L465.71,261.93L451.42,272.34Z" fill="#5C4B3E"/>
+<path d="M643.17,470.18L558.93,263.63" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M555,254L569.32,265.71L552.95,272.39Z" fill="#5C4B3E"/>
+<path d="M679.18,461.47L661.91,264.36" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M661,254L671.22,269.42L653.61,270.96Z" fill="#5C4B3E"/>
+<path d="M718.1,464.22L764.64,264.13" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M767,254L771.93,271.83L754.71,267.82Z" fill="#5C4B3E"/>
+<path d="M750,476.48L867.97,263.1" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M873,254L872.87,272.5L857.4,263.94Z" fill="#5C4B3E"/>
+<path d="M771.55,491.59L972.16,261.83" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M979,254L974.97,272.05L961.65,260.43Z" fill="#5C4B3E"/>
+<path d="M785.04,505.36L1077.03,260.68" fill="none" stroke="#5C4B3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1085,254L1078.22,271.21L1066.87,257.66Z" fill="#5C4B3E"/>
+<rect x="304" y="158" width="86" height="92" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="300" y="150" width="86" height="92" rx="18" fill="#FFFFFF"/>
+<rect x="300" y="150" width="86" height="92" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<path d="M322.3,196.0 L337.48,211.18 L366.0,178.52" fill="none" stroke="#2F7F74" stroke-width="7.36" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="410" y="158" width="86" height="92" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="406" y="150" width="86" height="92" rx="18" fill="#FFFFFF"/>
+<rect x="406" y="150" width="86" height="92" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<path d="M428.3,196.0 L443.48,211.18 L472.0,178.52" fill="none" stroke="#2F7F74" stroke-width="7.36" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="516" y="158" width="86" height="92" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="512" y="150" width="86" height="92" rx="18" fill="#FFFFFF"/>
+<rect x="512" y="150" width="86" height="92" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<path d="M538.44,179.44 L571.56,212.56 M571.56,179.44 L538.44,212.56" fill="none" stroke="#D9694A" stroke-width="7.36" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="622" y="158" width="86" height="92" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="618" y="150" width="86" height="92" rx="18" fill="#FFFFFF"/>
+<rect x="618" y="150" width="86" height="92" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<path d="M640.3,196.0 L655.48,211.18 L684.0,178.52" fill="none" stroke="#2F7F74" stroke-width="7.36" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="728" y="158" width="86" height="92" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="724" y="150" width="86" height="92" rx="18" fill="#FFFFFF"/>
+<rect x="724" y="150" width="86" height="92" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<path d="M746.3,196.0 L761.48,211.18 L790.0,178.52" fill="none" stroke="#2F7F74" stroke-width="7.36" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="834" y="158" width="86" height="92" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="830" y="150" width="86" height="92" rx="18" fill="#FFFFFF"/>
+<rect x="830" y="150" width="86" height="92" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<path d="M856.44,179.44 L889.56,212.56 M889.56,179.44 L856.44,212.56" fill="none" stroke="#D9694A" stroke-width="7.36" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="940" y="158" width="86" height="92" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="936" y="150" width="86" height="92" rx="18" fill="#FFFFFF"/>
+<rect x="936" y="150" width="86" height="92" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<path d="M958.3,196.0 L973.48,211.18 L1002.0,178.52" fill="none" stroke="#2F7F74" stroke-width="7.36" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1046" y="158" width="86" height="92" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="1042" y="150" width="86" height="92" rx="18" fill="#FFFFFF"/>
+<rect x="1042" y="150" width="86" height="92" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<path d="M1064.3,196.0 L1079.48,211.18 L1108.0,178.52" fill="none" stroke="#2F7F74" stroke-width="7.36" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="690" cy="585" rx="144" ry="144" fill="url(#g0)"/>
+<ellipse cx="690" cy="585" rx="118" ry="118" fill="url(#g1)"/>
+<text x="848" y="597" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">hidden: the trait</text>
+<path d="M310,268 C200,438 260,635 558,595" fill="none" stroke="#D9694A" stroke-width="14" stroke-dasharray="22 15"/>
+<path d="M558.0,595.0 L520.5,623.7 L514.5,576.5 Z" fill="#D9694A"/>
+<text x="52" y="470" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">inference</text>
+</svg>

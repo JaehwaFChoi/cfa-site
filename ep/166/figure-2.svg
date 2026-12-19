@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DE6860"/><stop offset="1" stop-color="#C84C44"/></linearGradient>
+<pattern id="g1" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F6D4D2"/><rect width="6" height="14" fill="#C34B43"/></pattern>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EB9752"/><stop offset="1" stop-color="#D57E35"/></linearGradient>
+<pattern id="g3" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#F9E2CE"/><rect width="6" height="14" fill="#D17B34"/></pattern>
+<linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2CF60"/><stop offset="1" stop-color="#DDB944"/></linearGradient>
+<pattern id="g5" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#FBF2D2"/><rect width="6" height="14" fill="#D8B543"/></pattern>
+<linearGradient id="g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FB47C"/><stop offset="1" stop-color="#549C62"/></linearGradient>
+<pattern id="g7" patternUnits="userSpaceOnUse" width="14" height="14" patternTransform="rotate(45)"><rect width="14" height="14" fill="#D6EADA"/><rect width="6" height="14" fill="#52995F"/></pattern>
+<linearGradient id="g8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6495CD"/><stop offset="1" stop-color="#497BB6"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<text x="176" y="621.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">0</text>
+<text x="176" y="454.85" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">20</text>
+<text x="176" y="288.19" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">40</text>
+<text x="176" y="121.52" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#5C4B3E" text-anchor="end">60</text>
+<path d="M190,104V610H956" fill="none" stroke="#5C4B3E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="229.69" y="276.67" width="96" height="333.33" rx="0" fill="url(#g0)"/>
+<rect x="229.69" y="176.67" width="96" height="100" rx="0" fill="url(#g1)"/>
+<text x="277.69" y="160.67" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">+12</text>
+<text x="277.69" y="662" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">red</text>
+<text x="277.69" y="702" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">52</text>
+<rect x="375.85" y="293.33" width="96" height="316.67" rx="0" fill="url(#g2)"/>
+<rect x="375.85" y="276.67" width="96" height="16.67" rx="0" fill="url(#g3)"/>
+<rect x="375.8461538461539" y="276.6666666666667" width="96" height="16.666666666666686" fill="none" stroke="#D17B34" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="423.85" y="260.67" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">−2</text>
+<text x="423.85" y="662" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">orange</text>
+<text x="423.85" y="702" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">38</text>
+<rect x="522" y="276.67" width="96" height="333.33" rx="0" fill="url(#g4)"/>
+<rect x="522" y="268.33" width="96" height="8.33" rx="0" fill="url(#g5)"/>
+<text x="570" y="252.33" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">+1</text>
+<text x="570" y="662" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">yellow</text>
+<text x="570" y="702" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">41</text>
+<rect x="668.15" y="368.33" width="96" height="241.67" rx="0" fill="url(#g6)"/>
+<rect x="668.15" y="276.67" width="96" height="91.67" rx="0" fill="url(#g7)"/>
+<rect x="668.1538461538462" y="276.6666666666667" width="96" height="91.66666666666669" fill="none" stroke="#52995F" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="716.15" y="260.67" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">−11</text>
+<text x="716.15" y="662" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">green</text>
+<text x="716.15" y="702" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">29</text>
+<rect x="814.31" y="276.67" width="96" height="333.33" rx="0" fill="url(#g8)"/>
+<text x="862.31" y="260.67" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="middle" font-weight="bold">0</text>
+<text x="862.31" y="662" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle">blue</text>
+<text x="862.31" y="702" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2B1E16" text-anchor="middle" font-weight="bold">40</text>
+<path d="M197.31,276.67L942.69,276.67" fill="none" stroke="#2B1E16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 8"/>
+<text x="960.69" y="288.67" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#2B1E16" text-anchor="start" font-weight="bold">expected 40</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="734" y="178" width="300" height="320" rx="18" fill="#2B1E16" opacity=".08"/>
+<rect x="730" y="170" width="300" height="320" rx="18" fill="#FFFFFF"/>
+<rect x="730" y="170" width="300" height="320" rx="18" fill="none" stroke="#D8CFC4" stroke-width="2"/>
+<rect x="761" y="211" width="18" height="18" rx="3" fill="#9C8C7E"/>
+<rect x="816" y="211" width="18" height="18" rx="3" fill="#9C8C7E"/>
+<rect x="871" y="211" width="18" height="18" rx="3" fill="#9C8C7E"/>
+<rect x="926" y="211" width="18" height="18" rx="3" fill="#9C8C7E"/>
+<rect x="981" y="211" width="18" height="18" rx="3" fill="#9C8C7E"/>
+<rect x="761" y="273" width="18" height="18" rx="3" fill="#9C8C7E"/>
+<rect x="805" y="273" width="18" height="18" rx="3" fill="#9C8C7E"/>
+<rect x="849" y="273" width="18" height="18" rx="3" fill="#9C8C7E"/>
+<rect x="893" y="273" width="18" height="18" rx="3" fill="#9C8C7E"/>
+<rect x="937" y="273" width="18" height="18" rx="3" fill="#9C8C7E"/>
+<rect x="981" y="273" width="18" height="18" rx="3" fill="#9C8C7E"/>
+<rect x="748" y="322" width="264" height="44" rx="8" fill="#FBE3DA"/>
+<rect x="761" y="335" width="18" height="18" rx="3" fill="#2B1E16"/>
+<rect x="797.67" y="335" width="18" height="18" rx="3" fill="#2B1E16"/>
+<rect x="834.33" y="335" width="18" height="18" rx="3" fill="#2B1E16"/>
+<rect x="871" y="335" width="18" height="18" rx="3" fill="#2B1E16"/>
+<rect x="907.67" y="335" width="18" height="18" rx="3" fill="#2B1E16"/>
+<rect x="944.33" y="335" width="18" height="18" rx="3" fill="#2B1E16"/>
+<rect x="981" y="335" width="18" height="18" rx="3" fill="#2B1E16"/>
+<rect x="748" y="384" width="264" height="44" rx="8" fill="#FBE3DA"/>
+<rect x="761" y="397" width="18" height="18" rx="3" fill="#2B1E16"/>
+<rect x="792.43" y="397" width="18" height="18" rx="3" fill="#2B1E16"/>
+<rect x="823.86" y="397" width="18" height="18" rx="3" fill="#2B1E16"/>
+<rect x="855.29" y="397" width="18" height="18" rx="3" fill="#2B1E16"/>
+<rect x="886.71" y="397" width="18" height="18" rx="3" fill="#2B1E16"/>
+<rect x="918.14" y="397" width="18" height="18" rx="3" fill="#2B1E16"/>
+<rect x="949.57" y="397" width="18" height="18" rx="3" fill="#2B1E16"/>
+<rect x="981" y="397" width="18" height="18" rx="3" fill="#2B1E16"/>
+<text x="880" y="550" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#2B1E16" text-anchor="middle" font-weight="bold">2 more lines</text>
+<text x="70" y="170" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">new glasses:</text>
+<text x="70" y="214" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2F7F74" text-anchor="start" font-weight="bold">treatment</text>
+<path d="M470,176L698.14,244.44" fill="none" stroke="#2F7F74" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M715,249.5L684.36,255.93L692.96,227.27Z" fill="#2F7F74"/>
+<text x="70" y="400" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">remembered letters:</text>
+<text x="70" y="444" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#D9694A" text-anchor="start" font-weight="bold">testing</text>
+<path d="M470,406L698.19,335.21" fill="none" stroke="#D9694A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M715,330L693.17,352.44L684.3,323.86Z" fill="#D9694A"/>
+<text x="70" y="630" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#2B1E16" text-anchor="start" font-weight="bold">chart moved closer:</text>
+<text x="70" y="674" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#4F86B5" text-anchor="start" font-weight="bold">instrumentation</text>
+<path d="M470,636L702.05,422.42" fill="none" stroke="#4F86B5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M715,410.5L704.9,440.13L684.63,418.12Z" fill="#4F86B5"/>
+</svg>
