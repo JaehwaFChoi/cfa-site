@@ -26,3 +26,6 @@ figure.art figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted
 figure.video { margin: 1.2em 0 1.8em; }
 figure.video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 6px; background: #000; }
 figure.video figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); margin-top: 6px; }
+figure.photo { margin: 1em 0 1.4em; }
+figure.photo img { display: block; width: 100%; height: auto; border-radius: 6px; background: #222; }
+figure.photo figcaption { font: 13px/1.4 system-ui, sans-serif; color: var(--muted); margin-top: 4px; text-align: right; }
