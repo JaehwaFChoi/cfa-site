@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4E9289"/><stop offset="1" stop-color="#2A7268"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E08E61"/><stop offset="1" stop-color="#C56E3E"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DF8065"/><stop offset="1" stop-color="#C35E43"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6998C0"/><stop offset="1" stop-color="#4779A3"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<g transform="translate(270,130) rotate(0) scale(0.8,0.8)" >
+<path d="M-230,30C-190,70 -150,0 -84,0" fill="none" stroke="#5C4B3E" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-90" y="-52" width="110" height="104" rx="22" fill="url(#g0)" stroke="#5C4B3E" stroke-width="7"/>
+<rect x="20" y="-35" width="60" height="18" rx="4" fill="#B9C2C9" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="20" y="17" width="60" height="18" rx="4" fill="#B9C2C9" stroke="#5C4B3E" stroke-width="5"/>
+</g>
+<g transform="translate(480,130) rotate(0) scale(0.9,0.9)" >
+<rect x="-56" y="-62" width="96" height="124" rx="18" fill="url(#g1)" stroke="#5C4B3E" stroke-width="7"/>
+<rect x="-52" y="-36" width="30" height="20" rx="4" fill="#5C4B3E"/>
+<rect x="-52" y="16" width="30" height="20" rx="4" fill="#5C4B3E"/>
+<rect x="40" y="-34" width="48" height="16" rx="4" fill="#B9C2C9" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="40" y="18" width="48" height="16" rx="4" fill="#B9C2C9" stroke="#5C4B3E" stroke-width="5"/>
+</g>
+<text x="480" y="232" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#DB7A45" text-anchor="middle" font-weight="bold">identity</text>
+<path d="M590,130L647.6,130" fill="none" stroke="#5C4B3E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M670,130L635,149.04L635,110.96Z" fill="#5C4B3E"/>
+<path d="M930,130L762.4,130" fill="none" stroke="#5C4B3E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M740,130L775,110.96L775,149.04Z" fill="#5C4B3E"/>
+<path d="M930,130L1097.6,130" fill="none" stroke="#5C4B3E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1120,130L1085,149.04L1085,110.96Z" fill="#5C4B3E"/>
+<path d="M930,108L930,152" fill="none" stroke="#5C4B3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="930" y="202" font-family="Arial, Helvetica, sans-serif" font-size="50" fill="#2B1E16" text-anchor="middle">0</text>
+<g transform="translate(270,370) rotate(0) scale(0.8,0.8)" >
+<path d="M-230,30C-190,70 -150,0 -84,0" fill="none" stroke="#5C4B3E" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-90" y="-52" width="110" height="104" rx="22" fill="url(#g0)" stroke="#5C4B3E" stroke-width="7"/>
+<rect x="20" y="-35" width="60" height="18" rx="4" fill="#B9C2C9" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="20" y="17" width="60" height="18" rx="4" fill="#B9C2C9" stroke="#5C4B3E" stroke-width="5"/>
+</g>
+<g transform="translate(480,370) rotate(0) scale(0.9,0.9)" >
+<rect x="-56" y="-62" width="96" height="124" rx="18" fill="url(#g2)" stroke="#5C4B3E" stroke-width="7"/>
+<rect x="-52" y="-36" width="30" height="20" rx="4" fill="#5C4B3E"/>
+<rect x="-52" y="16" width="30" height="20" rx="4" fill="#5C4B3E"/>
+<ellipse cx="64" cy="-30" rx="25" ry="11" fill="#B9C2C9" stroke="#5C4B3E" stroke-width="5"/>
+<ellipse cx="64" cy="30" rx="25" ry="11" fill="#B9C2C9" stroke="#5C4B3E" stroke-width="5"/>
+</g>
+<text x="480" y="472" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#D9694A" text-anchor="middle" font-weight="bold">logit</text>
+<path d="M590,370L647.6,370" fill="none" stroke="#5C4B3E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M670,370L635,389.04L635,350.96Z" fill="#5C4B3E"/>
+<path d="M800,370L1060,370" fill="none" stroke="#5C4B3E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M800,344L800,396" fill="none" stroke="#5C4B3E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="800" y="446" font-family="Arial, Helvetica, sans-serif" font-size="50" fill="#2B1E16" text-anchor="middle">0</text>
+<path d="M1060,344L1060,396" fill="none" stroke="#5C4B3E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1060" y="446" font-family="Arial, Helvetica, sans-serif" font-size="50" fill="#2B1E16" text-anchor="middle">1</text>
+<g transform="translate(270,610) rotate(0) scale(0.8,0.8)" >
+<path d="M-230,30C-190,70 -150,0 -84,0" fill="none" stroke="#5C4B3E" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-90" y="-52" width="110" height="104" rx="22" fill="url(#g0)" stroke="#5C4B3E" stroke-width="7"/>
+<rect x="20" y="-35" width="60" height="18" rx="4" fill="#B9C2C9" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="20" y="17" width="60" height="18" rx="4" fill="#B9C2C9" stroke="#5C4B3E" stroke-width="5"/>
+</g>
+<g transform="translate(480,610) rotate(0) scale(0.9,0.9)" >
+<rect x="-56" y="-62" width="96" height="124" rx="18" fill="url(#g3)" stroke="#5C4B3E" stroke-width="7"/>
+<rect x="-52" y="-36" width="30" height="20" rx="4" fill="#5C4B3E"/>
+<rect x="-52" y="16" width="30" height="20" rx="4" fill="#5C4B3E"/>
+<rect x="40" y="-45" width="48" height="14" rx="3" fill="#B9C2C9" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="40" y="-7" width="48" height="14" rx="3" fill="#B9C2C9" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="40" y="31" width="48" height="14" rx="3" fill="#B9C2C9" stroke="#5C4B3E" stroke-width="5"/>
+</g>
+<text x="480" y="712" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#4F86B5" text-anchor="middle" font-weight="bold">log</text>
+<path d="M590,610L647.6,610" fill="none" stroke="#5C4B3E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M670,610L635,629.04L635,590.96Z" fill="#5C4B3E"/>
+<path d="M800,610L1097.6,610" fill="none" stroke="#5C4B3E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1120,610L1085,629.04L1085,590.96Z" fill="#5C4B3E"/>
+<path d="M800,584L800,636" fill="none" stroke="#5C4B3E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="800" y="686" font-family="Arial, Helvetica, sans-serif" font-size="50" fill="#2B1E16" text-anchor="middle">0</text>
+</svg>

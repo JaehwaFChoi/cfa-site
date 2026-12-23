@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Robust Regression is a Judging Panel With a Fence — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Robust Regression is a Judging Panel With a Fence">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Robust Regression is a Judging Panel With a Fence">
+<meta property="og:description" content="Robust Regression is a Judging Panel With a Fence">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/287/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · New episodes</p>
+<h1>Robust Regression is a Judging Panel With a Fence</h1>
+<p class="ep">EP-287</p>
+<figure class="photo"><img src="photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>Photo illustration made with AI.</figcaption></figure>
+<section><h2>The image</h2><p>Imagine a gymnastics meet where five judges score each routine. The panel takes the middle of the scores and sets a fence a fixed distance on either side. A score inside the fence counts as given; a score outside counts as if it sat on the fence. Then the middle is worked out again, the fence moves with it, and so on until the result stops changing.</p><figure class="art"><img src="figure-1.svg" alt="A bowl-shaped curve over a line with two fences. Between the fences the solid curve and a dashed curve labeled least squares are the same. Beyond the fences the solid curve becomes two straight lines while the dashed one bends upward." width="1200" height="800" loading="lazy" decoding="async"><figcaption>Inside the fence the two curves are one. Outside it, the dashed curve climbs ever faster, and the solid one goes on straight.</figcaption></figure></section>
+<section><h2>Mapping</h2><ul>
+<li>the judges' scores and their distances from the middle = observations and their residuals</li>
+<li>the fence's distance, in units of the scores' spread = Huber's tuning constant</li>
+<li>a score inside the fence counting as given = full weight, as in least squares</li>
+<li>a far score counted at the fence, not dropped = a down-weighted outlier whose pull is capped</li>
+<li>recomputing the middle and moving the fence = iteratively reweighted least squares</li>
+</ul></section>
+<section><h2>Watch and listen</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/5oBNW3wgP_4" title="Robust Regression is a Judging Panel With a Fence: Episode video, narrated by an AI clone of the author&#x27;s voice (English)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>English · Episode video, narrated by an AI clone of the author&#x27;s voice · <a href="https://www.youtube.com/watch?v=5oBNW3wgP_4">Watch on YouTube</a></figcaption></figure></section>
+<aside class="book-note"><p>This episode is newer than the first edition of the book and is not in it yet.
+<a href="../../book/">About the book</a></p></aside>
+<nav class="prevnext"><a href="../286/">← Robust Standard Errors is Pricing Melons by Weight</a> <a class="next" href="../288/">Cross-Validation is Quizzing Yourself on Unstudied Flashcards →</a></nav>
+<aside class="backlink"><p>A new episode for the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

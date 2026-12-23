@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="80" y="60" width="460" height="250" rx="16" fill="#E9DFD2" stroke="#5C4B3E" stroke-width="6"/>
+<path d="M310,98.83A105,105 0 1 0 310,271.17A105,105 0 0 1 310,98.83Z" fill="#D9694A" stroke="#2B1E16" stroke-width="6"/>
+<path d="M70,360L550,360" fill="none" stroke="#2B1E16" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="80" y="410" width="460" height="250" rx="16" fill="#FFE08A" stroke="#5C4B3E" stroke-width="6"/>
+<text x="310" y="744" font-family="Arial, Helvetica, sans-serif" font-size="70" fill="#2B1E16" text-anchor="middle" font-weight="bold">part</text>
+<rect x="660" y="60" width="460" height="250" rx="16" fill="#E9DFD2" stroke="#5C4B3E" stroke-width="6"/>
+<path d="M890,98.83A105,105 0 1 0 890,271.17A105,105 0 0 1 890,98.83Z" fill="#D9694A" stroke="#2B1E16" stroke-width="6"/>
+<path d="M650,360L1130,360" fill="none" stroke="#2B1E16" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="660" y="410" width="460" height="250" rx="16" fill="#FFE08A" stroke="#5C4B3E" stroke-width="6"/>
+<ellipse cx="950" cy="535" rx="105" ry="105" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="6" stroke-dasharray="14 12"/>
+<text x="890" y="744" font-family="Arial, Helvetica, sans-serif" font-size="70" fill="#2B1E16" text-anchor="middle" font-weight="bold">partial</text>
+</svg>

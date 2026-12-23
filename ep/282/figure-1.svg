@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#966A50"/><stop offset="1" stop-color="#7C5136"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D4A177"/><stop offset="1" stop-color="#B1794B"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E6E6E6"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#508782"/><stop offset="1" stop-color="#376E68"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<g transform="translate(600,540) rotate(0) scale(1.15,1.15)" >
+<path d="M-150,-236L-170,0H-146L-118,-236Z" fill="url(#g0)"/>
+<path d="M150,-236L170,0H146L118,-236Z" fill="url(#g0)"/>
+<path d="M-70,-236L-76,-20H-56L-44,-236Z" fill="#6B4226"/>
+<path d="M70,-236L76,-20H56L44,-236Z" fill="#6B4226"/>
+<rect x="-200" y="-262" width="400" height="30" rx="12" fill="url(#g1)"/>
+</g>
+<path d="M761,540L813.9,540L818.5,519.3L758.7,519.3Z" fill="#FFFFFF" stroke="#D9694A" stroke-width="5" stroke-linejoin="round"/>
+<path d="M761,529.65L813.9,529.65" fill="none" stroke="#D9694A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(520,239) rotate(0) scale(1.1,1.1)" >
+<path d="M30,-44C60,-48 58,-14 26,-16" fill="none" stroke="#CFC6BA" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-34,-58H34L26,-6Q24,0 18,0H-18Q-24,0 -26,-6Z" fill="url(#g2)" stroke="#8F857A" stroke-width="4"/>
+<ellipse cx="0" cy="-58" rx="34" ry="9" fill="#7A4A2E" stroke="#8F857A" stroke-width="4"/>
+</g>
+<g transform="translate(680,239) rotate(0) scale(1.1,1.1)" >
+<path d="M30,-44C60,-48 58,-14 26,-16" fill="none" stroke="#CFC6BA" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-34,-58H34L26,-6Q24,0 18,0H-18Q-24,0 -26,-6Z" fill="url(#g2)" stroke="#8F857A" stroke-width="4"/>
+<ellipse cx="0" cy="-58" rx="34" ry="9" fill="#7A4A2E" stroke="#8F857A" stroke-width="4"/>
+</g>
+<path d="M330,543L870,543" fill="none" stroke="#5C4B3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="190" cy="200" rx="120" ry="120" fill="#FFFFFF" stroke="#2F7F74" stroke-width="9"/>
+<path d="M112,206L268,170L284,222L128,258Z" fill="#FFFFFF" stroke="#D9694A" stroke-width="8" stroke-linejoin="round"/>
+<path d="M120,232L276,196" fill="none" stroke="#D9694A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="190" cy="560" rx="120" ry="120" fill="#FFFFFF" stroke="#2F7F74" stroke-width="9"/>
+<g transform="translate(190,610) rotate(0) scale(1.7,1.7)" >
+<path d="M30,-44C60,-48 58,-14 26,-16" fill="none" stroke="#CFC6BA" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-34,-58H34L26,-6Q24,0 18,0H-18Q-24,0 -26,-6Z" fill="url(#g2)" stroke="#8F857A" stroke-width="4"/>
+<ellipse cx="0" cy="-58" rx="34" ry="9" fill="#7A4A2E" stroke="#8F857A" stroke-width="4"/>
+</g>
+<path d="M116,600C104,560 120,530 146,524M264,600C276,560 262,530 240,524" fill="none" stroke="#D99F78" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1010" cy="200" rx="120" ry="120" fill="#FFFFFF" stroke="#2F7F74" stroke-width="9"/>
+<path d="M972,118L1004,200L976,284" fill="none" stroke="#8A5A3C" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1040,118H1064L1058,284H1036Z" fill="#2F7F74"/>
+<ellipse cx="1010" cy="560" rx="120" ry="120" fill="#FFFFFF" stroke="#2F7F74" stroke-width="9"/>
+<g transform="translate(1010,630) rotate(0) scale(0.48,0.48)" >
+<path d="M-12,-236L-12,0H12L12,-236Z" fill="url(#g3)"/>
+<path d="M-122,-236L-180,0H-156L-98,-236Z" fill="url(#g3)"/>
+<path d="M98,-236L156,0H180L122,-236Z" fill="url(#g3)"/>
+<rect x="-200" y="-262" width="400" height="30" rx="12" fill="url(#g1)"/>
+</g>
+<text x="190" y="376" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="middle" font-weight="bold">transform</text>
+<text x="190" y="736" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="middle" font-weight="bold">robust SE</text>
+<text x="1010" y="736" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="middle" font-weight="bold">new model</text>
+</svg>

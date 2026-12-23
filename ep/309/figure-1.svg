@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="75" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="125" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="175" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="225" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="275" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="325" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="375" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="425" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="475" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="525" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="575" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="625" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="675" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="725" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="775" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="825" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="875" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="925" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="975" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="1025" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="1075" y="360" width="50" height="330" rx="6" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="5"/>
+<rect x="110" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<rect x="160" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<rect x="260" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<rect x="310" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<rect x="360" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<rect x="460" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<rect x="510" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<rect x="610" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<rect x="660" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<rect x="710" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<rect x="810" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<rect x="860" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<rect x="960" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<rect x="1010" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<rect x="1060" y="360" width="30" height="198" rx="5" fill="#5C4B3E"/>
+<path d="M83,326V300H417V326" fill="none" stroke="#D9694A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="250" y="260" font-family="Arial, Helvetica, sans-serif" font-size="80" fill="#D9694A" text-anchor="middle" font-weight="bold">× 2</text>
+<path d="M433,326V300H767V326" fill="none" stroke="#D9694A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="260" font-family="Arial, Helvetica, sans-serif" font-size="80" fill="#D9694A" text-anchor="middle" font-weight="bold">× 2</text>
+<path d="M783,326V300H1117V326" fill="none" stroke="#D9694A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="950" y="260" font-family="Arial, Helvetica, sans-serif" font-size="80" fill="#D9694A" text-anchor="middle" font-weight="bold">× 2</text>
+</svg>

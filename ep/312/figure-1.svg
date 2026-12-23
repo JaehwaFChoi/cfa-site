@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M110,80V700H1120" fill="none" stroke="#5C4B3E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190,650L1060,190" fill="none" stroke="#A59D90" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="26 18"/>
+<path d="M140,640L400,576" fill="none" stroke="#2F7F74" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="165" cy="607.83" rx="13" ry="13" fill="#2F7F74" stroke="#5C4B3E" stroke-width="4"/>
+<ellipse cx="215" cy="651.53" rx="13" ry="13" fill="#2F7F74" stroke="#5C4B3E" stroke-width="4"/>
+<ellipse cx="320" cy="565.7" rx="13" ry="13" fill="#2F7F74" stroke="#5C4B3E" stroke-width="4"/>
+<ellipse cx="375" cy="606.17" rx="13" ry="13" fill="#2F7F74" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="253" y="591" width="34" height="34" rx="4" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="7"/>
+<path d="M480,460L740,396" fill="none" stroke="#DB7A45" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="505" cy="427.83" rx="13" ry="13" fill="#DB7A45" stroke="#5C4B3E" stroke-width="4"/>
+<ellipse cx="555" cy="471.53" rx="13" ry="13" fill="#DB7A45" stroke="#5C4B3E" stroke-width="4"/>
+<ellipse cx="660" cy="385.7" rx="13" ry="13" fill="#DB7A45" stroke="#5C4B3E" stroke-width="4"/>
+<ellipse cx="715" cy="426.17" rx="13" ry="13" fill="#DB7A45" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="593" y="411" width="34" height="34" rx="4" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="7"/>
+<path d="M820,280L1080,216" fill="none" stroke="#D9694A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="845" cy="247.83" rx="13" ry="13" fill="#D9694A" stroke="#5C4B3E" stroke-width="4"/>
+<ellipse cx="895" cy="291.53" rx="13" ry="13" fill="#D9694A" stroke="#5C4B3E" stroke-width="4"/>
+<ellipse cx="1000" cy="205.7" rx="13" ry="13" fill="#D9694A" stroke="#5C4B3E" stroke-width="4"/>
+<ellipse cx="1055" cy="246.17" rx="13" ry="13" fill="#D9694A" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="933" y="231" width="34" height="34" rx="4" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="7"/>
+</svg>
