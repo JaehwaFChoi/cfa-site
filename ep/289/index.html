@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Ridge and Lasso is Choosing a Phone Data Plan — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Ridge and Lasso is Choosing a Phone Data Plan">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ridge and Lasso is Choosing a Phone Data Plan">
+<meta property="og:description" content="Ridge and Lasso is Choosing a Phone Data Plan">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/289/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · New episodes</p>
+<h1>Ridge and Lasso is Choosing a Phone Data Plan</h1>
+<p class="ep">EP-289</p>
+<figure class="photo"><img src="photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>Photo illustration made with AI.</figcaption></figure>
+<section><h2>The image</h2><p>Two phone plans. In the first, the first gigabytes are almost free and each further one costs more than the last, so you cut every app back a little and keep them all. In the second, every gigabyte costs the same, so an app that is not worth even its first gigabyte gets switched off. Either way, the higher the price, the less data you use.</p><figure class="art"><img src="figure-1.svg" alt="Two graphs with five colored lines falling from left to right, with λ along the bottom. Under ridge the lines come close to the bottom but stay above it. Under lasso each line reaches the bottom at a different point, marked with a dot." width="1200" height="800" loading="lazy" decoding="async"><figcaption>The ridge lines glide down together and stay above zero. The lasso lines land on zero, one after another.</figcaption></figure></section>
+<section><h2>Mapping</h2><ul>
+<li>the apps = predictors; the data each app uses = the size of its coefficient</li>
+<li>what the apps do for you = the fit to the data</li>
+<li>a price per gigabyte that rises with use = the ridge penalty: everything shrinks, nothing drops out</li>
+<li>a flat price per gigabyte = the lasso penalty: some coefficients set exactly to zero</li>
+<li>the price level = the penalty weight λ, chosen by cross-validation; counting every app's use in gigabytes = standardizing predictors</li>
+</ul></section>
+<section><h2>Watch and listen</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/rLoFO8rnIFM" title="Ridge and Lasso is Choosing a Phone Data Plan: Episode video, narrated by an AI clone of the author&#x27;s voice (English)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>English · Episode video, narrated by an AI clone of the author&#x27;s voice · <a href="https://www.youtube.com/watch?v=rLoFO8rnIFM">Watch on YouTube</a></figcaption></figure></section>
+<aside class="book-note"><p>This episode is newer than the first edition of the book and is not in it yet.
+<a href="../../book/">About the book</a></p></aside>
+<nav class="prevnext"><a href="../288/">← Cross-Validation is Quizzing Yourself on Unstudied Flashcards</a> <a class="next" href="../290/">Lasso Instability is a Carpool&#x27;s Parking Log →</a></nav>
+<aside class="backlink"><p>A new episode for the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

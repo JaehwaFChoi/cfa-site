@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#448C82"/><stop offset="1" stop-color="#2B756B"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DF8758"/><stop offset="1" stop-color="#C9703F"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BBB1DA"/><stop offset="1" stop-color="#A59BC5"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="50" y="60" width="320" height="240" rx="18" fill="#FFFDF7" stroke="#5C4B3E" stroke-width="6"/>
+<text x="210" y="350" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#2F7F74" text-anchor="middle" font-weight="bold">t test</text>
+<path d="M268.5,380L414.29,445.2" fill="none" stroke="#5C4B3E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M436.2,455L393.64,458.31L410.3,421.07Z" fill="#5C4B3E"/>
+<rect x="440" y="60" width="320" height="240" rx="18" fill="#FFFDF7" stroke="#5C4B3E" stroke-width="6"/>
+<text x="600" y="350" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#DB7A45" text-anchor="middle" font-weight="bold">ANOVA</text>
+<path d="M600,380L600,431" fill="none" stroke="#5C4B3E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600,455L579.6,417.5L620.4,417.5Z" fill="#5C4B3E"/>
+<rect x="830" y="60" width="320" height="240" rx="18" fill="#FFFDF7" stroke="#5C4B3E" stroke-width="6"/>
+<text x="990" y="350" font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#A63A4A" text-anchor="middle" font-weight="bold">regression</text>
+<path d="M931.5,380L785.71,445.2" fill="none" stroke="#5C4B3E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M763.8,455L789.7,421.07L806.36,458.31Z" fill="#5C4B3E"/>
+<g transform="translate(150,180) rotate(0) scale(1.1,1.1)" >
+<rect x="-44" y="-60" width="88" height="120" rx="8" fill="url(#g0)" stroke="#5C4B3E" stroke-width="6"/>
+<ellipse cx="0" cy="-18" rx="20" ry="20" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="4"/>
+<path d="M-24,20L24,20" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-24,38L24,38" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(270,180) rotate(0) scale(1.1,1.1)" >
+<rect x="-44" y="-60" width="88" height="120" rx="8" fill="url(#g1)" stroke="#5C4B3E" stroke-width="6"/>
+<ellipse cx="0" cy="-18" rx="20" ry="20" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="4"/>
+<path d="M-24,20L24,20" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-24,38L24,38" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(505,180) rotate(0) scale(0.95,0.95)" >
+<rect x="-44" y="-60" width="88" height="120" rx="8" fill="url(#g0)" stroke="#5C4B3E" stroke-width="6"/>
+<ellipse cx="0" cy="-18" rx="20" ry="20" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="4"/>
+<path d="M-24,20L24,20" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-24,38L24,38" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(600,180) rotate(0) scale(0.95,0.95)" >
+<rect x="-44" y="-60" width="88" height="120" rx="8" fill="url(#g1)" stroke="#5C4B3E" stroke-width="6"/>
+<ellipse cx="0" cy="-18" rx="20" ry="20" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="4"/>
+<path d="M-24,20L24,20" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-24,38L24,38" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(695,180) rotate(0) scale(0.95,0.95)" >
+<rect x="-44" y="-60" width="88" height="120" rx="8" fill="url(#g2)" stroke="#5C4B3E" stroke-width="6"/>
+<ellipse cx="0" cy="-18" rx="20" ry="20" fill="#FFFFFF" stroke="#5C4B3E" stroke-width="4"/>
+<path d="M-24,20L24,20" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-24,38L24,38" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M870,265L1110,265" fill="none" stroke="#5C4B3E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M870,90L870,265" fill="none" stroke="#5C4B3E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M885,240L1100,110" fill="none" stroke="#A63A4A" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="910" cy="212" rx="10" ry="10" fill="#5C4B3E"/>
+<ellipse cx="960" cy="206" rx="10" ry="10" fill="#5C4B3E"/>
+<ellipse cx="1010" cy="150" rx="10" ry="10" fill="#5C4B3E"/>
+<ellipse cx="1060" cy="148" rx="10" ry="10" fill="#5C4B3E"/>
+<rect x="405" y="479" width="400" height="255" rx="8" fill="#2B1E16" opacity=".1"/>
+<path d="M400,470H800V725l-25,-16l-25,16l-25,-16l-25,16l-25,-16l-25,16l-25,-16l-25,16l-25,-16l-25,16l-25,-16l-25,16l-25,-16l-25,16l-25,-16l-25,16Z" fill="#FFFDF7" stroke="#5C4B3E" stroke-width="7"/>
+<rect x="430" y="504" width="90" height="22" rx="6" fill="#5C4B3E"/>
+<rect x="430" y="559" width="40" height="22" rx="6" fill="#5C4B3E"/>
+<text x="520" y="588" font-family="Arial, Helvetica, sans-serif" font-size="50" fill="#2B1E16" text-anchor="middle" font-weight="bold">+</text>
+<rect x="430" y="614" width="40" height="22" rx="6" fill="#5C4B3E"/>
+<text x="520" y="643" font-family="Arial, Helvetica, sans-serif" font-size="50" fill="#2B1E16" text-anchor="middle" font-weight="bold">+</text>
+<rect x="670" y="504" width="90" height="22" rx="6" fill="#5C4B3E"/>
+<rect x="600" y="559" width="160" height="22" rx="6" fill="#2F7F74"/>
+<rect x="640" y="614" width="120" height="22" rx="6" fill="#D9694A"/>
+<path d="M425,660L775,660" fill="none" stroke="#5C4B3E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

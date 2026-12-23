@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M100,110V690H700" fill="none" stroke="#5C4B3E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110,670L650,170" fill="none" stroke="#2F7F74" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110,600L680,235" fill="none" stroke="#D9694A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="130" font-family="Arial, Helvetica, sans-serif" font-size="76" fill="#2F7F74" text-anchor="middle" font-weight="bold">10</text>
+<text x="690" y="330" font-family="Arial, Helvetica, sans-serif" font-size="76" fill="#D9694A" text-anchor="middle" font-weight="bold">7</text>
+<text x="915" y="300" font-family="Arial, Helvetica, sans-serif" font-size="80" fill="#2B1E16" text-anchor="middle" font-weight="bold">10 × .70</text>
+<path d="M915,340L915,414.4" fill="none" stroke="#5C4B3E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M915,440L893.24,400L936.76,400Z" fill="#5C4B3E"/>
+<text x="915" y="545" font-family="Arial, Helvetica, sans-serif" font-size="110" fill="#D9694A" text-anchor="middle" font-weight="bold">7</text>
+</svg>

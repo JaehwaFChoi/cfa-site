@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#448C82"/><stop offset="1" stop-color="#2B756B"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DD785C"/><stop offset="1" stop-color="#C86144"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="90" y="232.56" width="62" height="97.44" rx="4" fill="url(#g0)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="170" y="135.12" width="62" height="194.88" rx="4" fill="url(#g0)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="250" y="135.12" width="62" height="194.88" rx="4" fill="url(#g0)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="330" y="200.08" width="62" height="129.92" rx="4" fill="url(#g0)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="410" y="265.04" width="62" height="64.96" rx="4" fill="url(#g0)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="490" y="304.02" width="62" height="25.98" rx="4" fill="url(#g0)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="570" y="321.34" width="62" height="8.66" rx="4" fill="url(#g0)" stroke="#5C4B3E" stroke-width="4"/>
+<path d="M70,330L1130,330" fill="none" stroke="#5C4B3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M281,80L281,330" fill="none" stroke="#2B1E16" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
+<rect x="90" y="430.8" width="62" height="259.2" rx="4" fill="url(#g1)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="170" y="538.8" width="62" height="151.2" rx="4" fill="url(#g1)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="250" y="596.4" width="62" height="93.6" rx="4" fill="url(#g1)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="330" y="625.2" width="62" height="64.8" rx="4" fill="url(#g1)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="410" y="646.8" width="62" height="43.2" rx="4" fill="url(#g1)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="490" y="657.6" width="62" height="32.4" rx="4" fill="url(#g1)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="570" y="664.8" width="62" height="25.2" rx="4" fill="url(#g1)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="650" y="672" width="62" height="18" rx="4" fill="url(#g1)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="730" y="675.6" width="62" height="14.4" rx="4" fill="url(#g1)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="810" y="679.2" width="62" height="10.8" rx="4" fill="url(#g1)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="890" y="681.36" width="62" height="8.64" rx="4" fill="url(#g1)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="970" y="682.8" width="62" height="7.2" rx="4" fill="url(#g1)" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="1050" y="684.24" width="62" height="5.76" rx="4" fill="url(#g1)" stroke="#5C4B3E" stroke-width="4"/>
+<path d="M70,690L1130,690" fill="none" stroke="#5C4B3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M281,390.8L281,690" fill="none" stroke="#2B1E16" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 12"/>
+<text x="760" y="180" font-family="Arial, Helvetica, sans-serif" font-size="58" fill="#2F7F74" text-anchor="middle" font-weight="bold">variance = mean</text>
+<text x="760" y="500" font-family="Arial, Helvetica, sans-serif" font-size="58" fill="#D9694A" text-anchor="middle" font-weight="bold">variance &gt; mean</text>
+</svg>

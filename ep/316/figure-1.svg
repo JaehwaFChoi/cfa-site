@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2EFEA"/><stop offset="1" stop-color="#D2CDC6"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CDD3D7"/><stop offset="1" stop-color="#A6ADB2"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DBDBDB"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DF8065"/><stop offset="1" stop-color="#C35E43"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<g transform="translate(310,560) rotate(0) scale(1.05,1.05)" >
+<ellipse cx="0" cy="6" rx="250" ry="18" fill="#2B1E16" opacity=".15"/>
+<path d="M-230,0L-205,-120H205L230,0Z" fill="url(#g0)" stroke="#5C4B3E" stroke-width="7" stroke-linejoin="round"/>
+<rect x="-216" y="-150" width="432" height="34" rx="12" fill="url(#g1)" stroke="#5C4B3E" stroke-width="6"/>
+<rect x="-105" y="-98" width="210" height="78" rx="10" fill="#CFE0D2" stroke="#5C4B3E" stroke-width="6"/>
+<text x="0" y="-36" font-family="Arial, Helvetica, sans-serif" font-size="68" fill="#22332C" text-anchor="middle" font-weight="bold">0.0</text>
+<path d="M-170,-200C-150,-152 -80,-150 0,-150C80,-150 150,-152 170,-200Z" fill="url(#g2)" stroke="#5C4B3E" stroke-width="6"/>
+<ellipse cx="0" cy="-200" rx="170" ry="20" fill="#F3EFE8" stroke="#5C4B3E" stroke-width="6"/>
+</g>
+<path d="M323.68,345q19.2,-16.8 38.98,0" fill="none" stroke="#C4451C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M282.59,354.51q4.95,-16.8 9.02,6.96" fill="none" stroke="#C4451C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M342.38,333.4q-16.65,-16.8 -29.98,3.59" fill="none" stroke="#C4451C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M304.69,349.65q-13.54,-16.8 -38.95,-5.11" fill="none" stroke="#C4451C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310.25,350.93q9.67,-16.8 -8.92,-6.22" fill="none" stroke="#C4451C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M327.01,333.12q18.52,-16.8 30.04,1.9" fill="none" stroke="#C4451C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300.45,353.57q-0.12,-16.8 38.92,7.2" fill="none" stroke="#C4451C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="310" y="680" font-family="Arial, Helvetica, sans-serif" font-size="64" fill="#2B1E16" text-anchor="middle" font-weight="bold">boundary</text>
+<path d="M640,120V610H1130" fill="none" stroke="#5C4B3E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="648" y="170" width="86" height="436" rx="6" fill="url(#g3)" stroke="#5C4B3E" stroke-width="6"/>
+<path d="M760,276L768.6,308.97L777.2,338.65L785.8,365.36L794.4,389.4L803,411.04L811.6,430.52L820.2,448.05L828.8,463.84L837.4,478.04L846,490.82L854.6,502.33L863.2,512.69L871.8,522.01L880.4,530.4L889,537.96L897.6,544.76L906.2,550.87L914.8,556.38L923.4,561.34L932,565.8L940.6,569.82L949.2,573.43L957.8,576.69L966.4,579.62L975,582.25L983.6,584.62L992.2,586.76L1000.8,588.68L1009.4,590.41L1018,591.97L1026.6,593.37L1035.2,594.63L1043.8,595.77L1052.4,596.79L1061,597.71L1069.6,598.54L1078.2,599.28L1086.8,599.96L1095.4,600.56L1104,601.1L1112.6,601.59L1121.2,602.03L1121,606L760,606Z" fill="#A1C5C0"/>
+<path d="M760,276L768.6,308.97L777.2,338.65L785.8,365.36L794.4,389.4L803,411.04L811.6,430.52L820.2,448.05L828.8,463.84L837.4,478.04L846,490.82L854.6,502.33L863.2,512.69L871.8,522.01L880.4,530.4L889,537.96L897.6,544.76L906.2,550.87L914.8,556.38L923.4,561.34L932,565.8L940.6,569.82L949.2,573.43L957.8,576.69L966.4,579.62L975,582.25L983.6,584.62L992.2,586.76L1000.8,588.68L1009.4,590.41L1018,591.97L1026.6,593.37L1035.2,594.63L1043.8,595.77L1052.4,596.79L1061,597.71L1069.6,598.54L1078.2,599.28L1086.8,599.96L1095.4,600.56L1104,601.1L1112.6,601.59L1121.2,602.03" fill="none" stroke="#2F7F74" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="692" y="680" font-family="Arial, Helvetica, sans-serif" font-size="64" fill="#D9694A" text-anchor="middle" font-weight="bold">0</text>
+<text x="960" y="310" font-family="Arial, Helvetica, sans-serif" font-size="76" fill="#2F7F74" text-anchor="middle" font-weight="bold">χ²(1)</text>
+<text x="900" y="180" font-family="Arial, Helvetica, sans-serif" font-size="84" fill="#2B1E16" text-anchor="middle" font-weight="bold">50:50</text>
+</svg>

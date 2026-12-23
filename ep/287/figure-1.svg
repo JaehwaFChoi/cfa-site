@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C4976E"/><stop offset="1" stop-color="#A6784C"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C09166"/><stop offset="1" stop-color="#A6784C"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M90,620L1110,620" fill="none" stroke="#5C4B3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M173.2,126.03L194.54,174.19L215.88,219.88L237.22,263.1L258.56,303.86L279.9,342.14L301.24,377.95L322.58,411.3L343.92,442.17L365.26,470.57L386.6,496.51L407.94,519.97L429.28,540.96L450.62,559.49L471.96,575.54L493.3,589.13L514.64,600.24L535.98,608.89L557.32,615.06L578.66,618.77L600,620L621.34,618.77L642.68,615.06L664.02,608.89L685.36,600.24L706.7,589.13L728.04,575.54L749.38,559.49L770.72,540.96L792.06,519.97L813.4,496.51L834.74,470.57L856.08,442.17L877.42,411.3L898.76,377.95L920.1,342.14L941.44,303.86L962.78,263.1L984.12,219.88L1005.46,174.19L1026.8,126.03" stroke="#9C8C7E" stroke-width="9" stroke-dasharray="22 16" fill="none"/>
+<path d="M379.2,620V516L389.2,498L399.2,516V620Z" fill="url(#g0)" stroke="#8A5A3C" stroke-width="4" stroke-linejoin="round"/>
+<path d="M405.2,620V516L415.2,498L425.2,516V620Z" fill="url(#g0)" stroke="#8A5A3C" stroke-width="4" stroke-linejoin="round"/>
+<path d="M431.2,620V516L441.2,498L451.2,516V620Z" fill="url(#g0)" stroke="#8A5A3C" stroke-width="4" stroke-linejoin="round"/>
+<rect x="373.2" y="579" width="84" height="14" rx="3" fill="url(#g1)" stroke="#8A5A3C" stroke-width="4"/>
+<rect x="373.2" y="533" width="84" height="14" rx="3" fill="url(#g1)" stroke="#8A5A3C" stroke-width="4"/>
+<path d="M748.8,620V516L758.8,498L768.8,516V620Z" fill="url(#g0)" stroke="#8A5A3C" stroke-width="4" stroke-linejoin="round"/>
+<path d="M774.8,620V516L784.8,498L794.8,516V620Z" fill="url(#g0)" stroke="#8A5A3C" stroke-width="4" stroke-linejoin="round"/>
+<path d="M800.8,620V516L810.8,498L820.8,516V620Z" fill="url(#g0)" stroke="#8A5A3C" stroke-width="4" stroke-linejoin="round"/>
+<rect x="742.8" y="579" width="84" height="14" rx="3" fill="url(#g1)" stroke="#8A5A3C" stroke-width="4"/>
+<rect x="742.8" y="533" width="84" height="14" rx="3" fill="url(#g1)" stroke="#8A5A3C" stroke-width="4"/>
+<path d="M160,271.61L182,293.66L204,315.71L226,337.76L248,359.81L270,381.86L292,403.91L314,425.96L336,448.01L358,470.06L380,492.11L402,514.16L424,536L446,555.69L468,572.75L490,587.19L512,599L534,608.19L556,614.75L578,618.69L600,620L622,618.69L644,614.75L666,608.19L688,599L710,587.19L732,572.75L754,555.69L776,536L798,514.16L820,492.11L842,470.06L864,448.01L886,425.96L908,403.91L930,381.86L952,359.81L974,337.76L996,315.71L1018,293.66L1040,271.61" fill="none" stroke="#2F7F74" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="415.2" y="700" font-family="Arial, Helvetica, sans-serif" font-size="54" fill="#2B1E16" text-anchor="middle" font-weight="bold">fence</text>
+<text x="784.8" y="700" font-family="Arial, Helvetica, sans-serif" font-size="54" fill="#2B1E16" text-anchor="middle" font-weight="bold">fence</text>
+<text x="600" y="130" font-family="Arial, Helvetica, sans-serif" font-size="54" fill="#5C4B3E" text-anchor="middle" font-weight="bold">least squares</text>
+</svg>

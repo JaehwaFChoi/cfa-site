@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>The Intraclass Correlation is Asking Brothers and Sisters About Bedtime — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="The Intraclass Correlation is Asking Brothers and Sisters About Bedtime">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Intraclass Correlation is Asking Brothers and Sisters About Bedtime">
+<meta property="og:description" content="The Intraclass Correlation is Asking Brothers and Sisters About Bedtime">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/314/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · New episodes</p>
+<h1>The Intraclass Correlation is Asking Brothers and Sisters About Bedtime</h1>
+<p class="ep">EP-314</p>
+<figure class="photo"><img src="photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>Photo illustration made with AI.</figcaption></figure>
+<section><h2>The image</h2><p>A researcher asks 100 children in town what time they go to bed. To save effort, she reaches them through 20 families, five children in each. Brothers and sisters live under the same house rules, so their answers are close to each other. Her 100 answers tell her about as much as 30 children from 30 different families would.</p><figure class="art"><img src="figure-1.svg" alt="A wide block marked town, with a wide block marked family on top of it. On the family block stand two separate blocks of different heights, each marked child, and a child&#x27;s face rests on each." width="1200" height="800" loading="lazy" decoding="async"><figcaption>Two children of one family share the town block and the family block. Only the top block is their own.</figcaption></figure></section>
+<section><h2>Mapping</h2><ul>
+<li>each family = a cluster (a level-2 unit); each child = a level-1 unit</li>
+<li>a child's bedtime = the town average + the family's deviation + the child's own deviation: the null model</li>
+<li>how much of the spread in bedtimes lies between families = the intraclass correlation, ρ = τ00 / (τ00 + σ²)</li>
+<li>100 answers worth about 30 independent ones = the effective sample size, n divided by the design effect</li>
+<li>families of m children = the design effect, 1 + (m − 1)ρ</li>
+<li>a sixth child from the same family adding little, a new family adding much = the number of clusters matters more than their size</li>
+</ul></section>
+<section><h2>Watch and listen</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/wwfkBktODD8" title="The Intraclass Correlation is Asking Brothers and Sisters About Bedtime: Episode video, narrated by an AI clone of the author&#x27;s voice (English)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>English · Episode video, narrated by an AI clone of the author&#x27;s voice · <a href="https://www.youtube.com/watch?v=wwfkBktODD8">Watch on YouTube</a></figcaption></figure></section>
+<aside class="book-note"><p>This episode is newer than the first edition of the book and is not in it yet.
+<a href="../../book/">About the book</a></p></aside>
+<nav class="prevnext"><a href="../313/">← Fixed and Random Effects are the Doses and the Clinics</a> <a class="next" href="../315/">Shrinkage is a Rookie&#x27;s Batting Average After Four At-Bats →</a></nav>
+<aside class="backlink"><p>A new episode for the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

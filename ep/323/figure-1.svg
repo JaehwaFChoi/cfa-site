@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DE7E63"/><stop offset="1" stop-color="#C35E43"/></linearGradient>
+<clipPath id="c1"><rect x="-20" y="-160" width="240" height="330"/></clipPath>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6897BF"/><stop offset="1" stop-color="#4779A3"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<g transform="translate(600,330) rotate(0) scale(1.6,1.6)" >
+<path d="M-62,-150C-60,-110 -84,-70 -100,-52V150H100V-52C84,-70 60,-110 62,-150H32Q0,-96 -32,-150Z" fill="url(#g0)" stroke="#5C4B3E" stroke-width="8" stroke-linejoin="round"/>
+<g clip-path="url(#c1)">
+<path d="M-62,-150C-60,-110 -84,-70 -100,-52V150H100V-52C84,-70 60,-110 62,-150H32Q0,-96 -32,-150Z" fill="url(#g1)" stroke="#5C4B3E" stroke-width="8" stroke-linejoin="round"/>
+</g>
+<path d="M-20,-118L-20,150" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 9"/>
+<rect x="-96" y="104" width="192" height="14" rx="0" fill="#FFFFFF" opacity=".85"/>
+</g>
+<text x="210" y="250" font-family="Arial, Helvetica, sans-serif" font-size="82" fill="#D9694A" text-anchor="middle" font-weight="bold">team A</text>
+<text x="990" y="250" font-family="Arial, Helvetica, sans-serif" font-size="82" fill="#4F86B5" text-anchor="middle" font-weight="bold">team B</text>
+<path d="M280,290L397.4,331.93" fill="none" stroke="#D9694A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420,340L377.82,346.6L391.55,308.18Z" fill="#D9694A"/>
+<path d="M920,290L802.6,331.93" fill="none" stroke="#4F86B5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M780,340L808.45,308.18L822.18,346.6Z" fill="#4F86B5"/>
+<rect x="280" y="620" width="256" height="40" rx="8" fill="url(#g0)" stroke="#5C4B3E" stroke-width="6"/>
+<rect x="536" y="620" width="384" height="40" rx="8" fill="url(#g1)" stroke="#5C4B3E" stroke-width="6"/>
+<text x="408" y="735" font-family="Arial, Helvetica, sans-serif" font-size="88" fill="#D9694A" text-anchor="middle" font-weight="bold">0.4</text>
+<text x="728" y="735" font-family="Arial, Helvetica, sans-serif" font-size="88" fill="#4F86B5" text-anchor="middle" font-weight="bold">0.6</text>
+</svg>

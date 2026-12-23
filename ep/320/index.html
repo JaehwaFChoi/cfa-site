@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Cluster-Robust Standard Errors are Counting Teams, Not Players — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Cluster-Robust Standard Errors are Counting Teams, Not Players">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cluster-Robust Standard Errors are Counting Teams, Not Players">
+<meta property="og:description" content="Cluster-Robust Standard Errors are Counting Teams, Not Players">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/320/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · New episodes</p>
+<h1>Cluster-Robust Standard Errors are Counting Teams, Not Players</h1>
+<p class="ep">EP-320</p>
+<figure class="photo"><img src="photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>Photo illustration made with AI.</figcaption></figure>
+<section><h2>The image</h2><p>A youth league tries a new training program. Four teams get it and four other teams do not: 200 players in all. But the program was given to whole teams, and teammates share coaches, schedules and luck. A good season for one player is often a good season for the whole team. The study has eight teams' worth of evidence, not two hundred players' worth.</p><figure class="art"><img src="figure-1.svg" alt="A team jersey with a fan of player cards behind it, marked 1 team. Beside it are eight jerseys of different colors, marked 8, not 200." width="1200" height="800" loading="lazy" decoding="async"><figcaption>Many players share one jersey. The study has eight of them.</figcaption></figure></section>
+<section><h2>Mapping</h2><ul>
+<li>players = observations; teams = clusters</li>
+<li>teammates sharing coaches and luck = errors correlated within a cluster</li>
+<li>a standard error computed as if the 200 players were independent = the usual standard error, too small</li>
+<li>a standard error built from each team's summed residuals = the cluster-robust standard error</li>
+<li>only eight teams = the few-clusters problem: use small-sample corrections (CR2 with fewer degrees of freedom) or a wild cluster bootstrap</li>
+</ul></section>
+<section><h2>Watch and listen</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/we7cNe_y69Y" title="Cluster-Robust Standard Errors are Counting Teams, Not Players: Episode video, narrated by an AI clone of the author&#x27;s voice (English)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>English · Episode video, narrated by an AI clone of the author&#x27;s voice · <a href="https://www.youtube.com/watch?v=we7cNe_y69Y">Watch on YouTube</a></figcaption></figure></section>
+<aside class="book-note"><p>This episode is newer than the first edition of the book and is not in it yet.
+<a href="../../book/">About the book</a></p></aside>
+<nav class="prevnext"><a href="../319/">← A Convergence Failure is Hikers on a Flat Ridge in Fog</a> <a class="next" href="../321/">A Three-Level Model is Apples, Trees and Orchards →</a></nav>
+<aside class="backlink"><p>A new episode for the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

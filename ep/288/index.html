@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Cross-Validation is Quizzing Yourself on Unstudied Flashcards — ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</title>
+<meta name="description" content="Cross-Validation is Quizzing Yourself on Unstudied Flashcards">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cross-Validation is Quizzing Yourself on Unstudied Flashcards">
+<meta property="og:description" content="Cross-Validation is Quizzing Yourself on Unstudied Flashcards">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/288/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+
+<header class="site"><a href="../../">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. Regression and Modeling</a> · New episodes</p>
+<h1>Cross-Validation is Quizzing Yourself on Unstudied Flashcards</h1>
+<p class="ep">EP-288</p>
+<figure class="photo"><img src="photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>Photo illustration made with AI.</figcaption></figure>
+<section><h2>The image</h2><p>A student with a deck of 100 vocabulary cards wants to know how she will do on the real test. She sets 20 cards aside, studies the other 80, and quizzes herself on the 20. A more careful friend splits the deck into five piles and lets each pile take a turn as the quiz. The most patient friend studies 99 cards and quizzes herself on the last one, a hundred times over, so that every card is the quiz once.</p><figure class="art"><img src="figure-1.svg" alt="Three groups of rows of blocks. The first, labeled holdout, is one row with two blocks marked. The second, labeled k-fold, is five rows, each with a different pair marked. The third, labeled leave-one-out, has many thin rows, each with a single different block marked." width="1200" height="800" loading="lazy" decoding="async"><figcaption>One round with one test part; a few rounds with the parts taking turns; or one round for every case.</figcaption></figure></section>
+<section><h2>Mapping</h2><ul>
+<li>studying the cards = fitting the model; quizzing on cards not studied = estimating prediction error on cases not used in the fit</li>
+<li>one set-aside pile = a holdout sample: cheap, but the score depends on which cards were set aside, and only 80 cards were studied</li>
+<li>five piles taking turns = k-fold cross-validation: every card is quizzed once, at five rounds of study</li>
+<li>each card in turn = leave-one-out cross-validation: almost the whole deck studied each time, at a hundred rounds of study</li>
+<li>fewer cards studied than on test day = a slightly pessimistic (biased) estimate of error</li>
+</ul></section>
+<section><h2>Watch and listen</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/vmMxNQ-u5lA" title="Cross-Validation is Quizzing Yourself on Unstudied Flashcards: Episode video, narrated by an AI clone of the author&#x27;s voice (English)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>English · Episode video, narrated by an AI clone of the author&#x27;s voice · <a href="https://www.youtube.com/watch?v=vmMxNQ-u5lA">Watch on YouTube</a></figcaption></figure></section>
+<aside class="book-note"><p>This episode is newer than the first edition of the book and is not in it yet.
+<a href="../../book/">About the book</a></p></aside>
+<nav class="prevnext"><a href="../287/">← Robust Regression is a Judging Panel With a Fence</a> <a class="next" href="../289/">Ridge and Lasso is Choosing a Phone Data Plan →</a></nav>
+<aside class="backlink"><p>A new episode for the book <a href="../../book/"><em>ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering</em></a> by Jaehwa F. Choi, Part VI. Regression and Modeling.</p></aside>
+</main>
+<footer class="site">ChoiFran&#x27;s Analogy: Statistics and Assessment Engineering · Jaehwa F. Choi · <a href="../../book/">About the book</a></footer>
+</body>
+</html>

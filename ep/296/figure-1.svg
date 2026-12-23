@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B8D4B1"/><stop offset="1" stop-color="#98B790"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M90,684L107,680.03L124,675.26L141,669.59L158,662.89L175,655.05L192,645.97L209,635.54L226,623.67L243,610.29L260,595.36L277,578.86L294,560.8L311,541.24L328,520.3L345,498.11L362,474.88L379,450.85L396,426.33L413,401.64L430,377.15L447,353.27L464,330.42L481,309L498,289.44L515,272.12L532,257.41L549,245.62L566,237.01L583,231.76L600,230L617,231.76L634,237.01L651,245.62L668,257.41L685,272.12L702,289.44L719,309L736,330.42L753,353.27L770,377.15L787,401.64L804,426.33L821,450.85L838,474.88L855,498.11L872,520.3L889,541.24L906,560.8L923,578.86L940,595.36L957,610.29L974,623.67L991,635.54L1008,645.97L1025,655.05L1042,662.89L1059,669.59L1076,675.26L1093,680.03L1110,684L1110,700L90,700Z" fill="url(#g0)"/>
+<path d="M90,684L107,680.03L124,675.26L141,669.59L158,662.89L175,655.05L192,645.97L209,635.54L226,623.67L243,610.29L260,595.36L277,578.86L294,560.8L311,541.24L328,520.3L345,498.11L362,474.88L379,450.85L396,426.33L413,401.64L430,377.15L447,353.27L464,330.42L481,309L498,289.44L515,272.12L532,257.41L549,245.62L566,237.01L583,231.76L600,230L617,231.76L634,237.01L651,245.62L668,257.41L685,272.12L702,289.44L719,309L736,330.42L753,353.27L770,377.15L787,401.64L804,426.33L821,450.85L838,474.88L855,498.11L872,520.3L889,541.24L906,560.8L923,578.86L940,595.36L957,610.29L974,623.67L991,635.54L1008,645.97L1025,655.05L1042,662.89L1059,669.59L1076,675.26L1093,680.03L1110,684" fill="none" stroke="#546650" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90,700L1110,700" fill="none" stroke="#5C4B3E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330,470L900,470" fill="none" stroke="#C08A4A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="30 16"/>
+<ellipse cx="600" cy="230" rx="16" ry="16" fill="#D9694A" stroke="#5C4B3E" stroke-width="5"/>
+<ellipse cx="600" cy="470" rx="16" ry="16" fill="#C08A4A" stroke="#5C4B3E" stroke-width="5"/>
+<path d="M600,252L600,409.2" fill="none" stroke="#2F7F74" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600,446L568.72,388.5L631.28,388.5Z" fill="#2F7F74"/>
+<path d="M478,300C520,236 560,226 600,226C640,226 680,236 722,300" fill="none" stroke="#D9694A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M551,218L555,184" fill="none" stroke="#5C4B3E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M569,218L565,184" fill="none" stroke="#5C4B3E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="543" y="140" width="34" height="48" rx="12" fill="#D9694A" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="530" y="144" width="16" height="36" rx="6" fill="#8A5E38" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="560" cy="124" rx="17" ry="17" fill="#E0A882" stroke="#5C4B3E" stroke-width="4"/>
+<path d="M532,118H588M545,117C545,94 575,94 575,117Z" fill="#F2CF6B" stroke="#5C4B3E" stroke-width="4"/>
+<path d="M580,152L592,218" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M691,462L695,428" fill="none" stroke="#5C4B3E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M709,462L705,428" fill="none" stroke="#5C4B3E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="683" y="384" width="34" height="48" rx="12" fill="#2F7F74" stroke="#5C4B3E" stroke-width="4"/>
+<rect x="670" y="388" width="16" height="36" rx="6" fill="#8A5E38" stroke="#5C4B3E" stroke-width="3"/>
+<ellipse cx="700" cy="368" rx="17" ry="17" fill="#E0A882" stroke="#5C4B3E" stroke-width="4"/>
+<path d="M672,362H728M685,361C685,338 715,338 715,361Z" fill="#F2CF6B" stroke="#5C4B3E" stroke-width="4"/>
+<path d="M720,396L732,462" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="905" y="250" font-family="Arial, Helvetica, sans-serif" font-size="70" fill="#D9694A" text-anchor="middle" font-weight="bold">Wald</text>
+<text x="950" y="420" font-family="Arial, Helvetica, sans-serif" font-size="70" fill="#2F7F74" text-anchor="middle" font-weight="bold">drop</text>
+</svg>
