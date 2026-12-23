@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F4EDE0"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<ellipse cx="130" cy="170" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="170.41" cy="211.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="88.39" cy="210.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="89.59" cy="128.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="171.61" cy="129.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="255" cy="170" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="295.41" cy="211.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="213.39" cy="210.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="214.59" cy="128.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="296.61" cy="129.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="380" cy="170" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="420.41" cy="211.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="338.39" cy="210.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="339.59" cy="128.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="421.61" cy="129.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="505" cy="170" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="545.41" cy="211.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="463.39" cy="210.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="464.59" cy="128.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="546.61" cy="129.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="630" cy="170" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="670.41" cy="211.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="588.39" cy="210.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="589.59" cy="128.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="671.61" cy="129.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="130" cy="295" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="170.41" cy="336.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="88.39" cy="335.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="89.59" cy="253.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="171.61" cy="254.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="255" cy="295" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="295.41" cy="336.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="213.39" cy="335.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="214.59" cy="253.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="296.61" cy="254.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="380" cy="295" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="420.41" cy="336.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="338.39" cy="335.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="339.59" cy="253.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="421.61" cy="254.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="505" cy="295" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="545.41" cy="336.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="463.39" cy="335.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="464.59" cy="253.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="546.61" cy="254.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="630" cy="295" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="670.41" cy="336.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="588.39" cy="335.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="589.59" cy="253.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="671.61" cy="254.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="130" cy="420" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="170.41" cy="461.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="88.39" cy="460.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="89.59" cy="378.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="171.61" cy="379.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="255" cy="420" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="295.41" cy="461.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="213.39" cy="460.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="214.59" cy="378.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="296.61" cy="379.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="380" cy="420" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="420.41" cy="461.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="338.39" cy="460.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="339.59" cy="378.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="421.61" cy="379.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="505" cy="420" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="545.41" cy="461.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="463.39" cy="460.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="464.59" cy="378.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="546.61" cy="379.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="630" cy="420" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="670.41" cy="461.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="588.39" cy="460.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="589.59" cy="378.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="671.61" cy="379.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="130" cy="545" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="170.41" cy="586.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="88.39" cy="585.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="89.59" cy="503.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="171.61" cy="504.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="255" cy="545" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="295.41" cy="586.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="213.39" cy="585.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="214.59" cy="503.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="296.61" cy="504.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="380" cy="545" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="420.41" cy="586.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="338.39" cy="585.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="339.59" cy="503.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="421.61" cy="504.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="505" cy="545" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="545.41" cy="586.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="463.39" cy="585.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="464.59" cy="503.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="546.61" cy="504.59" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="630" cy="545" rx="44" ry="44" fill="#C5DBD8" stroke="#2F7F74" stroke-width="7"/>
+<ellipse cx="670.41" cy="586.61" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="588.39" cy="585.41" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="589.59" cy="503.39" rx="9" ry="9" fill="#B9B0A2"/>
+<ellipse cx="671.61" cy="504.59" rx="9" ry="9" fill="#B9B0A2"/>
+<path d="M715,100V620" fill="none" stroke="#5C4B3E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24 20"/>
+<ellipse cx="930" cy="250" rx="66" ry="66" fill="#F4D2C9" stroke="#D9694A" stroke-width="9"/>
+<text x="930" y="272" font-family="Arial, Helvetica, sans-serif" font-size="66" fill="#2B1E16" text-anchor="middle" font-weight="bold">40</text>
+<path d="M843,390L1033,390L1041,508L845,508Z" fill="#2B1E16" opacity=".1"/>
+<path d="M835,390L1025,390L1031,500L829,500Z" fill="url(#g0)" stroke="#D8CFC4" stroke-width="3"/>
+<path d="M835,390L1025,390L1017,377L843,377Z" fill="#E5DAC6"/>
+<text x="930" y="467" font-family="Arial, Helvetica, sans-serif" font-size="60" fill="#2B1E16" text-anchor="middle" font-weight="bold">999</text>
+<text x="380" y="712" font-family="Arial, Helvetica, sans-serif" font-size="62" fill="#2B1E16" text-anchor="middle" font-weight="bold">20 tables</text>
+<text x="930" y="640" font-family="Arial, Helvetica, sans-serif" font-size="52" fill="#2B1E16" text-anchor="middle" font-weight="bold">out of range</text>
+</svg>

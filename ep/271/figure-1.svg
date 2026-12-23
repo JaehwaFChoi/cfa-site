@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+<linearGradient id="g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B38761"/><stop offset="1" stop-color="#986B44"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9EA7B0"/><stop offset="1" stop-color="#818A94"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7E848D"/><stop offset="1" stop-color="#555B65"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4C161"/><stop offset="1" stop-color="#DAA644"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F7F2E8"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<rect x="96" y="130" width="1020" height="470" rx="18" fill="#2B1E16" opacity=".1"/>
+<rect x="90" y="120" width="1020" height="470" rx="18" fill="url(#g0)"/>
+<rect x="141" y="152.9" width="918" height="413.6" rx="6" fill="#FFFFFF"/>
+<rect x="436.8" y="103.55" width="326.4" height="42.3" rx="10" fill="url(#g1)"/>
+<ellipse cx="270" cy="360" rx="122" ry="122" fill="#F7E1DB" stroke="#D9694A" stroke-width="8"/>
+<ellipse cx="600" cy="360" rx="122" ry="122" fill="#FCF1DB" stroke="#C9922E" stroke-width="8"/>
+<ellipse cx="930" cy="360" rx="122" ry="122" fill="#D5E5E3" stroke="#2F7F74" stroke-width="8"/>
+<rect x="259.44" y="278.28" width="21.12" height="22.44" rx="5" fill="#5E6570"/>
+<rect x="250.2" y="266.4" width="39.6" height="15.84" rx="7" fill="#5C4B3E"/>
+<ellipse cx="270" cy="372" rx="71.28" ry="71.28" fill="url(#g2)"/>
+<ellipse cx="270" cy="372" rx="58.08" ry="58.08" fill="#FFFFFF"/>
+<path d="M270,325.8L270,319.2" fill="none" stroke="#5C4B3E" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M293.1,331.99L296.4,326.27" fill="none" stroke="#5C4B3E" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310.01,348.9L315.73,345.6" fill="none" stroke="#5C4B3E" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.2,372L322.8,372" fill="none" stroke="#5C4B3E" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M310.01,395.1L315.73,398.4" fill="none" stroke="#5C4B3E" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M293.1,412.01L296.4,417.73" fill="none" stroke="#5C4B3E" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270,418.2L270,424.8" fill="none" stroke="#5C4B3E" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M246.9,412.01L243.6,417.73" fill="none" stroke="#5C4B3E" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M229.99,395.1L224.27,398.4" fill="none" stroke="#5C4B3E" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M223.8,372L217.2,372" fill="none" stroke="#5C4B3E" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M229.99,348.9L224.27,345.6" fill="none" stroke="#5C4B3E" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M246.9,331.99L243.6,326.27" fill="none" stroke="#5C4B3E" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270,372L270,331.08A40.92,40.92 0 0 1 303.08,396.08Z" fill="#D9694A" opacity=".35"/>
+<path d="M270,372L304.15,396.86" fill="none" stroke="#D9694A" stroke-width="5.28" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="270" cy="372" rx="5.28" ry="5.28" fill="#5C4B3E"/>
+<rect x="505" y="327" width="190" height="66" rx="8" fill="url(#g3)"/>
+<path d="M524,327L524,348.12" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M543,327L543,348.12" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M562,327L562,348.12" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M581,327L581,348.12" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600,327L600,363.3" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M619,327L619,348.12" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M638,327L638,348.12" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M657,327L657,348.12" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M676,327L676,348.12" fill="none" stroke="#5C4B3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(930,360) rotate(0) scale(1.05,1.05)" >
+<rect x="-66" y="-72" width="140" height="160" rx="10" fill="#2B1E16" opacity=".09"/>
+<rect x="-70" y="-80" width="140" height="160" rx="10" fill="url(#g4)" stroke="#D8CFC4" stroke-width="2"/>
+<ellipse cx="-38" cy="-44" rx="15" ry="15" fill="#2F7F74"/>
+<rect x="-12" y="-50" width="62" height="12" rx="5" fill="#C9C1B4"/>
+<ellipse cx="-38" cy="2" rx="15" ry="15" fill="#D9694A"/>
+<rect x="-12" y="-4" width="62" height="12" rx="5" fill="#C9C1B4"/>
+<ellipse cx="-38" cy="48" rx="15" ry="15" fill="#4F86B5"/>
+<rect x="-12" y="42" width="62" height="12" rx="5" fill="#C9C1B4"/>
+</g>
+<path d="M405,360L442.6,360" fill="none" stroke="#5C4B3E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M465,360L430,379.04L430,340.96Z" fill="#5C4B3E"/>
+<path d="M735,360L772.6,360" fill="none" stroke="#5C4B3E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M795,360L760,379.04L760,340.96Z" fill="#5C4B3E"/>
+<text x="270" y="700" font-family="Arial, Helvetica, sans-serif" font-size="64" fill="#2B1E16" text-anchor="middle" font-weight="bold">test</text>
+<text x="600" y="700" font-family="Arial, Helvetica, sans-serif" font-size="64" fill="#2B1E16" text-anchor="middle" font-weight="bold">measure</text>
+<text x="930" y="700" font-family="Arial, Helvetica, sans-serif" font-size="64" fill="#2B1E16" text-anchor="middle" font-weight="bold">assess</text>
+</svg>
