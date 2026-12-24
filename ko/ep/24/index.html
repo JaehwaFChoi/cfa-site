@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>구간추정과 신뢰구간이란? 눈 가리고 하는 술래잡기 | 최프란의 비유</title>
+<meta name="description" content="술래잡기에서 술래는 눈을 가립니다. 다른 아이들은 가까이 어딘가에 있습니다. 소리는 들리지만 정확히 어디 있는지는 보이지 않습니다. 그래서 술래는 손가락 하나로 한 곳을 콕 찌르지 않습니다. 두 팔을 활짝 벌리고 좌우로 휘젓습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="구간추정과 신뢰구간이란? 눈 가리고 하는 술래잡기">
+<meta property="og:description" content="술래잡기에서 술래는 눈을 가립니다. 다른 아이들은 가까이 어딘가에 있습니다. 소리는 들리지만 정확히 어디 있는지는 보이지 않습니다. 그래서 술래는 손가락 하나로 한 곳을 콕 찌르지 않습니다. 두 팔을 활짝 벌리고 좌우로 휘젓습니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/24/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/24/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/24/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/24/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/24/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. 통계적 추론</a> · 13장. 표본에서 모집단으로</p>
+<h1>구간추정은 술래잡기 놀이이다</h1>
+<p class="ep">EP-024</p>
+<figure class="photo"><img src="../../../ep/24/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>술래잡기에서 술래는 눈을 가립니다. 다른 아이들은 가까이 어딘가에 있습니다. 소리는 들리지만 정확히 어디 있는지는 보이지 않습니다. 그래서 술래는 손가락 하나로 한 곳을 콕 찌르지 않습니다. 두 팔을 활짝 벌리고 좌우로 휘젓습니다. 벌린 팔은 넓은 자리를 한꺼번에 덮기 때문입니다. 팔을 넓게 벌릴수록 누군가에게 닿을 가능성이 커집니다.</p><figure class="art"><img src="../../../ep/24/figure-1.svg" alt="마당에서 빨간 스카프로 눈을 가린 남자아이가 두 팔을 활짝 벌리고 서 있다. 아이 셋이 손끝 바로 너머에서 웃으며 몸을 피한다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>술래는 볼 수 없어서 손가락 하나로 한 곳을 가리키지 않고 두 팔을 활짝 벌립니다. 최프란의 비유에서 팔 벌리기는 구간추정입니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>숨은 아이들 = 모집단의 모수(예: 모집단 평균)</li><li>술래의 가려진 눈 = 우리는 모수를 직접 볼 수 없다는 것</li><li>술래가 듣는 소리 = 모수가 대략 어디 있는지 알려 주는 표본 자료</li><li>손가락 하나로 한 곳을 가리키기 = 점추정: 표본 평균 같은 숫자 하나</li><li>두 팔 벌리기 = 구간추정: 그럴듯한 값들의 범위</li><li>팔을 벌린 너비 = 구간의 너비, 그리고 모수를 잡았다고 얼마나 확신할 수 있는지</li></ul><figure class="art"><img src="../../../ep/24/figure-2.svg" alt="가는 세로 구간 100개가 &quot;모집단 평균&quot;이라고 적힌 가로선을 가로질러 나란히 서 있다. 95개는 선과 만나고, 빗금을 쳐서 굵게 그린 5개는 빗나간다. 셋은 선 위에, 둘은 아래에 있다. &quot;100개 중 5개가 빗나감&quot;이라고 적혀 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>모수는 그대로 있고, 구간이 표본마다 움직입니다. 95%는 방법의 성질입니다. 표본 100개에서 구간 95개가 모집단 평균을 잡아냅니다. 난수 시작값을 고정해 모의실험했습니다.<br><span class="words">그림 속 영어: the population mean 모집단 평균 · 5 of 100 miss 100개 중 5개가 빗나감</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/n32cLDLS-NI" title="구간추정은 술래잡기 놀이이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=n32cLDLS-NI">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-444">모두 &quot;95% 확신합니다&quot;라고 말합니다. 실제로는 얼마나 자주 맞을까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../23/">← 중심극한정리는 무한리필 뷔페이다</a> <a class="next" href="../25/">가설검정은 청혼이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>
