@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>상관계수란? 상관계수도 평균이다 | 최프란의 비유</title>
+<meta name="description" content="집은 벽돌로 짓고, 통계학은 평균으로 지은 집입니다. 분산은 알고 보니 평균이었습니다. 공분산도 그랬고, 표준편차는 평균의 제곱근입니다. 이제 &quot;상관계수&quot;라고 적힌 문을 하나 더 열고 안을 들여다보세요. 긴 공식 뒤에 있는 것은 늘 보던 그 방법입니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="상관계수란? 상관계수도 평균이다">
+<meta property="og:description" content="집은 벽돌로 짓고, 통계학은 평균으로 지은 집입니다. 분산은 알고 보니 평균이었습니다. 공분산도 그랬고, 표준편차는 평균의 제곱근입니다. 이제 &quot;상관계수&quot;라고 적힌 문을 하나 더 열고 안을 들여다보세요. 긴 공식 뒤에 있는 것은 늘 보던 그 방법입니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/19/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/19/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/19/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/19/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/19/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/3/">Part III. 관계</a> · 7장. 공분산과 상관</p>
+<h1>상관계수도 평균이다</h1>
+<p class="ep">EP-019</p>
+<figure class="photo"><img src="../../../ep/19/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>집은 벽돌로 짓고, 통계학은 평균으로 지은 집입니다. 분산은 알고 보니 평균이었습니다. 공분산도 그랬고, 표준편차는 평균의 제곱근입니다. 이제 "상관계수"라고 적힌 문을 하나 더 열고 안을 들여다보세요. 긴 공식 뒤에 있는 것은 늘 보던 그 방법입니다. 무언가를 가져다가, 모두 더하고, 몇 개인지로 나눕니다. 이번에도 중요한 질문은 이것입니다. 무엇의 평균일까요?</p><figure class="art"><img src="../../../ep/19/figure-1.svg" alt="긴 벽돌 복도의 옆문 몇 개는 이미 열려 환하다. 복도 끝에서 젊은 여성이 무늬를 새긴 무거운 문을 당겨 열고, 그 안에서 밝은 빛이 바닥으로 쏟아진다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>통계학은 평균으로 지은 집입니다. &quot;상관계수&quot;라고 적힌 문을 하나 더 열어도 그 뒤에는 늘 보던 방법이 있습니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>평균으로 지은 집 = 같은 방법을 되풀이해 만든 통계학</li><li>새로 연 방 = 피어슨 상관계수 r</li><li>이 방의 벽돌 = 사례마다 하나씩, 짝을 이룬 z 점수의 곱</li><li>벽돌을 모두 더하기 = z 점수 곱의 합</li><li>몇 개인지로 나누기 = n − 1로 나누기(표준편차를 구할 때와 같은 수)</li><li>완성된 평균 = −1에서 +1 사이의 수 r</li></ul><figure class="art"><img src="../../../ep/19/figure-2.svg" alt="&quot;1번 쪽지시험의 z&quot;(−1, 0, 1), &quot;2번 쪽지시험의 z&quot;(−1, 1, 0), &quot;곱&quot;(1, 0, 0)의 세 열이 있는 표. 아래에 &quot;합 1을 n − 1 = 2로 나누기&quot;라고 적혀 있고, 크게 &quot;r = 0.5&quot;라고 적혀 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>학생 세 명의 z 점수 곱은 1, 0, 0입니다. 합 1을 n − 1 = 2로 나누면 r = 0.5입니다.<br><span class="words">그림 속 영어: z on quiz 1 1번 쪽지시험의 z · z on quiz 2 2번 쪽지시험의 z · product 곱 · sum 1, divided by n − 1 = 2 합 1을 n − 1 = 2로 나누기</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/mtQbROaRR5Y" title="상관계수도 평균이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=mtQbROaRR5Y">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-241">학생 다섯 명으로 상관 하나를 구합니다. 그중 한 명이 얼마나 바꿀 수 있을까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../18/">← 공분산은 사국지이다</a> <a class="next" href="../20/">피어슨 상관계수는 표준 공분산이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>

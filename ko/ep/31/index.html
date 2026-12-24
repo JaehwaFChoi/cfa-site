@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>t 검정이란? 기네스 양조장에서 태어난 검정 | 최프란의 비유</title>
+<meta name="description" content="20세기 초, 더블린의 기네스 양조장은 맥주 양조에 화학과 통계학을 들여오려고 뛰어난 이과 졸업생들을 뽑았습니다. 그 가운데 윌리엄 실리 고셋은 현실적인 문제에 부딪혔습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="t 검정이란? 기네스 양조장에서 태어난 검정">
+<meta property="og:description" content="20세기 초, 더블린의 기네스 양조장은 맥주 양조에 화학과 통계학을 들여오려고 뛰어난 이과 졸업생들을 뽑았습니다. 그 가운데 윌리엄 실리 고셋은 현실적인 문제에 부딪혔습니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/31/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/31/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/31/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/31/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/31/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. 통계적 추론</a> · 15장. 흔히 쓰는 검정</p>
+<h1>스튜던트 t 검정은 기네스 맛 검정이다</h1>
+<p class="ep">EP-031</p>
+<figure class="photo"><img src="../../../ep/31/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>20세기 초, 더블린의 기네스 양조장은 맥주 양조에 화학과 통계학을 들여오려고 뛰어난 이과 졸업생들을 뽑았습니다. 그 가운데 윌리엄 실리 고셋은 현실적인 문제에 부딪혔습니다. 검사는 느리고 돈이 들었기 때문에, 표본 몇 개만으로 생산한 맥주 전체의 품질을 판단해야 했습니다. 당시의 통계학은 큰 표본에는 잘 맞았지만 작은 표본에는 그렇지 않았습니다. 고셋은 작은 표본에도 맞는 검정을 만들어 1908년에 발표했습니다. 회사는 직원이 자기 이름으로 논문을 내는 것을 원하지 않았기 때문에, 고셋은 스튜던트(Student)라는 필명을 썼습니다. 통계를 배우는 학생이라면 누구나 배우는 이 검정은 본래 양조장의 품질 검사입니다.</p><figure class="art"><img src="../../../ep/31/figure-1.svg" alt="높은 구리 통 네 개가 있는 양조장. 그 앞에서 조끼를 입고 셔츠 소매를 걷은 젊은 남자가 시료 다섯 병이 놓인 나무 쟁반을 나른다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>거대한 구리 통에 생산한 맥주 전체가 들어 있고, 양조 기술자는 시료 몇 병으로 그것을 판단해야 합니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>양조장에서 조금씩 뽑은 시료 = 모집단에서 뽑은 작은 표본</li><li>몇 번의 측정으로 생산량 전체를 판단하기 = 표본 평균으로 모집단 평균을 추론하기</li><li>제품이 실제로 얼마나 들쭉날쭉한지 모르는 것 = 모집단의 표준편차 σ를 모르는 것</li><li>고셋의 새 도구 = t 검정과 t 분포</li><li>필명 &quot;스튜던트&quot; = 이 검정을 스튜던트 t 검정이라고 하는 까닭</li><li>양조장의 영업 비밀 = 저자의 진짜 이름을 숨긴 까닭</li></ul><figure class="art"><img src="../../../ep/31/figure-2.svg" alt="화살표로 이어진 카드 두 장. 왼쪽 카드는 z이고 차이를 σ / √n으로 나눈다. σ에 동그라미가 있고 &quot;알고 있음&quot;이라고 적혀 있다. 오른쪽 카드는 t이고 차이를 s / √n으로 나눈다. s에 점선 동그라미가 있고 &quot;표본에서 추정함&quot;이라고 적혀 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>차이를 표준오차로 나누는 모양은 같고, 한 가지만 바뀝니다. 알고 있는 σ 대신 표본에서 추정한 s를 씁니다.<br><span class="words">그림 속 영어: difference over 차이 나누기 · known 알고 있음 · estimated from the sample 표본에서 추정함</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/s5OHyPSDMic" title="스튜던트 t 검정은 기네스 맛 검정이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=s5OHyPSDMic">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-016">평균도 같고 흩어진 정도도 같습니다. 검정은 왜 마음을 바꿀까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../34/">← 자유도는 가불하고 받은 월급 명세서이다</a> <a class="next" href="../33/">z 분포와 t 분포는 영화 대여이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>

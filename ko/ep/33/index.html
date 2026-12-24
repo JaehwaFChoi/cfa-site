@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>z 분포와 t 분포의 차이: DVD 대여 요금 | 최프란의 비유</title>
+<meta name="description" content="스트리밍이 자리 잡기 전에는 많은 사람이 슈퍼마켓 앞의 무인 대여기에서 DVD를 빌려 보았습니다. 규칙은 간단했습니다. 디스크를 가지고 있는 날마다 2달러쯤 되는 적은 요금을 냈습니다. 첫째 날, 둘째 날, 셋째 날, 하루 늦을 때마다 요금이 붙어 청구서에 나타났습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="z 분포와 t 분포의 차이: DVD 대여 요금">
+<meta property="og:description" content="스트리밍이 자리 잡기 전에는 많은 사람이 슈퍼마켓 앞의 무인 대여기에서 DVD를 빌려 보았습니다. 규칙은 간단했습니다. 디스크를 가지고 있는 날마다 2달러쯤 되는 적은 요금을 냈습니다. 첫째 날, 둘째 날, 셋째 날, 하루 늦을 때마다 요금이 붙어 청구서에 나타났습니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/33/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/33/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/33/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/33/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/33/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. 통계적 추론</a> · 15장. 흔히 쓰는 검정</p>
+<h1>z 분포와 t 분포는 영화 대여이다</h1>
+<p class="ep">EP-033</p>
+<figure class="photo"><img src="../../../ep/33/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>스트리밍이 자리 잡기 전에는 많은 사람이 슈퍼마켓 앞의 무인 대여기에서 DVD를 빌려 보았습니다. 규칙은 간단했습니다. 디스크를 가지고 있는 날마다 2달러쯤 되는 적은 요금을 냈습니다. 첫째 날, 둘째 날, 셋째 날, 하루 늦을 때마다 요금이 붙어 청구서에 나타났습니다. 하지만 두어 주가 지나면 요금이 더 붙지 않았습니다. 그때부터 대여기는 사실상 이렇게 말하는 셈이었습니다. "그냥 가지세요. 그 값은 다 내셨어요." 처음에는 하루하루가 중요했지만, 그 지점을 지나면 하루 더 가지고 있어도 달라지는 것이 없었습니다.</p><figure class="art"><img src="../../../ep/33/figure-1.svg" alt="저녁, 불 켜진 슈퍼마켓 앞. 수염 난 남자가 은은하게 빛나는 키 큰 대여기의 투입구에서 무늬 없는 디스크 케이스를 꺼낸다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>슈퍼마켓 앞 무인 대여기에서 디스크를 빌렸습니다. 이제부터는 가지고 있는 날마다 셈에 들어갑니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>디스크를 가지고 있는 날수 = 표본 크기(더 정확히는 자유도)</li><li>하루마다 요금이 붙는 처음 며칠 = 관측값 하나가 늘 때마다 t 분포가 눈에 띄게 달라지는 작은 표본</li><li>그 지점을 지나 요금이 더 붙지 않는 때 = t 분포가 z 분포(표준정규분포)와 사실상 같아지는 큰 표본</li><li>이제 그냥 내 것이 된 디스크 = t 분포가 다가가는 종점인 z 분포</li><li>처음 며칠의 요금 = 작은 표본에서 t 임계값이 더 멀리 있는 만큼</li></ul><figure class="art"><img src="../../../ep/33/figure-2.svg" alt="자유도 5, 10, 30, 100, 1,000이 같은 간격으로 놓이고 값은 2.57, 2.23, 2.04, 1.98, 1.96이다. 점을 이은 점선이 &quot;z: 1.96&quot;이라고 적힌 수평 점선을 향해 내려간다. &quot;처음에는 비쌈&quot;, &quot;나중에는 거의 상관없음&quot;이라고 적혀 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>α = .05에서 양측검정의 임계값은 z 값 1.96을 향해 내려갑니다. 자유도(df)가 5에서 10으로 늘면 많이 달라지지만, 100에서 1,000으로 늘면 소수점 둘째 자리만 달라집니다.<br><span class="words">그림 속 영어: df 자유도 · early ones cost a lot 처음에는 비쌈 · later ones hardly matter 나중에는 거의 상관없음</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/GlUAmRIgyUs" title="z 분포와 t 분포는 영화 대여이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=GlUAmRIgyUs">YouTube에서 보기</a></figcaption></figure></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../31/">← 스튜던트 t 검정은 기네스 맛 검정이다</a> <a class="next" href="../258/">가족단위 오류율은 건강한 사람의 검사 결과지에 찍힌 빨간 표시이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>

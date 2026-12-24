@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>중심극한정리란? 입장료 한 번이면 되는 무한리필 뷔페 | 최프란의 비유</title>
+<meta name="description" content="음식값을 내는 방법은 두 가지입니다. 접시마다 값을 내는 식당에서는 요리 하나하나에 가격이 있어서, 하나 더 먹으면 돈을 또 냅니다. 무한리필 뷔페에서는 입구에서 한 번만 내면 먹고 싶은 만큼 먹을 수 있습니다. 늘 어느 한쪽이 더 나은 것은 아닙니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="중심극한정리란? 입장료 한 번이면 되는 무한리필 뷔페">
+<meta property="og:description" content="음식값을 내는 방법은 두 가지입니다. 접시마다 값을 내는 식당에서는 요리 하나하나에 가격이 있어서, 하나 더 먹으면 돈을 또 냅니다. 무한리필 뷔페에서는 입구에서 한 번만 내면 먹고 싶은 만큼 먹을 수 있습니다. 늘 어느 한쪽이 더 나은 것은 아닙니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/23/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/23/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/23/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/23/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/23/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. 통계적 추론</a> · 13장. 표본에서 모집단으로</p>
+<h1>중심극한정리는 무한리필 뷔페이다</h1>
+<p class="ep">EP-023</p>
+<figure class="photo"><img src="../../../ep/23/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>음식값을 내는 방법은 두 가지입니다. 접시마다 값을 내는 식당에서는 요리 하나하나에 가격이 있어서, 하나 더 먹으면 돈을 또 냅니다. 무한리필 뷔페에서는 입구에서 한 번만 내면 먹고 싶은 만큼 먹을 수 있습니다. 늘 어느 한쪽이 더 나은 것은 아닙니다. 하지만 많이 먹을 생각이라면 입장료를 내는 쪽이 이득입니다. 입장료를 기꺼이 내고 그 집의 규칙을 지키기만 한다면요.</p><figure class="art"><img src="../../../ep/23/figure-1.svg" alt="입구에서 나이 든 여성이 작은 받침대의 두루마리에서 입장권 한 장을 뜯는다. 그 뒤로 김이 나는 구이, 샐러드, 만두, 국수, 과일이 가득한 긴 뷔페 탁자가 멀리까지 이어진다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>뷔페에서는 입구에서 한 번만 돈을 냅니다. 최프란의 비유에서 입장료는 중심극한정리의 세 가지 조건입니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>음식 한 접시 = z 분포표를 한 번 써서 비율이나 백분위수를 찾기</li><li>접시마다 내는 값 = 점수 X가 정규분포를 따르는지 매번 확인하기</li><li>뷔페 = 중심극한정리</li><li>입장료 = 세 가지 조건: 평균에 관한 질문일 것, 표본이 충분히 클 것, 무선표본일 것</li><li>먹고 싶은 만큼 먹기 = X의 모양이 어떻든 표본 평균에 z 분포표를 몇 번이고 쓰기</li><li>그 집의 규칙 = 조건은 정말로 맞아야 함. 다른 뷔페의 표로는 아무것도 먹을 수 없음</li></ul><figure class="art"><img src="../../../ep/23/figure-2.svg" alt="위쪽에 빗금 친 점수 분포 세 개가 있다. 각각 &quot;치우침&quot;, &quot;평평함&quot;, &quot;봉우리 두 개&quot;라고 적혀 있다. &quot;평균 내기&quot;라고 적힌 화살표가 각각 아래의 표본 평균 히스토그램으로 내려가는데, 세 히스토그램은 거의 똑같은 종 모양이다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>점수의 모양이 어떻든, 30개씩 뽑은 표본의 평균은 종 모양에 가깝게 나옵니다. 평균은 난수 시작값을 고정해 모의실험한 것이고, 점수보다 좁은 눈금에 그렸습니다.<br><span class="words">그림 속 영어: skewed 치우침 · flat 평평함 · two peaks 봉우리 두 개 · take means 평균 내기</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/LEUo3H8n4To" title="중심극한정리는 무한리필 뷔페이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=LEUo3H8n4To">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-007">한쪽으로 치우친 무리가 완벽한 종 모양을 만들 수 있을까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../21/">← 표집분포는 비트코인이다</a> <a class="next" href="../24/">구간추정은 술래잡기 놀이이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>

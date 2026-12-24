@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>공분산이란? 네 왕국의 전쟁 | 최프란의 비유</title>
+<meta name="description" content="네 귀퉁이에 왕국이 하나씩, 모두 넷으로 나뉜 상상의 지도를 떠올려 보세요. 네 왕국은 전쟁 중입니다. 혼자서는 이길 수 없으니 동맹을 맺습니다. 지도에서 서로 마주 보는 왕국끼리, 오른쪽 위는 왼쪽 아래와, 왼쪽 위는 오른쪽 아래와 손을 잡습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="공분산이란? 네 왕국의 전쟁">
+<meta property="og:description" content="네 귀퉁이에 왕국이 하나씩, 모두 넷으로 나뉜 상상의 지도를 떠올려 보세요. 네 왕국은 전쟁 중입니다. 혼자서는 이길 수 없으니 동맹을 맺습니다. 지도에서 서로 마주 보는 왕국끼리, 오른쪽 위는 왼쪽 아래와, 왼쪽 위는 오른쪽 아래와 손을 잡습니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/18/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/18/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/18/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/18/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/18/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/3/">Part III. 관계</a> · 7장. 공분산과 상관</p>
+<h1>공분산은 사국지이다</h1>
+<p class="ep">EP-018</p>
+<figure class="photo"><img src="../../../ep/18/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>네 귀퉁이에 왕국이 하나씩, 모두 넷으로 나뉜 상상의 지도를 떠올려 보세요. 네 왕국은 전쟁 중입니다. 혼자서는 이길 수 없으니 동맹을 맺습니다. 지도에서 서로 마주 보는 왕국끼리, 오른쪽 위는 왼쪽 아래와, 왼쪽 위는 오른쪽 아래와 손을 잡습니다. 이제 두 동맹이 남았고 질문은 간단합니다. 어느 동맹이 땅을 더 많이 차지했을까요?</p><figure class="art"><img src="../../../ep/18/figure-1.svg" alt="왼쪽의 여성과 오른쪽의 나이 든 남성이 탁자 위의 큰 지도 위로 몸을 숙이고 있다. 조금 위에서 본 지도에는 네 귀퉁이에 성이 하나씩 있고 한가운데에 나침반 표시가 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>네 귀퉁이에 왕국이 하나씩 있는 상상의 지도입니다. 지도는 산점도이고, 중심은 두 변인이 모두 평균인 자리입니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>지도 = 두 변인 X와 Y의 산점도</li><li>지도의 중심 = 두 변인이 모두 평균인 점</li><li>네 왕국 = 그 중심을 둘러싼 네 영역(I 오른쪽 위, II 왼쪽 위, III 왼쪽 아래, IV 오른쪽 아래)</li><li>I과 III의 대각선 동맹 = &quot;올라가는&quot; 동맹: 높으면 높고 낮으면 낮음</li><li>II와 IV의 대각선 동맹 = &quot;내려가는&quot; 동맹: 한쪽이 높으면 다른 쪽이 낮음</li><li>동맹을 묶는 조약 = 두 편차점수를 곱하기</li><li>동맹마다 힘을 세기 = 그 곱을 평균 내기</li><li>이긴 동맹 = 공분산의 부호</li></ul><figure class="art"><img src="../../../ep/18/figure-2.svg" alt="대체로 올라가는 점 20개의 산점도가 두 평균선으로 네 칸으로 나뉜다. I(오른쪽 위)과 III(왼쪽 아래)은 무늬가 없고 &quot;+ × + = +&quot;, &quot;− × − = +&quot;라고 적혀 있다. II와 IV는 빗금이 있고 &quot;− × + = −&quot;, &quot;+ × − = −&quot;라고 적혀 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>편차점수로 보면 두 평균선이 산점도를 네 왕국으로 나눕니다. 곱은 I과 III에서 양수이고 II와 IV에서 음수입니다.<br><span class="words">그림 속 영어: times 곱하기</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/XbmDM_ycfZY" title="공분산은 사국지이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=XbmDM_ycfZY">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-204">똑같은 다섯 가족인데 갑자기 숫자가 달라졌습니다. 무슨 일일까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../44/">← 선형 관계의 정도는 말랑한 공 누르기이다</a> <a class="next" href="../19/">상관계수도 평균이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>
