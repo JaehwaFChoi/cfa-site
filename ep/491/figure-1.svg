@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M840,80L840,620" fill="none" stroke="#4A3B31" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M675,108L817,108L817,192L675,192Z" fill="#8E867A"/>
+<path d="M675,108L817,108L817,192L675,192L675,108" fill="none" stroke="#4A3B31" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M375,238L517,238L517,322L375,322Z" fill="#8E867A"/>
+<path d="M375,238L517,238L517,322L375,322L375,238" fill="none" stroke="#4A3B31" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M525,238L667,238L667,322L525,322Z" fill="#C9C2B5"/>
+<path d="M525,238L667,238L667,322L525,322L525,238" fill="none" stroke="#4A3B31" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M675,238L817,238L817,322L675,322Z" fill="#8E867A"/>
+<path d="M675,238L817,238L817,322L675,322L675,238" fill="none" stroke="#4A3B31" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M525,368L667,368L667,452L525,452Z" fill="#8E867A"/>
+<path d="M525,368L667,368L667,452L525,452L525,368" fill="none" stroke="#4A3B31" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M675,368L817,368L817,452L675,452Z" fill="#C9C2B5"/>
+<path d="M675,368L817,368L817,452L675,452L675,368" fill="none" stroke="#4A3B31" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M225,498L367,498L367,582L225,582Z" fill="#8E867A"/>
+<path d="M225,498L367,498L367,582L225,582L225,498" fill="none" stroke="#4A3B31" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M375,498L517,498L517,582L375,582Z" fill="#C9C2B5"/>
+<path d="M375,498L517,498L517,582L375,582L375,498" fill="none" stroke="#4A3B31" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M525,498L667,498L667,582L525,582Z" fill="#8E867A"/>
+<path d="M525,498L667,498L667,582L525,582L525,498" fill="none" stroke="#4A3B31" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M675,498L817,498L817,582L675,582Z" fill="#C9C2B5"/>
+<path d="M675,498L817,498L817,582L675,582L675,498" fill="none" stroke="#4A3B31" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="710" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="59.4" text-anchor="middle" fill="#4A3B31">time varies</text>
+<text x="985" y="330" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="59.4" text-anchor="middle" fill="#4A3B31">level</text>
+<text x="985" y="410" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="59.4" text-anchor="middle" fill="#4A3B31">fixed</text>
+</svg>

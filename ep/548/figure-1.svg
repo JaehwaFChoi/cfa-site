@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M100,640L1120,640" fill="none" stroke="#4A3B31" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420,120L420,662" fill="none" stroke="#8A5BA0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="20 14"/>
+<text x="420" y="735" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="55.8" text-anchor="middle" fill="#4A3B31">0</text>
+<path d="M204,232Q204,250 204,259L204,268" fill="none" stroke="#C98A2B" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M996,232Q996,250 996,259L996,268" fill="none" stroke="#C98A2B" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M204,250Q223.8,250 233.7,250Q243.6,250 253.5,250Q263.4,250 273.3,250Q283.2,250 293.1,250Q303,250 312.9,250Q322.8,250 332.7,250Q342.6,250 352.5,250Q362.4,250 372.3,250Q382.2,250 392.1,250Q402,250 411.9,250Q421.8,250 431.7,250Q441.6,250 451.5,250Q461.4,250 471.3,250Q481.2,250 491.1,250Q501,250 510.9,250Q520.8,250 530.7,250Q540.6,250 550.5,250Q560.4,250 570.3,250Q580.2,250 590.1,250Q600,250 609.9,250Q619.8,250 629.7,250Q639.6,250 649.5,250Q659.4,250 669.3,250Q679.2,250 689.1,250Q699,250 708.9,250Q718.8,250 728.7,250Q738.6,250 748.5,250Q758.4,250 768.3,250Q778.2,250 788.1,250Q798,250 807.9,250Q817.8,250 827.7,250Q837.6,250 847.5,250Q857.4,250 867.3,250Q877.2,250 887.1,250Q897,250 906.9,250Q916.8,250 926.7,250Q936.6,250 946.5,250Q956.4,250 966.3,250Q976.2,250 986.1,250L996,250" fill="none" stroke="#C98A2B" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="204" y="200" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="50.4" text-anchor="middle" fill="#4A3B31">−12</text>
+<text x="996" y="200" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="50.4" text-anchor="middle" fill="#4A3B31">+32</text>
+<text x="726" y="340" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="46.8" text-anchor="middle" fill="#4A3B31">We do not know yet</text>
+<path d="M405.6,472Q405.6,490 405.6,499L405.6,508" fill="none" stroke="#2F8A78" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M441.6,472Q441.6,490 441.6,499L441.6,508" fill="none" stroke="#2F8A78" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M405.6,490Q423.6,490 432.6,490L441.6,490" fill="none" stroke="#2F8A78" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="375.6" y="508" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="50.4" text-anchor="end" fill="#4A3B31">−0.8</text>
+<text x="471.6" y="508" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="50.4" text-anchor="start" fill="#4A3B31">+1.2</text>
+<text x="735" y="590" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="46.8" text-anchor="middle" fill="#4A3B31">about one point at most</text>
+</svg>

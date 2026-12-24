@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M80,610L1120,610" fill="none" stroke="#4A3B31" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M125,130L255,130L255,610L125,610Z" fill="#F3EEE4"/>
+<path d="M125,130L255,130L255,610L125,610Z" fill="none" stroke="#4A3B31" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M127,608.5L253,608.5L253,610L127,610Z" fill="#C23B45"/>
+<text x="190" y="584" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="50.4" text-anchor="middle" fill="#4A3B31">2</text>
+<path d="M315,130L445,130L445,610L315,610Z" fill="#F3EEE4"/>
+<path d="M315,130L445,130L445,610L315,610Z" fill="none" stroke="#4A3B31" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M317,607.1L443,607.1L443,610L317,610Z" fill="#C23B45"/>
+<text x="380" y="584" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="50.4" text-anchor="middle" fill="#4A3B31">6</text>
+<path d="M715,130L845,130L845,610L715,610Z" fill="#F3EEE4"/>
+<path d="M715,130L845,130L845,610L715,610Z" fill="none" stroke="#4A3B31" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M717,418L843,418L843,610L717,610Z" fill="#5E88A0"/>
+<path d="M717,418L843,418L843,610L717,610Z" fill="none" stroke="#4A3B31" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="780" y="400" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="50.4" text-anchor="middle" fill="#4A3B31">400</text>
+<path d="M905,130L1035,130L1035,610L905,610Z" fill="#F3EEE4"/>
+<path d="M905,130L1035,130L1035,610L905,610Z" fill="none" stroke="#4A3B31" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M907,370L1033,370L1033,610L907,610Z" fill="#5E88A0"/>
+<path d="M907,370L1033,370L1033,610L907,610Z" fill="none" stroke="#4A3B31" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="970" y="352" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="50.4" text-anchor="middle" fill="#4A3B31">500</text>
+<text x="200" y="710" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="61.2" text-anchor="middle" fill="#4A3B31">× 3</text>
+<text x="385" y="710" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="61.2" text-anchor="middle" fill="#4A3B31">+ 4</text>
+<text x="765" y="710" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="61.2" text-anchor="middle" fill="#4A3B31">× 1.25</text>
+<text x="1000" y="710" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="61.2" text-anchor="middle" fill="#4A3B31">+ 100</text>
+<text x="580" y="150" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="45" text-anchor="middle" fill="#4A3B31">of 1,000</text>
+</svg>

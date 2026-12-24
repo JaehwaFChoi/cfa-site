@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M81.3,176L150.7,176" fill="none" stroke="#4A3B31" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M81.3,176L150.7,176" fill="none" stroke="#3F6FA8" stroke-width="14.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M193.3,516L262.7,516" fill="none" stroke="#4A3B31" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M193.3,516L262.7,516" fill="none" stroke="#3F6FA8" stroke-width="14.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M305.3,312L374.7,312" fill="none" stroke="#4A3B31" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M305.3,312L374.7,312" fill="none" stroke="#3F6FA8" stroke-width="14.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M417.3,652L486.7,652" fill="none" stroke="#4A3B31" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M417.3,652L486.7,652" fill="none" stroke="#3F6FA8" stroke-width="14.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M529.3,244L598.7,244" fill="none" stroke="#4A3B31" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M529.3,244L598.7,244" fill="none" stroke="#3F6FA8" stroke-width="14.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60,380L620,380" fill="none" stroke="#4A3B31" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690,90L690,690" fill="none" stroke="#8E867A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="20 14"/>
+<text x="930" y="300" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="55.8" text-anchor="middle" fill="#4A3B31">136 / 5 = 27.2</text>
+<text x="930" y="530" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="55.8" text-anchor="middle" fill="#4A3B31">136 / 4 = 34</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M90,250L1110,250" fill="none" stroke="#9A9086" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90,306L1110,306" fill="none" stroke="#9A9086" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90,362L1110,362" fill="none" stroke="#9A9086" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90,418L1110,418" fill="none" stroke="#9A9086" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90,474L1110,474" fill="none" stroke="#9A9086" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M199.6,409L199.6,229.8" fill="none" stroke="#D97757" stroke-width="13.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M198.7,395.8Q205.8,403 205.2,413.1Q204.7,423.1 196.7,432.2Q188.8,441.3 176.5,445.9Q164.2,450.5 152.2,449Q140.2,447.4 133.2,440.2Q126.1,433 126.7,422.9Q127.2,412.9 135.2,403.8Q143.1,394.7 155.5,390.1Q167.8,385.5 179.7,387Q191.7,388.6 198.7,395.8Z" fill="#D97757"/>
+<path d="M198.7,395.8Q205.8,403 205.2,413.1Q204.7,423.1 196.7,432.2Q188.8,441.3 176.5,445.9Q164.2,450.5 152.2,449Q140.2,447.4 133.2,440.2Q126.1,433 126.7,422.9Q127.2,412.9 135.2,403.8Q143.1,394.7 155.5,390.1Q167.8,385.5 179.7,387Q191.7,388.6 198.7,395.8Z" fill="none" stroke="#4A3B31" stroke-width="6.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M308.1,381L308.1,201.8" fill="none" stroke="#D97757" stroke-width="13.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M307.2,367.8Q314.3,375 313.7,385.1Q313.2,395.1 305.2,404.2Q297.3,413.3 285,417.9Q272.7,422.5 260.7,421Q248.7,419.4 241.7,412.2Q234.6,405 235.2,394.9Q235.8,384.9 243.7,375.8Q251.7,366.7 264,362.1Q276.3,357.5 288.2,359Q300.2,360.6 307.2,367.8Z" fill="#D97757"/>
+<path d="M307.2,367.8Q314.3,375 313.7,385.1Q313.2,395.1 305.2,404.2Q297.3,413.3 285,417.9Q272.7,422.5 260.7,421Q248.7,419.4 241.7,412.2Q234.6,405 235.2,394.9Q235.8,384.9 243.7,375.8Q251.7,366.7 264,362.1Q276.3,357.5 288.2,359Q300.2,360.6 307.2,367.8Z" fill="none" stroke="#4A3B31" stroke-width="6.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="232" y="640" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="99" text-anchor="middle" fill="#D97757">hint</text>
+<path d="M419,180L1091,180Q1125,180 1125,214L1125,506Q1125,540 1091,540L419,540Q385,540 385,506L385,214Q385,180 419,180Z" fill="none" stroke="#3D7A74" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="755" y="640" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="99" text-anchor="middle" fill="#3D7A74">answer</text>
+<path d="M385,605Q405.7,605 416.1,605Q426.4,605 436.8,605Q447.1,605 457.5,605Q467.9,605 478.2,605Q488.6,605 498.9,605Q509.3,605 519.6,605L530,605" fill="none" stroke="#4A3B31" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500.2,621.3Q515.1,613.2 522.5,609.1Q530,605 522.5,600.9Q515.1,596.8 507.6,592.8L500.2,588.7" fill="none" stroke="#4A3B31" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

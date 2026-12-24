@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M180,90L180,650L1120,650" fill="none" stroke="#4A3B31" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180,120L1120,120" fill="none" stroke="#A9A295" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16 14"/>
+<path d="M180,635.7L195.7,633.5L211.3,631.1L227,628.3L242.7,625.2L258.3,621.7L274,617.8L289.7,613.5L305.3,608.7L321,603.3L336.7,597.5L352.3,591.1L368,584.1L383.7,576.6L399.3,568.6L415,560L430.7,550.9L446.3,541.2L462,531.1L477.7,520.5L493.3,509.6L509,498.2L524.7,486.5L540.3,474.4L556,462.2L571.7,449.6L587.3,436.9L603,424.1L618.7,411.1L634.3,398.1L650,385L665.7,371.9L681.3,358.9L697,345.9L712.7,333.1L728.3,320.4L744,307.8L759.7,295.6L775.3,283.5L791,271.8L806.7,260.4L822.3,249.5L838,238.9L853.7,228.8L869.3,219.1L885,210L900.7,201.4L916.3,193.4L932,185.9L947.7,178.9L963.3,172.5L979,166.7L994.7,161.3L1010.3,156.5L1026,152.2L1041.7,148.3L1057.3,144.8L1073,141.7L1088.7,138.9L1104.3,136.5L1120,134.3" fill="none" stroke="#5E5750" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M597.8,650L597.8,428.4L180,428.4" fill="none" stroke="#8E867A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 11"/>
+<path d="M702.2,650L702.2,341.6L180,341.6" fill="none" stroke="#8E867A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 11"/>
+<path d="M597.8,650L702.2,650" fill="none" stroke="#4A3B31" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180,428.4L180,341.6" fill="none" stroke="#4A3B31" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M963.3,650L963.3,172.5L180,172.5" fill="none" stroke="#8E867A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 11"/>
+<path d="M1067.8,650L1067.8,142.7L180,142.7" fill="none" stroke="#8E867A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 11"/>
+<path d="M963.3,650L1067.8,650" fill="none" stroke="#4A3B31" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180,172.5L180,142.7" fill="none" stroke="#4A3B31" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="940" y="735" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="54" text-anchor="middle" fill="#4A3B31">ability</text>
+<text x="112" y="400" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="54" text-anchor="middle" fill="#4A3B31" transform="rotate(-90 112 400)">expected score</text>
+</svg>

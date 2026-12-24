@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#FFFFFF"/>
+<path d="M60,560L1140,560" fill="none" stroke="#4A3B31" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170,552Q170,531 170,520.5Q170,510 170,499.5Q170,489 170,478.5Q170,468 170,457.5Q170,447 170,436.5Q170,426 170,415.5Q170,405 170,394.5Q170,384 170,373.5L170,363" fill="none" stroke="#3F7FB5" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M182.5,385.8Q170,363 163.8,374.4L157.5,385.8" fill="none" stroke="#3F7FB5" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170" y="655" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="66.6" text-anchor="middle" fill="#4A3B31">.07</text>
+<path d="M370,552Q370,531.8 370,521.6Q370,511.5 370,501.4Q370,491.3 370,481.1Q370,471 370,460.9Q370,450.8 370,440.6Q370,430.5 370,420.4Q370,410.3 370,400.1Q370,390 370,379.9Q370,369.8 370,359.6Q370,349.5 370,339.4Q370,329.3 370,319.1Q370,309 370,298.9Q370,288.8 370,278.6Q370,268.5 370,258.4Q370,248.3 370,238.1Q370,228 370,217.9Q370,207.8 370,197.6Q370,187.5 370,177.4Q370,167.3 370,157.1L370,147" fill="none" stroke="#4F8F5B" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M382.5,169.8Q370,147 363.8,158.4L357.5,169.8" fill="none" stroke="#4F8F5B" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="370" y="655" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="66.6" text-anchor="middle" fill="#4A3B31">.15</text>
+<path d="M570,552Q570,531 570,520.5Q570,510 570,499.5Q570,489 570,478.5Q570,468 570,457.5Q570,447 570,436.5Q570,426 570,415.5Q570,405 570,394.5Q570,384 570,373.5L570,363" fill="none" stroke="#D79A2B" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M582.5,385.8Q570,363 563.8,374.4L557.5,385.8" fill="none" stroke="#D79A2B" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="570" y="655" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="66.6" text-anchor="middle" fill="#4A3B31">.07</text>
+<path d="M770,552Q770,531.8 770,521.6Q770,511.5 770,501.4Q770,491.3 770,481.1L770,471" fill="none" stroke="#C2512E" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M782.5,493.8Q770,471 763.8,482.4L757.5,493.8" fill="none" stroke="#C2512E" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="770" y="655" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="66.6" text-anchor="middle" fill="#4A3B31">.03</text>
+<path d="M80,333.3L1130,333.3" fill="none" stroke="#7E7468" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24 18"/>
+<path d="M1030,552Q1030,532.1 1030,522.2Q1030,512.2 1030,502.3Q1030,492.4 1030,482.4Q1030,472.5 1030,462.5Q1030,452.6 1030,442.6Q1030,432.7 1030,422.8Q1030,412.8 1030,402.9Q1030,392.9 1030,383Q1030,373.1 1030,363.1Q1030,353.2 1030,343.2L1030,333.3" fill="none" stroke="#4A3B31" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1042.5,356.1Q1030,333.3 1023.8,344.7L1017.5,356.1" fill="none" stroke="#4A3B31" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1030" y="655" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="66.6" text-anchor="middle" fill="#4A3B31">.08</text>
+<text x="470" y="735" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="64.8" text-anchor="middle" fill="#4A3B31">gain</text>
+<text x="1010" y="735" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="64.8" text-anchor="middle" fill="#4A3B31">average</text>
+</svg>
