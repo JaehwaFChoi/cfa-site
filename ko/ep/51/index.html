@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>중다회귀의 결정계수(R²)란? 횟집에서 나누어 먹은 회 | 최프란의 비유</title>
+<meta name="description" content="작은 횟집은 아침마다 정해진 양의 회를 준비합니다. 문을 닫을 때 주인은 남은 것을 보고 한 가지를 묻습니다. 오늘 준비한 회를 얼마나 먹었을까? 손님이 혼자 먹으면 답은 쉽습니다. 손님 둘이 따로 와서 따로 앉아 자기 접시로 먹으면, 저마다 먹은 것을 더하면 됩니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="중다회귀의 결정계수(R²)란? 횟집에서 나누어 먹은 회">
+<meta property="og:description" content="작은 횟집은 아침마다 정해진 양의 회를 준비합니다. 문을 닫을 때 주인은 남은 것을 보고 한 가지를 묻습니다. 오늘 준비한 회를 얼마나 먹었을까? 손님이 혼자 먹으면 답은 쉽습니다. 손님 둘이 따로 와서 따로 앉아 자기 접시로 먹으면, 저마다 먹은 것을 더하면 됩니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/51/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/51/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/51/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/51/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/51/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. 회귀와 모형</a> · 17장. 중다회귀</p>
+<h1>중다회귀의 결정계수 R²은 횟집이다</h1>
+<p class="ep">EP-051</p>
+<figure class="photo"><img src="../../../ep/51/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>작은 횟집은 아침마다 정해진 양의 회를 준비합니다. 문을 닫을 때 주인은 남은 것을 보고 한 가지를 묻습니다. 오늘 준비한 회를 얼마나 먹었을까? 손님이 혼자 먹으면 답은 쉽습니다. 손님 둘이 따로 와서 따로 앉아 자기 접시로 먹으면, 저마다 먹은 것을 더하면 됩니다. 그런데 친구들은 함께 와서 나누어 먹을 때가 많습니다. 어떤 회는 둘이 같이 먹었고, 어느 점을 누가 먹었는지 아무도 말할 수 없습니다. 주인은 모두 얼마나 먹었는지는 정확히 알지만, 손님마다의 몫으로 깔끔하게 나눌 수는 없습니다.</p><figure class="art"><img src="../../../ep/51/figure-1.svg" alt="저녁의 횟집. 왼쪽에는 손님 둘이 따로 앉아 저마다 자기 접시로 먹고, 오른쪽에는 친구 둘이 한 접시로 젓가락을 뻗는다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>따로 앉은 손님은 상관이 없는 예측변인과 같아서 몫을 더하면 됩니다. 한 접시를 나누는 친구들은 상관된 예측변인과 같습니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>그날 준비한 회 = 종속변인의 전체 변동(전체제곱합)</li><li>손님 = 독립변인(예측변인)</li><li>손님이 먹은 회 = 그 예측변인이 설명하는 변동</li><li>남은 회 = 설명되지 않은 변동(잔차제곱합)</li><li>혼자 먹는 손님 = 단순회귀: R²은 상관의 제곱</li><li>따로 앉은 손님들 = 상관이 없는 예측변인들: 몫을 더하면 됨</li><li>나누어 먹는 친구들 = 상관된 예측변인들: 설명된 부분의 일부를 함께 가지며 어느 한쪽의 몫으로 돌릴 수 없음</li><li>모두가 먹은 양을 준비한 회로 나눈 값 = 중다회귀의 결정계수 R²</li></ul><figure class="art"><img src="../../../ep/51/figure-2.svg" alt="원 묶음 두 개. 왼쪽 &quot;상관 없음&quot;에서는 원 X1과 X2가 원 Y의 서로 다른 곳에 겹치고 0.25와 0.16, R² = 0.41이라고 적혀 있다. 오른쪽 &quot;상관 있음&quot;에서는 X1과 X2가 Y 안에서 서로도 겹치고, 함께 가진 부분에 빗금이 있으며 R² = 0.28이다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>예측변인 사이에 상관이 없으면 Y와 겹친 부분을 더하면 됩니다(0.25 + 0.16 = 0.41). 상관이 있으면 설명된 분산의 일부를 함께 가져 R²이 0.28입니다. 왼쪽 그림에서 겹친 넓이는 비율대로 계산했습니다.<br><span class="words">그림 속 영어: uncorrelated 상관 없음 · correlated 상관 있음</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/Yc2Wj3_7oQk" title="중다회귀의 결정계수 R²은 횟집이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=Yc2Wj3_7oQk">YouTube에서 보기</a></figcaption></figure></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../50/">← 결정계수 R²은 피팅룸이다</a> <a class="next" href="../53/">조정된 R²은 아마존 추가 구매 상품이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>

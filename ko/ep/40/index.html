@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>통계적 검정력이란? 경찰 로봇의 판단력 | 최프란의 비유</title>
+<meta name="description" content="경찰관을 기계로 다시 만든 경찰 로봇을 설계한다고 상상해 봅시다. 전투 로봇은 힘이 세고, 부수기 어렵고, 치명적이면 강력하다고 합니다. 경찰 로봇은 다릅니다. 평범한 거리에서 평범한 사람들 사이의 질서를 지키며, 용의자 앞에서 결정해야 합니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="통계적 검정력이란? 경찰 로봇의 판단력">
+<meta property="og:description" content="경찰관을 기계로 다시 만든 경찰 로봇을 설계한다고 상상해 봅시다. 전투 로봇은 힘이 세고, 부수기 어렵고, 치명적이면 강력하다고 합니다. 경찰 로봇은 다릅니다. 평범한 거리에서 평범한 사람들 사이의 질서를 지키며, 용의자 앞에서 결정해야 합니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/40/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/40/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/40/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/40/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/40/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. 통계적 추론</a> · 14장. 가설검정의 논리</p>
+<h1>통계적 검정력은 경찰 로봇의 판단력이다</h1>
+<p class="ep">EP-040</p>
+<figure class="photo"><img src="../../../ep/40/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>경찰관을 기계로 다시 만든 경찰 로봇을 설계한다고 상상해 봅시다. 전투 로봇은 힘이 세고, 부수기 어렵고, 치명적이면 강력하다고 합니다. 경찰 로봇은 다릅니다. 평범한 거리에서 평범한 사람들 사이의 질서를 지키며, 용의자 앞에서 결정해야 합니다. 나설 것인가, 참을 것인가? 때로는 틀릴 것입니다. 죄 있는 용의자를 놓아주면 나중에 다시 잡을 수 있습니다. 죄 없는 사람을 다치게 하면 되돌릴 수 없습니다. 그래서 좋은 경찰 로봇은 먼저 무죄 추정이라는 규칙 하나를 중심으로 설계하고, 그다음 두 번째 질문으로 평가합니다. 용의자가 정말로 죄가 있을 때, 얼마나 믿음직하게 나서는가?</p><figure class="art"><img src="../../../ep/40/figure-1.svg" alt="해가 낮게 깔린 저녁, 빈 거리에서 경찰 로봇이 조금 떨어진 곳의 얼굴 없는 옅은 회색 사람 윤곽과 마주 서 있다. 펼친 한 손을 반쯤 들고 어리둥절한 얼굴이며, 둘 다 그림자가 길다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>결정의 순간입니다. 용의자 앞에서 경찰 로봇은 나설지 참을지 정해야 합니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>용의자 = 검정할 사례</li><li>무죄 추정 = 영가설 H₀(&quot;용의자는 죄가 없다&quot;, &quot;효과가 없다&quot;)</li><li>용의자에게 나서기 = 영가설 기각하기</li><li>참기 = 영가설 유지하기</li><li>죄 없는 사람에게 나서기 = 제1종 오류, 비율은 α</li><li>죄 있는 용의자를 놓아주기 = 제2종 오류, 비율은 β</li><li>용의자가 정말로 죄가 있을 때 나서기 = 올바른 기각. 그 확률이 통계적 검정력 1 − β</li><li>죄 없는 사람이 다치는 일을 드물게 해 놓고 죄 있는 사람을 되도록 잘 잡게 만들기 = 먼저 α를 정하고 검정력을 가장 크게 하기</li></ul><figure class="art"><img src="../../../ep/40/figure-2.svg" alt="&quot;무엇이 검정력을 높이는가&quot;라는 글 아래 칸 네 개가 저마다 앞뒤 그림을 보여 준다. 멀어지는 두 곡선 &quot;더 큰 효과&quot;, 많아지는 점들 &quot;더 큰 표본&quot;, 매끄러워지는 들쭉날쭉한 곡선 &quot;더 적은 잡음&quot;, 그리고 파선 테두리 칸에서 기준선이 옮겨 가 꼬리가 더 넓게 칠해지는 &quot;더 높은 α&quot;, &quot;제1종 오류가 늘어남&quot;이다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>네 가지가 검정력을 높입니다. 더 큰 효과, 더 큰 표본, 더 적은 잡음, 그리고 더 높은 α입니다. 마지막 것은 제1종 오류가 느는 값을 치르고 검정력을 삽니다.<br><span class="words">그림 속 영어: What raises power 무엇이 검정력을 높이는가 · larger effect 더 큰 효과 · larger sample 더 큰 표본 · less noise 더 적은 잡음 · higher α 더 높은 α · more Type I errors 제1종 오류가 늘어남</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/NEz4GDKIOKs" title="통계적 검정력은 경찰 로봇의 판단력이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=NEz4GDKIOKs">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-017">프로그램은 효과가 있습니다. 연구가 그것을 알아챌까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../39/">← 가설검정의 오류는 &quot;공주와 개구리 이야기&quot;이다</a> <a class="next" href="../37/">효과크기는 미국 교통부이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>

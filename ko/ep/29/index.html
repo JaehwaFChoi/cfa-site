@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>p 값이란? 사윗감 선발 대회 | 최프란의 비유</title>
+<meta name="description" content="딸이 남자 친구를 데려와 아버지에게 인사시킵니다. 아버지는 옛날 사람이라, 평범한 사위가 아니라 뛰어난 사위를 바랍니다. 하지만 견줄 사람이 없으면 &quot;뛰어나다&quot;는 말은 아무 뜻이 없습니다. 그래서 아버지는 대회를 엽니다. 온 마을의 젊은 남자를 모두 집으로 부릅니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="p 값이란? 사윗감 선발 대회">
+<meta property="og:description" content="딸이 남자 친구를 데려와 아버지에게 인사시킵니다. 아버지는 옛날 사람이라, 평범한 사위가 아니라 뛰어난 사위를 바랍니다. 하지만 견줄 사람이 없으면 &quot;뛰어나다&quot;는 말은 아무 뜻이 없습니다. 그래서 아버지는 대회를 엽니다. 온 마을의 젊은 남자를 모두 집으로 부릅니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/29/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/29/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/29/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/29/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/29/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/5/">Part V. 통계적 추론</a> · 14장. 가설검정의 논리</p>
+<h1>p 값은 사윗감 선발 대회이다</h1>
+<p class="ep">EP-029</p>
+<figure class="photo"><img src="../../../ep/29/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>딸이 남자 친구를 데려와 아버지에게 인사시킵니다. 아버지는 옛날 사람이라, 평범한 사위가 아니라 뛰어난 사위를 바랍니다. 하지만 견줄 사람이 없으면 "뛰어나다"는 말은 아무 뜻이 없습니다. 그래서 아버지는 대회를 엽니다. 온 마을의 젊은 남자를 모두 집으로 부릅니다. 온 마을이 모이니 남자 친구가 어디쯤 서는지 보입니다. 무리의 한가운데쯤일까요? 아니면 그와 비슷하거나 더 나은 사람이 마을에서 몇 명뿐일 만큼 앞서 있을까요?</p><figure class="art"><img src="../../../ep/29/figure-1.svg" alt="집 앞의 울타리 친 마당을 젊은 남자들의 무리가 걸어 지나간다. 파란 셔츠를 입은 젊은이가 앞에서 성큼성큼 걷고 두 사람이 가까이 있으며, 오른쪽에서 아버지와 딸이 지켜본다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>아버지가 온 마을의 젊은 남자를 모두 불렀습니다. 대회에서 남자 친구는 무리보다 훨씬 앞서 있고, 비슷한 사람은 두어 명뿐입니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>마을의 젊은 남자들 = 영분포: 영가설이 참일 때 검정통계량이 보이는 모습</li><li>남자 친구 = 관찰값, 곧 자료에서 계산한 검정통계량</li><li>&quot;그와 비슷하거나 더 나은 사람이 몇 명인가?&quot; = p 값: 영분포에서 관찰값만큼, 또는 그보다 더 극단적인 부분의 비율</li><li>&quot;상위 1퍼센트&quot; = 작은 p 값: 남자 친구가 마을에서 두드러짐</li><li>&quot;상위 50퍼센트&quot; = 큰 p 값: 무리 속의 평범한 한 사람</li><li>아버지가 정한 &quot;뛰어남&quot;의 기준 = 미리 정해 두는 유의수준 α</li><li>이런 사람은 아마 이 마을에서 자라지 않았을 것이라는 결론 = 영가설 기각하기</li></ul><figure class="art"><img src="../../../ep/29/figure-2.svg" alt="&quot;마을의 젊은 남자들(영분포)&quot;이라고 적힌 정규곡선, 가운데보다 오른쪽에 있는 세로선 &quot;남자 친구(관찰값)&quot;, 그 선 오른쪽의 빗금 친 넓이 &quot;p 값&quot;이 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>p 값은 영분포에서 관찰값과 같거나 그보다 큰 부분의 비율입니다. 관찰값의 자리는 보기로 정한 것입니다.<br><span class="words">그림 속 영어: the young men of the town (null distribution) 마을의 젊은 남자들(영분포) · the boyfriend (observed value) 남자 친구(관찰값) · p-value p 값</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/wycWL7MBVIY" title="p 값은 사윗감 선발 대회이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=wycWL7MBVIY">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-015">이 집단은 평균보다 못했습니다. 이상한 일일까요, 그저 우연일까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../28/">← 검정통계량은 미국 교육부이다</a> <a class="next" href="../30/">유의성 검정은 &quot;A COP&quot; 이야기이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>
