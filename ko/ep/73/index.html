@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사전확률과 사전분포란? 모계 사회 아마조네스 | 최프란의 비유</title>
+<meta name="description" content="그리스 전설에서 아마조네스는 여성 전사들의 나라였고, 그 사회는 어머니를 중심으로 짜여 있었습니다. 과거에도 지금도 실제로 모계 사회가 많습니다. 아이의 가족과 상속을 아버지가 아니라 어머니를 따라 정합니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="사전확률과 사전분포란? 모계 사회 아마조네스">
+<meta property="og:description" content="그리스 전설에서 아마조네스는 여성 전사들의 나라였고, 그 사회는 어머니를 중심으로 짜여 있었습니다. 과거에도 지금도 실제로 모계 사회가 많습니다. 아이의 가족과 상속을 아버지가 아니라 어머니를 따라 정합니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/73/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/73/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/73/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/73/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/73/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/7/">Part VII. 베이지안 통계</a> · 22장. 베이즈 추론</p>
+<h1>사전확률은 아마조네스이다</h1>
+<p class="ep">EP-073</p>
+<figure class="photo"><img src="../../../ep/73/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>그리스 전설에서 아마조네스는 여성 전사들의 나라였고, 그 사회는 어머니를 중심으로 짜여 있었습니다. 과거에도 지금도 실제로 <strong>모계</strong> 사회가 많습니다. 아이의 가족과 상속을 아버지가 아니라 어머니를 따라 정합니다. 어머니가 누구인지가 아이가 누구인지를 정합니다.</p>
+<p>우리는 대부분 통계학을 "부계"로 배웁니다. 자료가 가장이고 모든 것이 자료에서 이어집니다. 베이지안 통계는 이 줄기를 돌려놓습니다. 먼저 어머니가 누구인지, 곧 사전분포가 무엇인지 묻습니다.</p><figure class="art"><img src="../../../ep/73/figure-1.svg" alt="나무 액자 안에서 백발의 할머니가 가운데 의자에 앉아 있다. 둘레의 여자 셋과 아이 둘은 황토색 마름모 무늬가 있는 빨간 숄을 둘렀고, 왼쪽과 오른쪽 끝의 두 남자는 파란 줄무늬 숄과 초록 격자무늬 숄을 둘렀다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>삼대가 모인 가족사진입니다. 할머니가 가운데 앉고, 둘레의 딸과 손주들은 모두 같은 무늬를 둘렀으며, 양 끝의 남편들은 다른 무늬를 입었습니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>어머니 = 사전분포</li><li>아버지 = 자료에서 나온 우도</li><li>아이 = 사후분포</li><li>모계 사회 = 사전분포의 선택을 중심으로 짜인 분석</li><li>아이들이 늘 자기 집안사람인 어머니 = 같은 분포족의 사후분포를 낳는 켤레 사전분포</li><li>이어지는 세대 = 오늘의 사후분포가 내일의 사전분포가 되는 순차적 갱신</li></ul><figure class="art"><img src="../../../ep/73/figure-2.svg" alt="왼쪽 위에는 마름모 무늬로 채운 넓은 파선 곡선이 있고 &quot;사전분포(어머니)&quot;, 오른쪽 위에는 줄무늬로 채운 더 좁은 점선 곡선이 있고 &quot;우도(아버지)&quot;라고 적혀 있다. 둘을 이은 가계도 선이 아래로 내려가 마름모 무늬의 좁은 실선 곡선, &quot;사후분포(아이)&quot;에 닿는다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>추정치의 가계도입니다. 사전분포(어머니)와 우도(아버지)가 만나 어머니의 무늬를 지닌 사후분포(아이)가 됩니다. 정규분포인 사전분포와 우도로 계산한 곡선이며, 값은 보기로 정한 것이라 축에 숫자가 없습니다.<br><span class="words">그림 속 영어: prior (mother) 사전분포(어머니) · likelihood (father) 우도(아버지) · posterior (child) 사후분포(아이)</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/9oGfzHQDbJ0" title="사전확률은 아마조네스이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=9oGfzHQDbJ0">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-233">아직 자료를 하나도 보지 않았습니다. 이미 무엇을 믿고 있나요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../71/">← 베이즈 추론은 아빠 찾기이다</a> <a class="next" href="../72/">사후분포는 김치볶음밥 간 맞추기이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>

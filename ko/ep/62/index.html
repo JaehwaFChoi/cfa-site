@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모수의 선형성이란? 볶음밥도 밥일까 | 최프란의 비유</title>
+<meta name="description" content="어머니가 다 큰 아들에게 전화해서 묻습니다. &quot;오늘 밥은 먹었니?&quot; 아들은 먹었다고 합니다. 중국집에서 볶음밥을 먹었습니다. 어머니는 마음이 놓이지 않습니다. 어머니에게 &quot;밥&quot;은 집밥, 곧 흰쌀밥 한 공기에 국과 반찬이 있는 상입니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="모수의 선형성이란? 볶음밥도 밥일까">
+<meta property="og:description" content="어머니가 다 큰 아들에게 전화해서 묻습니다. &quot;오늘 밥은 먹었니?&quot; 아들은 먹었다고 합니다. 중국집에서 볶음밥을 먹었습니다. 어머니는 마음이 놓이지 않습니다. 어머니에게 &quot;밥&quot;은 집밥, 곧 흰쌀밥 한 공기에 국과 반찬이 있는 상입니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/62/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/62/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/62/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/62/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/62/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. 회귀와 모형</a> · 17장. 중다회귀</p>
+<h1>모수의 선형성은 볶음밥이다</h1>
+<p class="ep">EP-062</p>
+<figure class="photo"><img src="../../../ep/62/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>어머니가 다 큰 아들에게 전화해서 묻습니다. "오늘 밥은 먹었니?" 아들은 먹었다고 합니다. 중국집에서 볶음밥을 먹었습니다. 어머니는 마음이 놓이지 않습니다. 어머니에게 "밥"은 집밥, 곧 흰쌀밥 한 공기에 국과 반찬이 있는 상입니다. 볶음밥도 밥으로 만들지만 어머니가 말한 것은 아닙니다. 두 사람은 같은 말을 다른 뜻으로 썼습니다. 무엇을 밥으로 칠지 정해야 대화가 통합니다.</p><figure class="art"><img src="../../../ep/62/figure-1.svg" alt="둘로 나뉜 그림. 왼쪽에는 집에서 나이 든 여성이 흰밥 한 공기, 김이 나는 국, 작은 반찬 네 가지를 차린 상 앞에서 전화한다. 오른쪽에는 식당에서 수염 난 남자가 볶음밥 접시 앞에서 전화한다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>&quot;오늘 밥은 먹었니?&quot; 어머니에게 밥은 흰쌀밥 한 공기와 국, 반찬입니다. 아들에게는 방금 먹은 볶음밥도 밥입니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>&quot;밥&quot;이라는 말 = &quot;선형&quot;이라는 말</li><li>어머니가 말한 흰쌀밥 = X에 대해 직선인 모형</li><li>밥으로 만들었지만 어머니에게는 &quot;밥&quot;이 아닌 볶음밥 = X에 대해서는 휘어지지만 모수에 대해서는 선형인 모형</li><li>아들의 더 넓은 정의 = 통계학의 정의: 모수의 선형성</li><li>밥이 전혀 들어가지 않은 요리 = 선형으로 만들 수 없는 본질적 비선형모형</li><li>다투기 전에 무엇을 칠지 정하기 = &quot;선형&quot;을 어떤 뜻으로 쓰는지 밝히기</li></ul><figure class="art"><img src="../../../ep/62/figure-2.svg" alt="&quot;모두 모수에 대해 선형&quot;이라는 제목 아래 작은 그래프 세 개가 식과 함께 있다. 직선 y = b0 + b1 x, 휘어진 곡선 y = b0 + b1 x + b2 x², 올라가며 굽는 곡선 y = b0 + b1 log x이다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>직선, 포물선, 로그 곡선입니다. x에 대해서는 휘어지기도 하지만 모두 모수에 대해 선형입니다. 보기로 정한 모수 값으로 계산했고, 칸마다 눈금이 다릅니다.<br><span class="words">그림 속 영어: all linear in the parameters 모두 모수에 대해 선형</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/wtMaodcnTds" title="모수의 선형성은 볶음밥이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=wtMaodcnTds">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-394">겉은 곡선입니다. 그래도 직선 모형일까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../67/">← 과적합은 투머치 토커이다</a> <a class="next" href="../60/">로지스틱 회귀는 병아리 감별 모형이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사후평균(EAP) 추정치란? 평균의 부활 | 최프란의 비유</title>
+<meta name="description" content="통계 수업에서 평균은 좋은 소리를 못 듣습니다. 억만장자 한 명이 방에 들어오면 평균은 엉망이 된다, 평균은 치우침을 숨긴다, 평균은 실제로 있는 누구도 나타내지 않는다고 선생님들은 경고합니다. 평균의 종말을 선언한 베스트셀러도 있었습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="사후평균(EAP) 추정치란? 평균의 부활">
+<meta property="og:description" content="통계 수업에서 평균은 좋은 소리를 못 듣습니다. 억만장자 한 명이 방에 들어오면 평균은 엉망이 된다, 평균은 치우침을 숨긴다, 평균은 실제로 있는 누구도 나타내지 않는다고 선생님들은 경고합니다. 평균의 종말을 선언한 베스트셀러도 있었습니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/75/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/75/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/75/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/75/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/75/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/7/">Part VII. 베이지안 통계</a> · 22장. 베이즈 추론</p>
+<h1>사후평균 추정치는 평균의 부활이다</h1>
+<p class="ep">EP-075</p>
+<figure class="photo"><img src="../../../ep/75/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>통계 수업에서 평균은 좋은 소리를 못 듣습니다. 억만장자 한 명이 방에 들어오면 평균은 엉망이 된다, 평균은 치우침을 숨긴다, 평균은 실제로 있는 누구도 나타내지 않는다고 선생님들은 경고합니다. 평균의 종말을 선언한 베스트셀러도 있었습니다. 중앙값과 최빈값이 더 안전하다고 칭찬받습니다.</p>
+<p>그러다 베이지안 추정에서 평균이 돌아옵니다. 모르는 값에 대해 믿는 모든 것을 숫자 하나로 요약해야 할 때 가장 널리 쓰는 것이 사후분포의 평균입니다. 사람들은 반쯤은 기꺼이, 반쯤은 마지못해 다시 평균을 집어 듭니다. 설명하기 쉽고, 계산이 싸고, 잘 통하기 때문입니다. 옛 경고는 그대로 남아 있습니다. 강점과 약점을 모두 지닌 노장의 복귀입니다.</p><figure class="art"><img src="../../../ep/75/figure-1.svg" alt="평범한 옷을 입은 열 사람이 방 안에서 놀라 열린 문을 돌아본다. 한 남자가 금괴를 높이 쌓은 수레를 밀고 들어오고, 벽에 걸린 큰 계기판의 바늘은 오른쪽 끝까지 튀어 올랐다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>평균에 대한 오래된 경고입니다. 억만장자 한 명이 방에 들어오면 평균은 엉망이 됩니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>평균에 대한 경고 = 잘 알려진 평균의 약점: 치우침과 여러 봉우리에 민감함</li><li>사후분포 = 자료를 본 뒤 모르는 값에 대해 믿는 모든 것(EP-072)</li><li>보고할 숫자 하나 고르기 = 점추정치</li><li>사후분포의 봉우리 = 사후최빈값(MAP) 추정치(EP-074)</li><li>사후분포의 평균 = 사후평균(EAP) 추정치: &quot;평균의 부활&quot;</li><li>노장의 오랜 약점 = 사후평균 추정치는 사전분포의 평균 쪽으로 끌리고, 사후분포가 치우치거나 봉우리가 여럿이면 오해를 부름</li></ul><figure class="art"><img src="../../../ep/75/figure-2.svg" alt="값 −1, 0, 1, 2 위에 높이가 0.1, 0.4, 0.3, 0.2인 막대가 네 개 있다. 가장 높은 0의 막대에는 &quot;MAP = 0&quot;이라고 적혀 있다. 저울은 0.6에 놓인 세모 위에 얹혀 있고 &quot;EAP = 0.6&quot;이라고 적혀 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>사후평균은 가중평균입니다. 가능한 값마다 사후확률로 무게를 줍니다. 여기서 MAP는 가장 확률이 높은 값인 0이고, EAP는 저울이 균형을 이루는 0.6입니다.</figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/7nmPwn7rvG0" title="사후평균 추정치는 평균의 부활이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=7nmPwn7rvG0">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-227">가장 그럴듯한 값일까요, 평균일까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../74/">← 사후최빈값 추정치는 기초 통계이다</a> <a class="next" href="../77/">몬테카를로 방법은 &quot;이봐, 해봤어?&quot;이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>

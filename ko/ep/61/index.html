@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>로지스틱 함수란? 토끼 섬의 S자 곡선 | 최프란의 비유</title>
+<meta name="description" content="풀이 많은 섬에 토끼 몇 마리를 풀어 놓습니다. 처음에는 토끼가 적어서 천천히 늘어납니다. 그러다 빠르게 늘어납니다. 토끼가 많아지면 새끼도 많아지니까요. 하지만 섬은 끝없이 넓지 않습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="로지스틱 함수란? 토끼 섬의 S자 곡선">
+<meta property="og:description" content="풀이 많은 섬에 토끼 몇 마리를 풀어 놓습니다. 처음에는 토끼가 적어서 천천히 늘어납니다. 그러다 빠르게 늘어납니다. 토끼가 많아지면 새끼도 많아지니까요. 하지만 섬은 끝없이 넓지 않습니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/61/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/61/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/61/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/61/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/61/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. 회귀와 모형</a> · 19장. 직선을 넘어서</p>
+<h1>로지스틱 방정식은 성장 모형이다</h1>
+<p class="ep">EP-061</p>
+<figure class="photo"><img src="../../../ep/61/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>풀이 많은 섬에 토끼 몇 마리를 풀어 놓습니다. 처음에는 토끼가 적어서 천천히 늘어납니다. 그러다 빠르게 늘어납니다. 토끼가 많아지면 새끼도 많아지니까요. 하지만 섬은 끝없이 넓지 않습니다. 먹이와 자리가 모자라면 늘어나는 속도가 느려지고, 토끼 수는 섬이 먹여 살릴 수 있는 가장 큰 수 근처에서 평평해집니다. 시간에 따라 그려 보면 S자가 됩니다. 느리고, 가파르고, 다시 평평합니다.</p><figure class="art"><img src="../../../ep/61/figure-1.svg" alt="바다에 작은 섬 세 개가 나란히 있다. 첫째 섬에는 높은 풀밭에 토끼 세 마리, 둘째에는 열두 마리쯤 있고, 셋째는 풀이 짧고 굴이 파인 땅에 토끼가 가득하다. 그 위로 갈매기 한 마리가 난다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>한 섬의 세 순간입니다. 토끼 몇 마리, 훨씬 많은 토끼, 가득 찬 섬. 시간에 따라 그리면 S자가 됩니다. 느리고, 가파르고, 다시 평평합니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>시간 = 어떤 값이든 될 수 있는 입력 x</li><li>섬이 먹여 살릴 수 있는 수에 대한 토끼 수의 비율 = 0과 1 사이의 출력</li><li>느린 시작, 가파른 가운데, 평평해지는 끝 = S자 모양의 로지스틱 곡선</li><li>섬의 한계 = 위쪽 끝값 1</li><li>가파른 부분의 한가운데 = 곡선이 0.5를 지나는 점</li><li>S자로 늘어나는 다른 많은 것(새 도구가 퍼지는 것, 기술을 익히는 것) = 같은 곡선의 다른 쓰임새</li></ul><figure class="art"><img src="../../../ep/61/figure-2.svg" alt="x = −6에서 6까지, 0 가까이에서 시작해 1의 점선 바로 아래까지 올라가는 S자 곡선. 표시한 점에 &quot;−2: 0.12&quot;, &quot;0: 0.5&quot;, &quot;2: 0.88&quot;이라고 적혀 있고, 부분마다 &quot;느림&quot;, &quot;가파름&quot;, &quot;평평해짐&quot;이라고 적혀 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>로지스틱 함수 f(x) = 1 / (1 + e^(−x))은 어떤 수든 0과 1 사이의 수로 바꿉니다. 처음에는 느리고, 가운데는 가파르고, 그다음 평평해집니다. x = 0에서 0.5를 지납니다.<br><span class="words">그림 속 영어: slow 느림 · steep 가파름 · levels off 평평해짐</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/yFYPI2tRDWo" title="로지스틱 방정식은 성장 모형이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=yFYPI2tRDWo">YouTube에서 보기</a></figcaption></figure></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../60/">← 로지스틱 회귀는 병아리 감별 모형이다</a> <a class="next" href="../64/">다층모형은 회귀모형의 해결사이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>
