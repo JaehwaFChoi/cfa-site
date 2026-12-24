@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>매개효과란? &quot;어떻게?&quot;라는 물음의 답 | 최프란의 비유</title>
+<meta name="description" content="어디서 출발해 어디로 가고 싶은지 알고 있습니다. 길 안내 앱은 네 시간쯤 걸린다고 하면서 길을 여러 개 보여 줍니다. 고속도로, 해안 도로, 배를 타는 길입니다. 갈 수 있다는 것을 아는 것과, 어떻게 가는지, 어느 길을 지나는지 아는 것은 다른 일입니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="매개효과란? &quot;어떻게?&quot;라는 물음의 답">
+<meta property="og:description" content="어디서 출발해 어디로 가고 싶은지 알고 있습니다. 길 안내 앱은 네 시간쯤 걸린다고 하면서 길을 여러 개 보여 줍니다. 고속도로, 해안 도로, 배를 타는 길입니다. 갈 수 있다는 것을 아는 것과, 어떻게 가는지, 어느 길을 지나는지 아는 것은 다른 일입니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/59/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/59/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/59/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/59/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/59/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. 회귀와 모형</a> · 18장. 상호작용, 조절, 매개</p>
+<h1>매개효과분석은 &quot;어떻게?&quot;라는 물음의 답이다</h1>
+<p class="ep">EP-059</p>
+<figure class="photo"><img src="../../../ep/59/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>어디서 출발해 어디로 가고 싶은지 알고 있습니다. 길 안내 앱은 네 시간쯤 걸린다고 하면서 길을 여러 개 보여 줍니다. 고속도로, 해안 도로, 배를 타는 길입니다. 갈 수 있다는 것을 아는 것과, <em>어떻게</em> 가는지, 어느 길을 지나는지 아는 것은 다른 일입니다. 두 여행자가 같은 곳에서 떠나 같은 시간에 도착해도 지나온 길은 전혀 다를 수 있습니다.</p><figure class="art"><img src="../../../ep/59/figure-1.svg" alt="위에서 내려다본 풍경. 왼쪽에 마을, 오른쪽에 항구 마을이 있다. 고속도로가 내륙으로 지나고, 해안 도로가 만을 둘러싼 절벽을 따라 굽이지며, 여객선이 물을 건넌다. 길마다 작은 자동차가 한 대씩 간다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>같은 마을에서 같은 항구까지 길이 셋입니다. 고속도로, 절벽을 따라가는 해안 도로, 배를 타는 길입니다. 갈 수 있다는 것을 아는 것과 어떻게 가는지 아는 것은 다릅니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>출발지 = 독립변인 X</li><li>도착지 = 종속변인 Y</li><li>갈 수 있다는 것을 알기 = X와 Y 사이의 유의한 관계</li><li>그 사이의 길들 = 매개변인 M: X가 Y에 영향을 주는 통로가 되는 변인</li><li>어떤 길을 거쳐 가기 = 간접효과, X → M → Y</li><li>그 길을 거치지 않고 곧장 가기 = 직접효과, X → Y</li><li>&quot;우리가 어느 길로 왔지?&quot; 묻기 = 매개분석: &quot;어떻게?&quot;라는 물음에 답하기</li></ul><figure class="art"><img src="../../../ep/59/figure-2.svg" alt="경로 그림. &quot;가정 배경&quot;에서 &quot;독서 시간&quot;으로 0.5라고 적힌 화살표, &quot;독서 시간&quot;에서 &quot;학습&quot;으로 0.4라고 적힌 화살표, &quot;가정 배경&quot;에서 &quot;학습&quot;으로 0.10이라고 적힌 곧은 화살표가 있다. 아래에는 &quot;간접: 0.5 × 0.4 = 0.20&quot;이라고 적혀 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>가정 배경은 독서 시간을 늘리고(a = 0.5), 독서 시간은 학습을 높입니다(b = 0.4). 간접효과는 a × b = 0.5 × 0.4 = 0.20이고, 직접효과는 0.10입니다.<br><span class="words">그림 속 영어: family background 가정 배경 · reading time 독서 시간 · learning 학습 · indirect 간접</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/YMP7fNeBJ1A" title="매개효과분석은 &quot;어떻게?&quot;라는 물음의 답이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=YMP7fNeBJ1A">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-049">지지는 자신감을 키웁니다. 나쁜 설문지가 그 사실을 감출 수 있을까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../58/">← 조절효과분석은 약 복용 시 주의사항이다</a> <a class="next" href="../60/">로지스틱 회귀는 병아리 감별 모형이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>
