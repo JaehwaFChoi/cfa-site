@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이차 성장모형이란? 노이즈 캔슬링 헤드폰 | 최프란의 비유</title>
+<meta name="description" content="노이즈 캔슬링 헤드폰은 둘레의 소리를 듣고, 엔진의 고른 울림이나 자동차 소음을 골라내 그 자리에서 없앱니다. 귀에 닿는 것은 거의 듣고 싶던 음악뿐입니다. 이 기기가 음악을 바꾸지는 못합니다. 하는 일은 중요한 신호를 거기에 섞인 잡음에서 떼어 내는 것입니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="이차 성장모형이란? 노이즈 캔슬링 헤드폰">
+<meta property="og:description" content="노이즈 캔슬링 헤드폰은 둘레의 소리를 듣고, 엔진의 고른 울림이나 자동차 소음을 골라내 그 자리에서 없앱니다. 귀에 닿는 것은 거의 듣고 싶던 음악뿐입니다. 이 기기가 음악을 바꾸지는 못합니다. 하는 일은 중요한 신호를 거기에 섞인 잡음에서 떼어 내는 것입니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/79/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/79/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/79/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/79/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/79/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. 회귀와 모형</a> · 20장. 내재된 자료와 시간에 따른 변화</p>
+<h1>이차 성장모형은 노이즈 캔슬링 헤드폰이다</h1>
+<p class="ep">EP-079</p>
+<figure class="photo"><img src="../../../ep/79/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>노이즈 캔슬링 헤드폰은 둘레의 소리를 듣고, 엔진의 고른 울림이나 자동차 소음을 골라내 그 자리에서 없앱니다. 귀에 닿는 것은 거의 듣고 싶던 음악뿐입니다. 이 기기가 음악을 바꾸지는 못합니다. 하는 일은 중요한 신호를 거기에 섞인 잡음에서 떼어 내는 것입니다. 그래서 조용한 대목이나 갑자기 커지는 대목 같은 음악의 변화가 또렷하게 들립니다.</p><figure class="art"><img src="../../../ep/79/figure-1.svg" alt="상표 없는 커다란 헤드폰을 앞에서 본 그림. 왼쪽에서는 회색과 산호색 선이 마구 엉킨 채 왼쪽 귀덮개로 들어가고, 오른쪽 귀덮개에서는 잔잔한 청록색 물결 하나가 나온다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>잡음이 들어가고 음악이 나옵니다. 이 기기는 중요한 신호를 거기에 섞인 잡음에서 떼어 냅니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>헤드폰에 닿는 소리 = 시점마다의 관찰점수</li><li>음악 = 시점마다 구인의 진짜 수준</li><li>울림과 소음 = 측정오차</li><li>음악을 잡음에서 떼어 내기 = 여러 지표로 만든, 시점마다의 측정모형</li><li>변하는 음악을 따라가기 = 시간에 따른 구인의 성장을 모형으로 나타내기</li><li>잡음을 먼저 없애고 나서 들려주는 헤드폰 = 이차 성장모형: 먼저 측정모형, 그 위에 성장모형</li></ul><figure class="art"><img src="../../../ep/79/figure-2.svg" alt="숫자 없는 꺾은선 그래프. 네모난 점을 이은 들쭉날쭉한 회색 선 &quot;관찰점수&quot;가 매끄럽게 올라가는 청록색 곡선 &quot;구인&quot; 둘레를 지난다. 가는 세로선이 점마다 곡선까지 이어지고, 그 하나에 &quot;없앤 잡음&quot;이라고 적혀 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>모의실험입니다(난수 시드 고정). 같은 성장을 두 번 그렸습니다. 관찰점수는 구인의 매끄러운 성장 둘레를 오르내리고, 이차 성장모형은 잡음을 없애고 구인을 따라갑니다.<br><span class="words">그림 속 영어: observed scores 관찰점수 · the construct 구인 · noise removed 없앤 잡음</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/07cHToOsjVQ" title="이차 성장모형은 노이즈 캔슬링 헤드폰이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=07cHToOsjVQ">YouTube에서 보기</a></figcaption></figure></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../78/">← 성장곡선모형은 &quot;나 키가 얼마나 돼요?&quot; 이야기이다</a> <a class="next" href="../153/">부가가치모형은 사춘기 반항이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>
