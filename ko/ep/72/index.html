@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사후분포란? 김치볶음밥 간 맞추기 | 최프란의 비유</title>
+<meta name="description" content="김치볶음밥은 아주 간단한 요리입니다. 김치와 밥, 간장 조금을 뜨거운 팬에 넣고 함께 볶습니다. 하지만 자주 만들어 본 사람은 간 맞추기가 어렵다는 것을 압니다. 간장을 얼마나 넣어야 할까요?
+
+밥만 볶는다면 간장이 얼마나 필요한지 압니다. 김치만 볶아도 압니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="사후분포란? 김치볶음밥 간 맞추기">
+<meta property="og:description" content="김치볶음밥은 아주 간단한 요리입니다. 김치와 밥, 간장 조금을 뜨거운 팬에 넣고 함께 볶습니다. 하지만 자주 만들어 본 사람은 간 맞추기가 어렵다는 것을 압니다. 간장을 얼마나 넣어야 할까요?
+
+밥만 볶는다면 간장이 얼마나 필요한지 압니다. 김치만 볶아도 압니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/72/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/72/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/72/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/72/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/72/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/7/">Part VII. 베이지안 통계</a> · 22장. 베이즈 추론</p>
+<h1>사후분포는 김치볶음밥 간 맞추기이다</h1>
+<p class="ep">EP-072</p>
+<figure class="photo"><img src="../../../ep/72/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>김치볶음밥은 아주 간단한 요리입니다. 김치와 밥, 간장 조금을 뜨거운 팬에 넣고 함께 볶습니다. 하지만 자주 만들어 본 사람은 간 맞추기가 어렵다는 것을 압니다. 간장을 얼마나 넣어야 할까요?</p>
+<p>밥만 볶는다면 간장이 얼마나 필요한지 압니다. 김치만 볶아도 압니다. 김치는 이미 짜서 간장이 훨씬 덜 듭니다. 그런데 김치볶음밥은 어느 쪽도 아닙니다. 알맞은 간장의 양은 섞은 비율에 달려 있습니다. 김치가 많고 밥이 적으면 김치에 맞는 간 쪽으로 가고, 밥이 많고 김치가 적으면 밥에 맞는 간 쪽으로 갑니다. 요리를 잘하는 사람은 섞은 것을 맛보고 간을 맞춥니다.</p>
+<p>베이지안 통계도 바로 이렇게 추정치의 간을 맞춥니다.</p><figure class="art"><img src="../../../ep/72/figure-1.svg" alt="앞치마를 두른 여성이 불 앞에서 빨간 김치와 흰밥이 담긴 넓은 팬을 손잡이로 들고 있다. 김이 오르고, 접시에는 달걀부침이 기다리며, 다른 손에는 무늬 없는 간장병이 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>요리사가 한 손에 간장병을 들고 넓은 팬의 김치볶음밥을 뒤섞습니다. 이렇게 섞었을 때 간장은 얼마나 필요할까요?</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>김치 = 사전분포: 자료를 보기 전에 모수에 대해 믿던 것</li><li>밥 = 우도로 요약한 자료</li><li>얼마나 넣을지 정해야 하는 간장 = 추정할 모수</li><li>섞어서 볶은 밥 = 사후분포: 사전분포와 자료를 합친 뒤의 믿음</li><li>많은 김치 = 결과를 원래의 믿음 쪽으로 당기는 강한 사전분포</li><li>많은 밥 = 결과를 자료가 말하는 쪽으로 당기는 많은 자료</li></ul><figure class="art"><img src="../../../ep/72/figure-2.svg" alt="두 칸. 왼쪽 &quot;자료가 적으면 사전분포 가까이에 머묾&quot;에는 넓고 평평한 우도와 사전분포에 가까운 사후분포가 있고, 아래 막대는 대부분 김치이다. 오른쪽 &quot;자료가 많으면 자료 쪽으로 옮겨 감&quot;에는 좁은 우도와 거기에 가까운 사후분포가 있고, 아래 막대는 대부분 밥이다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>재료마다 얼마나 힘을 쓰는지는 양에 달려 있습니다. 막대는 사전분포(김치)와 자료(밥)의 비중이고, 곡선은 사전분포(파선), 우도(점선), 사후분포(실선)입니다.<br><span class="words">그림 속 영어: little data: stays near the prior 자료가 적으면 사전분포 가까이에 머묾 · much data: moves to the data 자료가 많으면 자료 쪽으로 옮겨 감</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/03SufsRx52Y" title="사후분포는 김치볶음밥 간 맞추기이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=03SufsRx52Y">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-057">별로 중요하지 않다고 확신합니다. 학생이 몇 명이면 마음을 바꾸시겠습니까?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../73/">← 사전확률은 아마조네스이다</a> <a class="next" href="../74/">사후최빈값 추정치는 기초 통계이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>

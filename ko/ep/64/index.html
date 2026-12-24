@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다층모형이란? 회귀모형의 해결사 | 최프란의 비유</title>
+<meta name="description" content="작은 회사에 골칫거리가 줄줄이 생깁니다. 배달은 늦고, 손님은 불평하고, 비용은 늘고, 고쳐도 오래가지 않습니다. 해결사를 부릅니다. 해결사는 증상을 하나씩 때우지 않고 왜 이 일들이 한꺼번에 생겼는지 묻습니다. 그리고 원인 하나를 찾아냅니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="다층모형이란? 회귀모형의 해결사">
+<meta property="og:description" content="작은 회사에 골칫거리가 줄줄이 생깁니다. 배달은 늦고, 손님은 불평하고, 비용은 늘고, 고쳐도 오래가지 않습니다. 해결사를 부릅니다. 해결사는 증상을 하나씩 때우지 않고 왜 이 일들이 한꺼번에 생겼는지 묻습니다. 그리고 원인 하나를 찾아냅니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/64/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/64/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/64/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/64/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/64/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. 회귀와 모형</a> · 20장. 내재된 자료와 시간에 따른 변화</p>
+<h1>다층모형은 회귀모형의 해결사이다</h1>
+<p class="ep">EP-064</p>
+<figure class="photo"><img src="../../../ep/64/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>작은 회사에 골칫거리가 줄줄이 생깁니다. 배달은 늦고, 손님은 불평하고, 비용은 늘고, 고쳐도 오래가지 않습니다. 해결사를 부릅니다. 해결사는 증상을 하나씩 때우지 않고 왜 이 일들이 한꺼번에 생겼는지 묻습니다. 그리고 원인 하나를 찾아냅니다. 회사가 어느새 일하는 방식이 아주 다른 지점 세 곳으로 커졌는데, 아직도 가게 하나처럼 운영하고 있었던 것입니다. 한 회사 안에서 지점을 지점답게 관리하자 골칫거리는 대부분 함께 사라집니다.</p><figure class="art"><img src="../../../ep/64/figure-1.svg" alt="긴 지붕 하나 아래에 서로 다른 방 세 개가 보이는 건물 단면. 종이 울리고 손님이 서두르는 바쁜 계산대, 나이 든 손님 둘이 찻잔을 앞에 둔 조용한 방, 상자를 실은 배달 자전거가 가득한 방이다. 방마다 앞치마를 두른 관리자가 한 명씩 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>한 회사 안에서 지점을 지점답게 관리하자 골칫거리가 대부분 함께 사라집니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>가게 하나처럼 운영하는 회사 = 모두 합친 자료에 한 수준만 두고 하는 회귀</li><li>따로따로 보이는 골칫거리 = 어긋난 회귀 가정과 오해를 부르는 결과</li><li>증상을 하나씩 때우기 = 그때그때 변인을 변환하기</li><li>숨어 있던 지점 = 자료 속 집단: 학교의 학생, 병원의 환자, 팀의 직원</li><li>한 회사 안에서 지점마다 관리하기 = 집단에 속한 개인을 나타내는 다층모형</li><li>해결사 = 합친 자료의 회귀가 말썽을 부릴 때 부르는 다층모형</li></ul><figure class="art"><img src="../../../ep/64/figure-2.svg" alt="같은 점들의 산점도 두 개. 왼쪽 &quot;합침&quot;에서는 점이 모두 회색이고 직선 하나가 오른쪽으로 내려간다. 오른쪽 &quot;학교별&quot;에서는 점이 세 집단(동그라미, 네모, 세모)으로 나뉘고, 집단마다 직선이 오른쪽으로 올라간다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>보기로 만든 자료입니다. 한데 합치면 직선이 내려가지만, 학교별로 보면 학교마다 직선이 올라갑니다. 집단 안에 진짜로 있는 관계가 합치면 뒤집힐 수 있습니다.<br><span class="words">그림 속 영어: pooled 합침 · by school 학교별</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/bsbkHzPf13I" title="다층모형은 회귀모형의 해결사이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=bsbkHzPf13I">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-060">프로그램은 아무 효과가 없습니다. 왜 자꾸 효과가 있는 것처럼 보일까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../61/">← 로지스틱 방정식은 성장 모형이다</a> <a class="next" href="../65/">심슨의 역설은 평균의 역습이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>

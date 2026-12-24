@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>성장곡선모형이란? 토끼 인형과 휴지 상자로 재는 키 | 최프란의 비유</title>
+<meta name="description" content="아이가 부모에게 묻습니다. &quot;나 키가 얼마나 돼요?&quot; 줄자는 없지만 방구석에 커다란 토끼 인형이 서 있습니다. &quot;토끼만큼 크네.&quot; 부모가 말합니다. 1년 뒤 아이가 다시 묻습니다. 이제 아이는 토끼보다 조금 큽니다. 휴지 상자 하나만큼입니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="성장곡선모형이란? 토끼 인형과 휴지 상자로 재는 키">
+<meta property="og:description" content="아이가 부모에게 묻습니다. &quot;나 키가 얼마나 돼요?&quot; 줄자는 없지만 방구석에 커다란 토끼 인형이 서 있습니다. &quot;토끼만큼 크네.&quot; 부모가 말합니다. 1년 뒤 아이가 다시 묻습니다. 이제 아이는 토끼보다 조금 큽니다. 휴지 상자 하나만큼입니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/78/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/78/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/78/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/78/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/78/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. 회귀와 모형</a> · 20장. 내재된 자료와 시간에 따른 변화</p>
+<h1>성장곡선모형은 &quot;나 키가 얼마나 돼요?&quot; 이야기이다</h1>
+<p class="ep">EP-078</p>
+<figure class="photo"><img src="../../../ep/78/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>아이가 부모에게 묻습니다. "나 키가 얼마나 돼요?" 줄자는 없지만 방구석에 커다란 토끼 인형이 서 있습니다. "토끼만큼 크네." 부모가 말합니다. 1년 뒤 아이가 다시 묻습니다. 이제 아이는 토끼보다 조금 큽니다. 휴지 상자 하나만큼입니다. 그다음 해에는 토끼에 휴지 상자 두 개, 그다음 해에는 세 개를 더한 만큼입니다. 동네 아이들을 모두 같은 방법으로 나타낼 수 있지만, 아이마다 자기 토끼는 더 크거나 작고, 자기 상자는 더 두껍거나 얇습니다. 저자는 메릴랜드 대학교 박사과정의 지도교수였던 그레고리 R. 핸콕에게서 이 이야기를 배웠습니다.</p><figure class="art"><img src="../../../ep/78/figure-1.svg" alt="이웃 아이 셋이 나란한 앞마당에 한 명씩 서 있다. 아이마다 옆에 크기가 다른 토끼 인형이 있고, 그 위에 두께가 다른 휴지 상자가 세 개씩 쌓여 있다. 아이들의 머리는 자기 더미의 꼭대기에 닿는다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>동네 아이들을 모두 같은 방법으로 나타낼 수 있습니다. 아이마다 자기 토끼와 자기 상자가 있습니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>아이 한 명 = 시간에 따라 지켜본 한 사람</li><li>해마다 잰 아이의 키 = 반복측정한 값</li><li>토끼 = 그 사람의 출발 수준: 절편</li><li>휴지 상자 = 그 사람이 한 해에 자란 만큼: 기울기</li><li>해마다 상자 하나씩 = 선형 성장: 변하는 속도가 일정함</li><li>아이마다 자기 토끼와 자기 상자가 있는 것 = 개인마다 다른 절편과 기울기</li><li>동네의 보통 토끼와 보통 상자, 그리고 그것이 아이마다 달라지는 정도 = 절편과 기울기의 평균과 분산</li><li>왜 어떤 아이는 토끼가 더 크거나 상자가 더 두꺼운지 묻기 = 개인 수준의 예측변인으로 성장을 설명하기</li></ul><figure class="art"><img src="../../../ep/78/figure-2.svg" alt="0에서 시작하는 높이 축에 높이 100인 똑같은 토끼 인형 네 개가 있고, 그 위에 휴지 상자가 없음, 한 개, 두 개, 세 개 얹혀 있다. 꼭대기에는 100, 108, 116, 124 cm라고 적혀 있고, &quot;절편: 토끼&quot;, &quot;기울기: 해마다 상자 하나&quot;라고 적혀 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>한 아이를 네 번 만나 잰 것을 0부터 비율대로 그렸습니다. 100cm인 토끼에 해마다 8cm인 상자를 하나씩 더하면 100, 108, 116, 124cm입니다. 토끼가 절편이고 상자가 기울기입니다.<br><span class="words">그림 속 영어: intercept: the rabbit 절편: 토끼 · slope: one box per year 기울기: 해마다 상자 하나</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/pXvXYbVwV_w" title="성장곡선모형은 &quot;나 키가 얼마나 돼요?&quot; 이야기이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=pXvXYbVwV_w">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-073">앞선 아이가 더 빨리 자라기도 할까요? 언제 보느냐에 달려 있습니다.</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../66/">← 무선계수모형은 도개교이다</a> <a class="next" href="../283/">지렛대 값과 영향력은 시소이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>

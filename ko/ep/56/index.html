@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다중공선성이란? 함께 투표하는 유엔 안보리 상임이사국 | 최프란의 비유</title>
+<meta name="description" content="유엔 안전보장이사회가 결의안을 표결할 때 다섯 상임이사국의 표는 특별히 무겁습니다. 중요한 결의안은 한 나라만 거부권을 써도 막힙니다. 다섯 심판이 저마다 따로 문제를 판단한다고 생각하기 쉽지만 그렇지 않습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="다중공선성이란? 함께 투표하는 유엔 안보리 상임이사국">
+<meta property="og:description" content="유엔 안전보장이사회가 결의안을 표결할 때 다섯 상임이사국의 표는 특별히 무겁습니다. 중요한 결의안은 한 나라만 거부권을 써도 막힙니다. 다섯 심판이 저마다 따로 문제를 판단한다고 생각하기 쉽지만 그렇지 않습니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/56/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/56/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/56/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/56/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/56/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. 회귀와 모형</a> · 17장. 중다회귀</p>
+<h1>다중공선성은 유엔 안보리 결의안이다</h1>
+<p class="ep">EP-056</p>
+<figure class="photo"><img src="../../../ep/56/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>유엔 안전보장이사회가 결의안을 표결할 때 다섯 상임이사국의 표는 특별히 무겁습니다. 중요한 결의안은 한 나라만 거부권을 써도 막힙니다. 다섯 심판이 저마다 따로 문제를 판단한다고 생각하기 쉽지만 그렇지 않습니다. 이 나라들은 오랜 관계와 공통의 이해, 경쟁 관계로 얽혀 있고, 그중 몇몇은 자주 같은 쪽에 투표합니다. 한 나라가 어떻게 투표했는지 알면 다른 나라의 표도 꽤 짐작할 수 있습니다. 나라마다 그 나라의 입장만으로 결과를 얼마나 결정했는지 가려내려고 하면, 이런 관계 때문에 답을 찾기가 아주 어려워집니다.</p><figure class="art"><img src="../../../ep/56/figure-1.svg" alt="위에서 내려다본 둥근 탁자에 다섯 사람이 무늬가 다른 서류철을 하나씩 놓고 앉아 있다. 마주 앉은 두 사람이 서로 보며 동시에 손을 들고, 그 사이의 한 사람도 손을 들고 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>상임이사국은 다섯이지만 따로따로인 다섯 심판은 아닙니다. 몇몇은 자주 함께 투표합니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>결의안 = 종속변인</li><li>나라마다 던진 표 = 독립변인(예측변인)</li><li>자주 함께 투표하는 나라들 = 서로 강하게 상관된 예측변인들</li><li>결과를 한 나라만의 공으로 돌리려 하기 = 다른 예측변인을 일정하게 두고 한 예측변인의 회귀계수를 추정하기</li><li>누구의 입장이 결정했는지 가릴 수 없는 것 = 부정확하고 불안정한 회귀계수</li><li>둘씩 짝지은 관계만 살피는 분석가 = 두 변인씩의 상관만 확인하기. 문제를 놓칠 수 있음</li></ul><figure class="art"><img src="../../../ep/56/figure-2.svg" alt="작은 경로 그림 두 개. &quot;따로&quot;라고 적힌 그림에서는 X1과 X2가 각각 Y로 화살표를 보내고 둘 사이에는 연결이 없다. &quot;공선성&quot;이라고 적힌 그림에서는 굵은 양방향 화살표가 X1과 X2를 잇고, Y로 가는 화살표는 흐릿하며 물음표가 붙어 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>예측변인들이 따로 움직이면 Y로 가는 화살표를 하나씩 추정할 수 있습니다. X1과 X2가 함께 움직이면 모형은 둘의 몫을 가를 수 없습니다.<br><span class="words">그림 속 영어: separate 따로 · collinear 공선성</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/ruqvHSS1g94" title="다중공선성은 유엔 안보리 결의안이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=ruqvHSS1g94">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-189">두 가지 사실이 거의 같은 말을 합니다. 어느 쪽을 쳐야 할까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../54/">← 베타 가중치는 표준화된 가중치이다</a> <a class="next" href="../67/">과적합은 투머치 토커이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>

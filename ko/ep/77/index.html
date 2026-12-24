@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>몬테카를로 방법이란? &quot;이봐, 해봤어?&quot; | 최프란의 비유</title>
+<meta name="description" content="맨손으로 기업을 일군 어느 창업자에 대한 유명한 이야기가 있습니다. 임원들이 찾아와 어떤 사업이 왜 안 되는지 조목조목 설명하면, 그는 짧은 질문 하나로 답했습니다. &quot;이봐, 해봤어?&quot; 종이 위에서 따지지 말고 가서 해 보라는 뜻이었습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="몬테카를로 방법이란? &quot;이봐, 해봤어?&quot;">
+<meta property="og:description" content="맨손으로 기업을 일군 어느 창업자에 대한 유명한 이야기가 있습니다. 임원들이 찾아와 어떤 사업이 왜 안 되는지 조목조목 설명하면, 그는 짧은 질문 하나로 답했습니다. &quot;이봐, 해봤어?&quot; 종이 위에서 따지지 말고 가서 해 보라는 뜻이었습니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/77/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/77/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/77/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/77/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/77/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/7/">Part VII. 베이지안 통계</a> · 22장. 베이즈 추론</p>
+<h1>몬테카를로 방법은 &quot;이봐, 해봤어?&quot;이다</h1>
+<p class="ep">EP-077</p>
+<figure class="photo"><img src="../../../ep/77/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>맨손으로 기업을 일군 어느 창업자에 대한 유명한 이야기가 있습니다. 임원들이 찾아와 어떤 사업이 왜 안 되는지 조목조목 설명하면, 그는 짧은 질문 하나로 답했습니다. "이봐, 해봤어?" 종이 위에서 따지지 말고 가서 해 보라는 뜻이었습니다. 필요하면 몇 번이고 해 보고, 어떻게 되는지 보라는 것입니다.</p>
+<p><strong>몬테카를로 방법</strong>은 통계학이 던지는 같은 질문입니다. 공식으로 풀기에 너무 어려운 문제라면 해 보면 됩니다. 난수로 수천 번 모의실험하고 무엇이 나오는지 봅니다.</p><figure class="art"><img src="../../../ep/77/figure-1.svg" alt="울타리를 두른 마당에서 장화를 신은 노인과 젊은 동료 둘이 종이비행기를 잇달아 날린다. 모양이 다른 종이비행기 열두어 대가 날고 있고, 풀밭에는 수백 대가 떨어져 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>여러 번 해 보는 것은 무선표본을 많이 뽑는 것이고, 어떻게 되는지 보는 것은 모의실험 결과를 요약하는 것입니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>창업자의 질문 = 몬테카를로 방법: 유도하지 말고 해 보기</li><li>여러 번 해 보기 = 무선표본을 많이 뽑기</li><li>어떻게 되는지 보기 = 모의실험 결과를 요약하기</li><li>종이에 쓴 꼼꼼한 설명 = 공식으로 구한 답. 없을 수도 있음</li><li>답을 향해 한 걸음씩 올라가기 = 몬테카를로와 대비되는, 기울기를 따라가는 방법</li></ul><figure class="art"><img src="../../../ep/77/figure-2.svg" alt="봉우리가 둘인 같은 언덕을 그린 두 칸. 왼쪽 &quot;한 걸음씩: 가장 좋은 점 하나를 찾음&quot;에서는 화살표로 이어진 점들이 비탈을 올라 가장 높은 봉우리에 닿는다. 오른쪽 &quot;무작위로 많이 해 보기: 모양 전체를 보여 줌&quot;에서는 많은 점이 두 봉우리 아래를 가득 채운다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>한 걸음씩 찾아가는 최적화는 가장 좋은 점 하나를 찾습니다. 몬테카를로 방법은 많은 점을 무작위로 해 보고, 봉우리만이 아니라 분포 전체를 나타냅니다.<br><span class="words">그림 속 영어: step by step: finds one best point 한 걸음씩: 가장 좋은 점 하나를 찾음 · many random tries: shows the whole shape 무작위로 많이 해 보기: 모양 전체를 보여 줌</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/zhRCwtOO3Fg" title="몬테카를로 방법은 &quot;이봐, 해봤어?&quot;이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=zhRCwtOO3Fg">YouTube에서 보기</a></figcaption></figure></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../75/">← 사후평균 추정치는 평균의 부활이다</a> <a class="next" href="../84/">검사는 추론통계이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>
