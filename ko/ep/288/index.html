@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>교차타당화란? 안 본 카드로 나를 시험하기 | 최프란의 비유</title>
+<meta name="description" content="단어 카드 100장을 가진 학생이 진짜 시험을 얼마나 잘 볼지 알고 싶어 합니다. 카드 20장을 따로 빼 두고 나머지 80장을 공부한 다음, 그 20장으로 스스로 시험을 봅니다. 더 꼼꼼한 친구는 카드를 다섯 묶음으로 나누고, 묶음마다 돌아가며 시험지가 되게 합니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="교차타당화란? 안 본 카드로 나를 시험하기">
+<meta property="og:description" content="단어 카드 100장을 가진 학생이 진짜 시험을 얼마나 잘 볼지 알고 싶어 합니다. 카드 20장을 따로 빼 두고 나머지 80장을 공부한 다음, 그 20장으로 스스로 시험을 봅니다. 더 꼼꼼한 친구는 카드를 다섯 묶음으로 나누고, 묶음마다 돌아가며 시험지가 되게 합니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/288/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/288/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/288/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/288/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/288/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. 회귀와 모형</a> · 새 에피소드</p>
+<h1>교차타당화는 공부하지 않은 단어 카드로 시험 보기이다</h1>
+<p class="ep">EP-288</p>
+<figure class="photo"><img src="../../../ep/288/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>단어 카드 100장을 가진 학생이 진짜 시험을 얼마나 잘 볼지 알고 싶어 합니다. 카드 20장을 따로 빼 두고 나머지 80장을 공부한 다음, 그 20장으로 스스로 시험을 봅니다. 더 꼼꼼한 친구는 카드를 다섯 묶음으로 나누고, 묶음마다 돌아가며 시험지가 되게 합니다. 가장 끈기 있는 친구는 99장을 공부하고 남은 한 장으로 시험을 봅니다. 그것을 100번 되풀이해서, 모든 카드가 한 번씩 시험지가 됩니다.</p><figure class="art"><img src="../../../ep/288/figure-1.svg" alt="네모 칸이 줄지어 있는 그림이 세 무리 있다. 첫째 &quot;검증용 표본&quot;은 한 줄이고 두 칸이 표시되어 있다. 둘째 &quot;K-겹&quot;은 다섯 줄이고 줄마다 서로 다른 두 칸이 표시되어 있다. 셋째 &quot;하나 제외&quot;는 가는 줄이 많고 줄마다 서로 다른 한 칸이 표시되어 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>시험용 묶음 하나로 한 번, 묶음을 돌려 가며 몇 번, 아니면 사례마다 한 번씩.<br><span class="words">그림 속 영어: holdout 검증용 표본 · k-fold K-겹 · leave-one-out 하나 제외</span></figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>카드 공부하기 = 모형 적합. 공부하지 않은 카드로 시험 보기 = 적합에 쓰지 않은 사례로 예측오차를 추정하기</li><li>따로 빼 둔 한 묶음 = 검증용 표본(holdout): 비용은 적지만, 점수가 어떤 카드를 뺐는지에 달려 있고 80장만 공부함</li><li>돌아가며 시험지가 되는 다섯 묶음 = K-겹 교차타당화: 모든 카드로 한 번씩 시험을 보고, 공부는 다섯 번</li><li>한 장씩 차례로 = 하나 제외 교차타당화(leave-one-out): 매번 거의 모든 카드를 공부하고, 공부는 백 번</li><li>시험 날보다 적은 카드로 한 공부 = 오차를 조금 비관적으로(편향되게) 추정하는 것</li></ul></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/vmMxNQ-u5lA" title="교차타당화는 공부하지 않은 단어 카드로 시험 보기이다: 영어 · 에피소드 영상, 저자의 목소리를 복제한 AI 내레이션" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>영어 · 에피소드 영상, 저자의 목소리를 복제한 AI 내레이션 · <a href="https://www.youtube.com/watch?v=vmMxNQ-u5lA">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-190">모형을 두 번 시험하면, 같은 답이 나올까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../283/">← 지렛대 값과 영향력은 시소이다</a> <a class="next" href="../310/">외삽은 쑥쑥 느는 강아지 몸무게이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>
