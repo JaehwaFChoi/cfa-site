@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>과적합이란? 말이 너무 많은 사람 | 최프란의 비유</title>
+<meta name="description" content="누구에게나 말이 너무 많은 지인이 하나쯤 있습니다. 간단한 질문을 해도 온갖 이야기가 다 돌아옵니다. 그날 날씨, 점심 메뉴, 그러다 떠오른 또 다른 이야기까지요. 필요했던 요점은 그 안 어딘가에 있지만, 다른 모든 것 밑에 묻혀 있습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="과적합이란? 말이 너무 많은 사람">
+<meta property="og:description" content="누구에게나 말이 너무 많은 지인이 하나쯤 있습니다. 간단한 질문을 해도 온갖 이야기가 다 돌아옵니다. 그날 날씨, 점심 메뉴, 그러다 떠오른 또 다른 이야기까지요. 필요했던 요점은 그 안 어딘가에 있지만, 다른 모든 것 밑에 묻혀 있습니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/67/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/67/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/67/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/67/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/67/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. 회귀와 모형</a> · 17장. 중다회귀</p>
+<h1>과적합은 투머치 토커이다</h1>
+<p class="ep">EP-067</p>
+<figure class="photo"><img src="../../../ep/67/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>누구에게나 말이 너무 많은 지인이 하나쯤 있습니다. 간단한 질문을 해도 온갖 이야기가 다 돌아옵니다. 그날 날씨, 점심 메뉴, 그러다 떠오른 또 다른 이야기까지요. 필요했던 요점은 그 안 어딘가에 있지만, 다른 모든 것 밑에 묻혀 있습니다. 얼마 지나면 듣는 사람들이 따라가기를 그만둡니다. 말수는 적어도 중요한 것을 말하는 사람이 이해하기 쉽고, 들을 가치도 더 큽니다.</p><figure class="art"><img src="../../../ep/67/figure-1.svg" alt="버스 정류장에서 길을 물은 여성이 어리둥절한 채 서 있고, 남성은 웃으며 말하고 있다. 남성 위의 커다란 말풍선에는 구름, 국그릇, 개, 모자, 해, 케이크, 물고기, 우산 같은 작은 그림이 가득하고, 그 사이 어딘가에 작은 화살표 하나가 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>간단한 질문을 해도 온갖 이야기가 다 돌아옵니다. 필요했던 요점은 그 안 어딘가에 있습니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>듣고 싶었던 것 = 신호: 자료 속의 진짜 패턴</li><li>덧붙은 이야기들 = 잡음: 이 표본에만 있는 무작위 변동</li><li>온갖 것을 다 설명하는 사람 = 신호뿐 아니라 잡음에까지 맞춘 과적합 모형</li><li>이야기 밑에 묻힌 요점 = 잡음에 맞추느라 가려진 패턴</li><li>간결하게 말하는 사람 = 신호는 잡아내고 잡음은 남겨 두는 간명한 모형</li><li>따라가기를 그만둔 사람들 = 새로운 자료에서는 통하지 않는 모형</li></ul><figure class="art"><img src="../../../ep/67/figure-2.svg" alt="&quot;모형의 복잡도&quot;라고 적힌 축의 왼쪽은 &quot;너무 단순함&quot;, 오른쪽은 &quot;너무 복잡함&quot;이다. 실선 &quot;이미 쓴 자료에서의 오차&quot;는 끝까지 내려가고, 점선 &quot;새로운 자료에서의 오차&quot;는 내려가다 다시 올라간다. 가장 낮은 점에 &quot;딱 알맞음&quot;이라고 적혀 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>모형이 커질수록 이미 쓴 자료에서의 오차는 계속 줄지만, 새로운 자료에서의 오차는 줄다가 다시 커집니다. 목표는 자료가 뒷받침하는 만큼만, 더도 덜도 말고 말하는 모형입니다. 개념을 보이려고 그린 그림입니다.<br><span class="words">그림 속 영어: error in the data used 이미 쓴 자료에서의 오차 · error in new data 새로운 자료에서의 오차 · too simple 너무 단순함 · just enough 딱 알맞음 · too complex 너무 복잡함 · model complexity 모형의 복잡도</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/JDKAZtM4fig" title="과적합은 투머치 토커이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=JDKAZtM4fig">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-046">학생 한 명 한 명에 대해 더 많이 알면, 예측도 더 잘할까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../220/">← 통계적 유의성과 실제적 유의성은 1센트 할인이다</a> <a class="next" href="../394/">실효 가중치는 점수를 끝에서 끝까지 쓰는 사람이 정하는 가족 투표이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>

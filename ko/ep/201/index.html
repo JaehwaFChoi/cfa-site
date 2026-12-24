@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>조건부 확률 쉽게 이해하기: 화재경보기가 울리면 정말 불일까? | 최프란의 비유</title>
+<meta name="description" content="부엌의 화재경보기가 요란하게 울립니다. 집에 불이 났을까요? 거의 틀림없이 아닙니다. 또 토스트가 탔을 뿐입니다. 그런데도 사람들은 바로 이 경보기가 아주 믿을 만하다고 말합니다. 진짜 불이 나면 거의 언제나 울리기 때문입니다. 두 말 모두 참입니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="조건부 확률 쉽게 이해하기: 화재경보기가 울리면 정말 불일까?">
+<meta property="og:description" content="부엌의 화재경보기가 요란하게 울립니다. 집에 불이 났을까요? 거의 틀림없이 아닙니다. 또 토스트가 탔을 뿐입니다. 그런데도 사람들은 바로 이 경보기가 아주 믿을 만하다고 말합니다. 진짜 불이 나면 거의 언제나 울리기 때문입니다. 두 말 모두 참입니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/201/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/201/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/201/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/201/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/201/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/1/">Part I. 기초: 왜 통계인가, 무엇을 재는가</a> · 1장. 큰 그림</p>
+<h1>조건부 확률은 요란하게 울리는 화재경보기이다</h1>
+<p class="ep">EP-201</p>
+<figure class="photo"><img src="../../../ep/201/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>부엌의 화재경보기가 요란하게 울립니다. 집에 불이 났을까요? 거의 틀림없이 아닙니다. 또 토스트가 탔을 뿐입니다. 그런데도 사람들은 바로 이 경보기가 아주 믿을 만하다고 말합니다. 진짜 불이 나면 거의 언제나 울리기 때문입니다. 두 말 모두 참입니다. 불이 났을 때 경보기가 울릴 가능성은 매우 높습니다. 경보기가 울렸을 때 불이 났을 가능성은 그렇지 않습니다. 토스트는 거의 매주 타지만, 진짜 불은 거의 나지 않기 때문입니다.</p><figure class="art"><img src="../../../ep/201/figure-1.svg" alt="앞치마를 두른 남성이 천장에서 울리는 경보기를 향해 수건을 휘두르고, 조리대 위 토스터의 새까맣게 탄 식빵 두 쪽에서 회색 연기가 피어오른다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>부엌의 화재경보기가 요란하게 울리지만, 또 토스트가 탔을 뿐입니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>진짜 불 = 사건 A</li><li>경보기가 울리는 것 = 사건 B</li><li>&quot;불이 나면 경보기가 울린다&quot; = P(B | A): A가 일어났을 때 B의 확률</li><li>&quot;경보기가 울리면 불이 난 것이다&quot; = P(A | B): B가 일어났을 때 A의 확률</li><li>진짜 불이 얼마나 드문가 = 기저율, P(A)</li><li>탄 토스트 때문에 울리는 것 = 거짓 양성</li><li>경보기가 울린 때만 따져 보기 = 조건에 해당하는 경우로 범위를 좁히기</li></ul><figure class="art"><img src="../../../ep/201/figure-2.svg" alt="카드 두 장이 나란히 있다. 왼쪽은 &quot;불이 났을 때, 경보기가 울리는가?&quot;이고 불꽃에서 경보기로 화살표가 가며 &quot;1번 중 1번 = 100%&quot;이다. 오른쪽은 &quot;경보기가 울렸을 때, 불이 났는가?&quot;이고 경보기에서 불꽃으로 화살표가 돌아가며 &quot;52번 중 1번, 약 2%&quot;이다. 아래에는 &quot;같은 질문이 아니다&quot;라고 적혀 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>똑같은 두 사건도 묻는 방향이 반대면 조건부 확률이 크게 달라집니다. 숫자는 이 점을 보여 주려고 지어낸 것입니다.<br><span class="words">그림 속 영어: given a fire: does the alarm sound? 불이 났을 때, 경보기가 울리는가? · given an alarm: is there a fire? 경보기가 울렸을 때, 불이 났는가? · 1 of 52 52번 중 1번 · not the same question 같은 질문이 아니다</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/q3slaf6dnUY" title="조건부 확률은 요란하게 울리는 화재경보기이다: 영어 · 에피소드 영상, 저자의 목소리를 복제한 AI 내레이션" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>영어 · 에피소드 영상, 저자의 목소리를 복제한 AI 내레이션 · <a href="https://www.youtube.com/watch?v=q3slaf6dnUY">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-107">탐지기가 이 글에 표시를 했습니다. 정말 AI가 썼을까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a class="next" href="../437/">도박사의 오류는 무작위 재생에서 내 노래를 기다리는 것이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>
