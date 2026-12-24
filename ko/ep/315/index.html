@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>축소 추정이란? 신인의 첫 4타수 타율 | 최프란의 비유</title>
+<meta name="description" content="신인 선수가 첫 4타수에서 안타 3개를 칩니다. 타율 7할 5푼입니다. 그를 7할 5푼 타자라고 믿는 스카우트는 없습니다. 리그의 보통 수준인 2할 5푼보다 조금 낫겠지만, 많이는 아니리라 짐작합니다. 600타수에서 3할을 친 베테랑이라면 그 기록을 그대로 믿어 줍니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="축소 추정이란? 신인의 첫 4타수 타율">
+<meta property="og:description" content="신인 선수가 첫 4타수에서 안타 3개를 칩니다. 타율 7할 5푼입니다. 그를 7할 5푼 타자라고 믿는 스카우트는 없습니다. 리그의 보통 수준인 2할 5푼보다 조금 낫겠지만, 많이는 아니리라 짐작합니다. 600타수에서 3할을 친 베테랑이라면 그 기록을 그대로 믿어 줍니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/315/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/315/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/315/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/315/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/315/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. 회귀와 모형</a> · 새 에피소드</p>
+<h1>축소는 네 번 쳐 본 신인 선수의 타율이다</h1>
+<p class="ep">EP-315</p>
+<figure class="photo"><img src="../../../ep/315/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>신인 선수가 첫 4타수에서 안타 3개를 칩니다. 타율 7할 5푼입니다. 그를 7할 5푼 타자라고 믿는 스카우트는 없습니다. 리그의 보통 수준인 2할 5푼보다 조금 낫겠지만, 많이는 아니리라 짐작합니다. 600타수에서 3할을 친 베테랑이라면 그 기록을 그대로 믿어 줍니다.</p><figure class="art"><img src="../../../ep/315/figure-1.svg" alt="전광판에 4타수 3안타가 나와 있다. 그 옆에서 &quot;.750, 기록 그대로&quot;라고 적힌 점으로부터 화살표가 &quot;리그 .250&quot; 선 바로 위까지 내려오고, 화살표에는 &quot;축소&quot;라고 적혀 있다. .300이라고 적힌 둘째 점에는 아주 짧은 화살표만 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>4타수면 리그 평균 쪽으로 한참 떨어집니다. 600타수면 한 걸음뿐입니다.<br><span class="words">그림 속 영어: raw 기록 그대로 · shrunken 축소된 값 · league 리그 평균</span></figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>선수 한 명 = 군집 하나. 타수 하나 = 1수준 관측값 하나</li><li>선수의 실제 기록 타율 = 관찰된 군집 평균, ȳj</li><li>리그 평균 = 전체 평균, γ00</li><li>둘 사이에서 스카우트가 짐작한 값 = 군집 평균의 축소(경험적 베이즈) 추정치</li><li>짐작이 기록 타율에 가까이 머무는 정도 = 군집 평균의 신뢰도, λj = τ00 / (τ00 + σ²/nj): 4타수면 낮고 600타수면 높음</li></ul></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/kpGBHatjdOY" title="축소는 네 번 쳐 본 신인 선수의 타율이다: 영어 · 에피소드 영상, 저자의 목소리를 복제한 AI 내레이션" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>영어 · 에피소드 영상, 저자의 목소리를 복제한 AI 내레이션 · <a href="https://www.youtube.com/watch?v=kpGBHatjdOY">YouTube에서 보기</a></figcaption></figure></section>
+<section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-061">이 학교에서는 학생 몇 명만 시험을 봤습니다. 이 학교의 평균을 믿으시겠습니까?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../67/">← 과적합은 투머치 토커이다</a> <a class="next" href="../342/">자기보고는 내 머릿속에서 듣는 내 노래이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>
