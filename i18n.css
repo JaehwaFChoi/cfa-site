@@ -1,0 +1,4 @@
+header.site .lang { float: right; margin-left: 1em; font-weight: 400; color: var(--accent); text-decoration: underline; }
+html:lang(ko) body { font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif; line-height: 1.75; word-break: keep-all; overflow-wrap: break-word; }
+html:lang(ko) h2 { letter-spacing: 0; }
+figcaption .words { font-size: 0.93em; }
