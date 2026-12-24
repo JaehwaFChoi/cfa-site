@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>평균으로의 회귀란? 키 큰 부모의 아이들 | 최프란의 비유</title>
+<meta name="description" content="아주 키가 큰 부모가 있습니다. 둘 다 평균보다 훨씬 큽니다. 이 부모의 아이들도 키가 큰 편이지만, 보통 부모만큼 유별나게 크지는 않습니다. 평균을 내 보면 부모와 전체 평균 사이 어딘가에 자리 잡습니다. 반대쪽 끝에서도 똑같습니다.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="평균으로의 회귀란? 키 큰 부모의 아이들">
+<meta property="og:description" content="아주 키가 큰 부모가 있습니다. 둘 다 평균보다 훨씬 큽니다. 이 부모의 아이들도 키가 큰 편이지만, 보통 부모만큼 유별나게 크지는 않습니다. 평균을 내 보면 부모와 전체 평균 사이 어딘가에 자리 잡습니다. 반대쪽 끝에서도 똑같습니다.">
+<meta property="og:image" content="https://cfa.cafalab.com/ep/222/photo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://cfa.cafalab.com/ep/222/">
+<link rel="alternate" hreflang="ko" href="https://cfa.cafalab.com/ko/ep/222/">
+<link rel="alternate" hreflang="x-default" href="https://cfa.cafalab.com/ep/222/">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../i18n.css">
+</head>
+<body>
+<header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/222/">English</a></header>
+<main>
+<p class="crumb"><a href="../../part/6/">Part VI. 회귀와 모형</a> · 16장. 단순회귀</p>
+<h1>평균으로의 회귀는 키 큰 부모의 아이들이다</h1>
+<p class="ep">EP-222</p>
+<figure class="photo"><img src="../../../ep/222/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
+<section><h2>비유 장면</h2><p>아주 키가 큰 부모가 있습니다. 둘 다 평균보다 훨씬 큽니다. 이 부모의 아이들도 키가 큰 편이지만, 보통 부모만큼 유별나게 크지는 않습니다. 평균을 내 보면 부모와 전체 평균 사이 어딘가에 자리 잡습니다. 반대쪽 끝에서도 똑같습니다. 키가 아주 작은 부모의 아이들도 작은 편이지만, 부모만큼 작지는 않습니다. 누가 끌어내리는 것도, 밀어 올리는 것도 아닙니다. 유별난 키에는 물려지지 않는 요인도 섞여 있습니다. 그래서 다음 세대는 가운데 쪽으로 돌아옵니다.</p><figure class="art"><img src="../../../ep/222/figure-1.svg" alt="집 안에서 아주 키가 큰 남성이 한 손으로 문틀을 짚고 몸을 굽혀 낮은 문을 지나고, 그 뒤에서 아주 키가 큰 여성이 고개를 숙이며 다가온다. 그 앞에는 키가 크지만 부모보다는 작은 아들과 딸이 똑바로 서서 걸어간다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>아주 키가 큰 부모는 문틀 아래에서 고개를 숙입니다. 다 자란 아이들도 키가 크지만 부모만큼은 아니어서, 똑바로 서서 지나갑니다.</figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>부모의 유별난 키 = 첫 번째 측정에서 나온 극단적인 점수</li><li>물려지는 것 = 점수의 안정된 부분(측정에서는 진점수)</li><li>물려지지 않는 것 = 되풀이되지 않는 부분(측정에서는 오차와 운)</li><li>평균에 더 가까운 아이들 = 평균에 더 가까운 두 번째 측정 점수</li><li>&quot;누가 끌어내리는 것이 아니다&quot; = 회귀는 원인이 아니라, 상관이 완벽하지 않아서 생기는 결과</li><li>키가 가장 큰 부모만 골라 연구하기 = 극단적인 점수로 집단을 고르기</li></ul><figure class="art"><img src="../../../ep/222/figure-2.svg" alt="위에는 부모, 아래에는 아이의 가로선이 있고, 저마다 평균을 나타내는 세로 점선이 있다. 부모의 점마다 평균에 더 가까운 아이의 점으로 선이 이어지며, 산호색 네모로 그린 양 끝 점이 가장 많이 안쪽으로 움직인다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>r = 0.5로 계산했습니다. 표준 단위로 나타낸 아이의 예상 키는 평균에서 부모까지 거리의 절반입니다. 그래서 극단적인 부모의 아이도 평균에 더 가깝습니다. 부모의 값은 예시입니다.<br><span class="words">그림 속 영어: parents 부모 · children 아이들 · average 평균</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/SIqQQhapdkw" title="평균으로의 회귀는 키 큰 부모의 아이들이다: 영어 · 에피소드 영상, 저자의 목소리를 복제한 AI 내레이션" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>영어 · 에피소드 영상, 저자의 목소리를 복제한 AI 내레이션 · <a href="https://www.youtube.com/watch?v=SIqQQhapdkw">YouTube에서 보기</a></figcaption></figure></section>
+<aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
+<nav class="prevnext"><a href="../258/">← 가족단위 오류율은 건강한 사람의 검사 결과지에 찍힌 빨간 표시이다</a> <a class="next" href="../67/">과적합은 투머치 토커이다 →</a></nav>
+<aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
+</main>
+<footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
+</body>
+</html>
