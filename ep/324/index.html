@@ -25,7 +25,7 @@
 <figure class="photo"><img src="photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>Photo illustration made with AI.</figcaption></figure>
 <section><h2>The image</h2><p>Sunscreen cuts each person's odds of a sunburn by the same factor. But very fair people burn often anyway, and people with darker skin rarely burn either way, so the town's overall sunburn rate drops by less, in odds, than any single person's does. A doctor advising one patient cares about the first number; a health officer planning a summer campaign cares about the second.</p><figure class="art"><img src="figure-1.svg" alt="A sunscreen bottle beside a face, marked one person, above a steep S-shaped curve. Beside them a sign with small houses, marked the town, above a flatter S-shaped curve." width="1200" height="800" loading="lazy" decoding="async"><figcaption>For one person the curve is steep. For the whole town it is flatter.</figcaption></figure></section>
 <section><h2>Mapping</h2><ul>
-<li>each person's own chance of a sunburn, with and without sunscreen = the subject-specific (conditional) model; the common odds factor = its coefficient</li>
+<li>each person's own chance of a sunburn, with and without sunscreen = the subject-specific (conditional) model; the common odds factor = exp(its coefficient)</li>
 <li>the town's sunburn rate, with and without sunscreen = the population-averaged (marginal) model, whose curve is flatter</li>
 <li>the town's effect being closer to "no effect" = marginal coefficients attenuated toward zero under a logit link</li>
 <li>differences in skin type = the between-person variance that drives the gap</li>

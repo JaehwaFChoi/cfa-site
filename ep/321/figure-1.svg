@@ -168,7 +168,7 @@
 <path d="M260,409.4Q262.9,386.2 271.6,371.7" fill="none" stroke="#8A5A3C" stroke-width="7.54" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M266.96,389.1Q294.8,357.2 315.1,380.4Q291.9,400.7 266.96,389.1Z" fill="#6FA65B"/>
 <ellipse cx="236.8" cy="438.4" rx="9.28" ry="15.08" fill="#FFFFFF" opacity=".4"/>
-<text x="260" y="562" font-family="Arial, Helvetica, sans-serif" font-size="60" fill="#2B1E16" text-anchor="middle" font-weight="bold">apple</text>
+<text x="260" y="551" font-family="Arial, Helvetica, sans-serif" font-size="56" fill="#2B1E16" text-anchor="middle" font-weight="bold">apple</text>
 <text x="500" y="650" font-family="Arial, Helvetica, sans-serif" font-size="72" fill="#2B1E16" text-anchor="middle" font-weight="bold">tree</text>
 <text x="900" y="650" font-family="Arial, Helvetica, sans-serif" font-size="84" fill="#2B1E16" text-anchor="middle" font-weight="bold">orchard</text>
 </svg>
