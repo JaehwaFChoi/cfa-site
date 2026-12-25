@@ -29,3 +29,11 @@ figure.video figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--mut
 figure.photo { margin: 1em 0 1.4em; }
 figure.photo img { display: block; width: 100%; height: auto; border-radius: 6px; background: #222; }
 figure.photo figcaption { font: 13px/1.4 system-ui, sans-serif; color: var(--muted); margin-top: 4px; text-align: right; }
+.errata h3 { font: 600 1em/1.4 system-ui, sans-serif; margin: 1.6em 0 0.4em; }
+.errata details { margin: 0; padding: 10px 0; border-bottom: 1px solid var(--rule); }
+.errata dl { margin: 0.6em 0; }
+.errata dt { font: 600 13px/1.4 system-ui, sans-serif; color: var(--muted); margin-top: 0.8em; }
+.errata dd { margin: 0.3em 0 0.3em 1em; }
+.errata del { color: var(--muted); }
+.errata ins { text-decoration: none; border-bottom: 2px solid var(--accent); }
+.errata .when { color: var(--muted); }

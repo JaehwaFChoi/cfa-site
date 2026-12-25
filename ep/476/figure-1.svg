@@ -183,7 +183,7 @@
 <path d="M1103.2,233.4L1103.1,235L1102.7,236.6L1102.1,238L1101.3,239.4L1100.2,240.6L1099,241.7L1097.6,242.5L1096.2,243.1L1094.6,243.5L1093,243.6L1091.4,243.5L1089.8,243.1L1088.4,242.5L1087,241.7L1085.8,240.6L1084.7,239.4L1083.9,238L1083.3,236.6L1082.9,235L1082.8,233.4L1082.9,231.8L1083.3,230.2L1083.9,228.8L1084.7,227.4L1085.8,226.2L1087,225.1L1088.4,224.3L1089.8,223.7L1091.4,223.3L1093,223.2L1094.6,223.3L1096.2,223.7L1097.6,224.3L1099,225.1L1100.2,226.2L1101.3,227.4L1102.1,228.8L1102.7,230.2L1103.1,231.8L1103.2,233.4" fill="none" stroke="#4A3B31" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="270" y="270" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="59.4" text-anchor="middle" fill="#4A3B31">average</text>
 <path d="M235,292L210,385" fill="none" stroke="#4A3B31" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M640,690Q624.8,675 617.3,667.5Q609.7,660 602.1,652.5Q594.5,645 586.9,637.5Q579.3,630 571.8,622.5Q564.2,615 556.6,607.5L549,600" fill="none" stroke="#4A3B31" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M574,607.2Q549,600 552.7,612.5L556.5,624.9" fill="none" stroke="#4A3B31" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="780" y="730" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="59.4" text-anchor="middle" fill="#4A3B31">place 14?</text>
+<path d="M742,690Q726.8,675 719.3,667.5Q711.7,660 704.1,652.5Q696.5,645 688.9,637.5Q681.3,630 673.8,622.5Q666.2,615 658.6,607.5L651,600" fill="none" stroke="#4A3B31" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M676,607.2Q651,600 654.7,612.5L658.5,624.9" fill="none" stroke="#4A3B31" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="882" y="730" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="59.4" text-anchor="middle" fill="#4A3B31">place 14?</text>
 </svg>

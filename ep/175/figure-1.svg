@@ -126,7 +126,7 @@
 <rect x="297.5" y="302" width="5" height="130" rx="0" fill="#F2F2F2"/>
 <path d="M302,302L362,322L302,342Z" fill="url(#g10)"/>
 <path d="M760,690Q560,300 340,420" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 14" opacity=".9"/>
-<ellipse cx="470" cy="352" rx="9" ry="9" fill="url(#g11)"/>
+<ellipse cx="470" cy="393.5" rx="9" ry="9" fill="url(#g11)"/>
 <ellipse cx="820" cy="716" rx="68.11" ry="11.07" fill="url(#g4)"/>
 <g transform="translate(820,716) rotate(0) scale(4.257,4.257)" >
 <path d="M-9.03,-50.95A4.59,4.59 0 1 1 0.13,-50.61L-1.9,-26.76A3.44,3.44 0 0 1 -8.77,-27.01ZM-8.75,-26.75A3.44,3.44 0 1 1 -1.89,-27.06L-1.79,-4.31A2.5,2.5 0 0 1 -6.78,-4.08Z" fill="url(#g13)"/>
