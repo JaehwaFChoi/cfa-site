@@ -21,17 +21,17 @@
 <body>
 <header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/137/">English</a></header>
 <main>
-<p class="crumb"><a href="../../part/9/">Part IX. 문항자동생성</a> · 29장. 문항 모형</p>
+<p class="crumb"><a href="../../part/9/">Part IX. 자동문항생성</a> · 29장. 문항 모형</p>
 <h1>과제모형 개발은 도시 건설 게임이다</h1>
 <p class="ep">EP-137</p>
 <figure class="photo"><img src="../../../ep/137/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
 <section><h2>비유 장면</h2><p>도시 건설 게임에서는 빈 땅에서 시작해 도시를 키웁니다. 간단해 보이지만 그렇지 않습니다. 자원을 찾아 모아야 하고, 물건을 만드는 공장에 나누어 주어야 합니다. 물건은 돈을 벌고, 돈은 집과 길을 짓습니다. 사건도 일어납니다. 폭풍이 오면 무언가를 지켜야 하고, 시민이 불만을 품으면 무언가를 고쳐야 합니다. 잘하려면 과정 전체를 이해해야 합니다. 무엇이 먼저이고 무엇이 뒤따르는지, 사건이 생기면 어떻게 되는지, 모든 것이 어떻게 이어지는지 알아야 합니다.</p>
 <p>이제 게임을 하는 것이 아니라 <strong>설계한다고</strong> 상상해 봅시다. 설계자는 도시의 모든 요소와 요소마다의 세부, 서로 영향을 주고받는 규칙을 적어야 합니다. 게임을 하는 사람이 만날 모든 상황이 그 규칙에서 저절로 생겨나도록요.</p><figure class="art"><img src="../../../ep/137/figure-1.svg" alt="젊은 여성이 화이트보드 앞에서 마커로 새 상자를 그리고 있다. 보드에는 이미 자원, 공장, 돈, 집, 폭풍을 나타내는 작은 그림이 든 상자들이 화살표로 이어져 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>게임을 하는 것이 아니라 설계하는 일입니다. 과제모형이 영역의 요소와 관계를 정하듯, 설계자는 도시의 모든 요소와 서로 영향을 주고받는 규칙을 적습니다.</figcaption></figure></section>
-<section><h2>무엇이 무엇에 해당하나</h2><ul><li>도시 건설 게임 설계하기 = 문항자동생성(AIG)을 위한 과제모형 개발하기</li><li>도시의 요소와 규칙 = 영역의 요소와 그 관계</li><li>짓기 전에 땅 살피기 = 영역 분석</li><li>게임 엔진의 규칙 = 과제모형: 문항 모형이 갖추어야 할 요건</li><li>게임 중에 생겨나는 상황 = 과제모형 위에 만든 문항 모형에서 생성된 문항</li></ul><figure class="art"><img src="../../../ep/137/figure-2.svg" alt="왼쪽에서 오른쪽으로 화살표로 이어진 네 칸. 격자에 &quot;영역 분석&quot;, 틀 하나에 &quot;과제모형&quot;, 양식 세 개에 &quot;문항 모형&quot;, 작은 종이 아홉 장에 &quot;문항&quot;이라고 적혀 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>영역 분석에서 과제모형, 곧 문항 모형의 요건이 나옵니다. 그 요건에 맞게 문항 모형을 만들고, 문항 모형에서 문항을 생성합니다.<br><span class="words">그림 속 영어: domain analysis 영역 분석 · task model 과제모형 · item models 문항 모형 · items 문항</span></figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>도시 건설 게임 설계하기 = 자동문항생성(AIG)을 위한 과제모형 개발하기</li><li>도시의 요소와 규칙 = 영역의 요소와 그 관계</li><li>짓기 전에 땅 살피기 = 영역 분석</li><li>게임 엔진의 규칙 = 과제모형: 문항 모형이 갖추어야 할 요건</li><li>게임 중에 생겨나는 상황 = 과제모형 위에 만든 문항 모형에서 생성된 문항</li></ul><figure class="art"><img src="../../../ep/137/figure-2.svg" alt="왼쪽에서 오른쪽으로 화살표로 이어진 네 칸. 격자에 &quot;영역 분석&quot;, 틀 하나에 &quot;과제모형&quot;, 양식 세 개에 &quot;문항 모형&quot;, 작은 종이 아홉 장에 &quot;문항&quot;이라고 적혀 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>영역 분석에서 과제모형, 곧 문항 모형의 요건이 나옵니다. 그 요건에 맞게 문항 모형을 만들고, 문항 모형에서 문항을 생성합니다.<br><span class="words">그림 속 영어: domain analysis 영역 분석 · task model 과제모형 · item models 문항 모형 · items 문항</span></figcaption></figure></section>
 <section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/JYjJ4432o8U" title="과제모형 개발은 도시 건설 게임이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=JYjJ4432o8U">YouTube에서 보기</a></figcaption></figure></section>
 <section class="play"><h2>직접 해 보기</h2><p><a href="https://learn.cafalab.com/play/index.html#CFHS-346">질문이 하나 있습니다. 이 질문은 정말 무엇을 묻고 있을까요?</a><br>먼저 짐작해 보고, 자료를 움직여 보세요. ChoiFran’s Play의 체험 화면이며, 화면은 영어입니다.</p></section>
 <aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
-<nav class="prevnext"><a href="../114/">← 문항자동생성은 시험 기억을 지우는 지우개이다</a> <a class="next" href="../138/">문항 모형 개발자는 MVP이다 →</a></nav>
+<nav class="prevnext"><a href="../114/">← 자동문항생성은 시험 기억을 지우는 지우개이다</a> <a class="next" href="../138/">문항 모형 개발자는 MVP이다 →</a></nav>
 <aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
 </main>
 <footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
