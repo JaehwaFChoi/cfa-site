@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>문항자동생성과 문항 난이도: 작살과 그물 | 최프란의 비유</title>
+<title>자동문항생성과 문항 난이도: 작살과 그물 | 최프란의 비유</title>
 <meta name="description" content="물고기를 잡는 방법은 두 가지입니다. 작살로 잡는 어부는 한 번에 한 마리를 찌르고, 작살에 맞은 것이면 무엇이든 가집니다. 솜씨가 좋으면 잘 잡히고, 지금도 그렇게 잡는 편이 나은 물고기도 있습니다.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="문항자동생성과 문항 난이도: 작살과 그물">
+<meta property="og:title" content="자동문항생성과 문항 난이도: 작살과 그물">
 <meta property="og:description" content="물고기를 잡는 방법은 두 가지입니다. 작살로 잡는 어부는 한 번에 한 마리를 찌르고, 작살에 맞은 것이면 무엇이든 가집니다. 솜씨가 좋으면 잘 잡히고, 지금도 그렇게 잡는 편이 나은 물고기도 있습니다.">
 <meta property="og:image" content="https://cfa.cafalab.com/ep/103/photo.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,16 +21,16 @@
 <body>
 <header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/103/">English</a></header>
 <main>
-<p class="crumb"><a href="../../part/9/">Part IX. 문항자동생성</a> · 28장. 문항자동생성이란 무엇인가</p>
-<h1>문항자동생성은 그물 던지기이다</h1>
+<p class="crumb"><a href="../../part/9/">Part IX. 자동문항생성</a> · 28장. 자동문항생성이란 무엇인가</p>
+<h1>자동문항생성은 그물 던지기이다</h1>
 <p class="ep">EP-103</p>
 <figure class="photo"><img src="../../../ep/103/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
 <section><h2>비유 장면</h2><p>물고기를 잡는 방법은 두 가지입니다. 작살로 잡는 어부는 한 번에 한 마리를 찌르고, 작살에 맞은 것이면 무엇이든 가집니다. 솜씨가 좋으면 잘 잡히고, 지금도 그렇게 잡는 편이 나은 물고기도 있습니다. 고깃배는 그물을 내려 크기가 제각각인 물고기 수백 마리를 한꺼번에 끌어 올리고, 그 가운데 필요한 크기를 고를 수 있습니다.</p>
 <p>손님 천 명 한 명 한 명에게 꼭 맞는 물고기를 빨리 주어야 한다면 그물이 필요합니다.</p><figure class="art"><img src="../../../ep/103/figure-1.svg" alt="바다 위의 고깃배가 기중기 팔로 불룩한 그물을 물에서 끌어 올린다. 그물에는 크기가 다양한 물고기가 가득하고, 갑판의 선원 두 명이 지켜보며 줄을 당긴다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>고깃배가 그물을 내려 크기가 제각각인 물고기 수백 마리를 한꺼번에 끌어 올립니다.</figcaption></figure></section>
-<section><h2>무엇이 무엇에 해당하나</h2><ul><li>작살로 잡기 = 문항을 하나씩 쓰기</li><li>작살에 어쩌다 맞은 물고기 = 문항이 어쩌다 갖게 된 난이도. 예비검사를 해야 알 수 있음</li><li>그물 = 문항 모형을 쓰는 문항자동생성(AIG)</li><li>온갖 크기가 다 있는 어획 = 난이도 전체를 덮는 문항들</li><li>알맞은 크기의 물고기 고르기 = 목적마다 필요한 난이도의 문항 고르기</li><li>저마다 다른 크기를 원하는 손님 천 명 = 많은 학생이 치르는 적응형 검사</li></ul><figure class="art"><img src="../../../ep/103/figure-2.svg" alt="&quot;난이도의 연속선&quot;이라고 적힌 오른쪽 화살표를 따라 종 모양 곡선 다섯 개가 나란히 있고, 실선과 빗금 친 파선이 번갈아 나온다. 곡선마다 아래에 문항을 나타내는 작은 점들이 줄지어 있고, 곡선들이 선 전체를 덮는다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>문항 모형마다 어떤 난이도 둘레에 모인 문항들을 만듭니다. 모형마다 맡는 구간이 다르고, 모두 합치면 쉬운 쪽(왼쪽)에서 어려운 쪽(오른쪽)까지 난이도의 연속선을 덮습니다.<br><span class="words">그림 속 영어: difficulty continuum 난이도의 연속선</span></figcaption></figure></section>
-<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/yBu4OcZOIPE" title="문항자동생성은 그물 던지기이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=yBu4OcZOIPE">YouTube에서 보기</a></figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>작살로 잡기 = 문항을 하나씩 쓰기</li><li>작살에 어쩌다 맞은 물고기 = 문항이 어쩌다 갖게 된 난이도. 예비검사를 해야 알 수 있음</li><li>그물 = 문항 모형을 쓰는 자동문항생성(AIG)</li><li>온갖 크기가 다 있는 어획 = 난이도 전체를 덮는 문항들</li><li>알맞은 크기의 물고기 고르기 = 목적마다 필요한 난이도의 문항 고르기</li><li>저마다 다른 크기를 원하는 손님 천 명 = 많은 학생이 치르는 적응형 검사</li></ul><figure class="art"><img src="../../../ep/103/figure-2.svg" alt="&quot;난이도의 연속선&quot;이라고 적힌 오른쪽 화살표를 따라 종 모양 곡선 다섯 개가 나란히 있고, 실선과 빗금 친 파선이 번갈아 나온다. 곡선마다 아래에 문항을 나타내는 작은 점들이 줄지어 있고, 곡선들이 선 전체를 덮는다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>문항 모형마다 어떤 난이도 둘레에 모인 문항들을 만듭니다. 모형마다 맡는 구간이 다르고, 모두 합치면 쉬운 쪽(왼쪽)에서 어려운 쪽(오른쪽)까지 난이도의 연속선을 덮습니다.<br><span class="words">그림 속 영어: difficulty continuum 난이도의 연속선</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/yBu4OcZOIPE" title="자동문항생성은 그물 던지기이다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=yBu4OcZOIPE">YouTube에서 보기</a></figcaption></figure></section>
 <aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
-<nav class="prevnext"><a href="../95/">← 문항자동생성은 양날의 검이다</a> <a class="next" href="../117/">문항자동생성은 다단계 표집이다 →</a></nav>
+<nav class="prevnext"><a href="../95/">← 자동문항생성은 양날의 검이다</a> <a class="next" href="../117/">자동문항생성은 다단계 표집이다 →</a></nav>
 <aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
 </main>
 <footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>

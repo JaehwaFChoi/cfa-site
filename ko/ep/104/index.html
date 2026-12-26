@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>시험 유출과 문항자동생성: 미리 다 공개하는 시험 | 최프란의 비유</title>
+<title>시험 유출과 자동문항생성: 미리 다 공개하는 시험 | 최프란의 비유</title>
 <meta name="description" content="해마다 어디선가 시험이 유출됩니다. 문제를 사진으로 찍고, 팔고, 인터넷에 올립니다. 시험 기관은 더 튼튼한 자물쇠를 만들고, 문제를 원하는 사람은 그것을 깰 더 좋은 도구를 찾아냅니다. 끝이 없는 군비 경쟁입니다.">
 <meta property="og:type" content="article">
-<meta property="og:title" content="시험 유출과 문항자동생성: 미리 다 공개하는 시험">
+<meta property="og:title" content="시험 유출과 자동문항생성: 미리 다 공개하는 시험">
 <meta property="og:description" content="해마다 어디선가 시험이 유출됩니다. 문제를 사진으로 찍고, 팔고, 인터넷에 올립니다. 시험 기관은 더 튼튼한 자물쇠를 만들고, 문제를 원하는 사람은 그것을 깰 더 좋은 도구를 찾아냅니다. 끝이 없는 군비 경쟁입니다.">
 <meta property="og:image" content="https://cfa.cafalab.com/ep/104/photo.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,16 +21,16 @@
 <body>
 <header class="site"><a href="../../">최프란의 비유: 통계 및 평가공학</a> <a class="lang" lang="en" hreflang="en" href="../../../ep/104/">English</a></header>
 <main>
-<p class="crumb"><a href="../../part/9/">Part IX. 문항자동생성</a> · 30장. 문항자동생성의 실제</p>
-<h1>문항자동생성에서 시험 유출은 학습을 돕는다</h1>
+<p class="crumb"><a href="../../part/9/">Part IX. 자동문항생성</a> · 30장. 자동문항생성의 실제</p>
+<h1>자동문항생성에서 시험 유출은 학습을 돕는다</h1>
 <p class="ep">EP-104</p>
 <figure class="photo"><img src="../../../ep/104/photo.jpg" alt="" width="1200" height="675" decoding="async"><figcaption>AI로 만든 사진풍 그림입니다.</figcaption></figure>
 <section><h2>비유 장면</h2><p>해마다 어디선가 시험이 유출됩니다. 문제를 사진으로 찍고, 팔고, 인터넷에 올립니다. 시험 기관은 더 튼튼한 자물쇠를 만들고, 문제를 원하는 사람은 그것을 깰 더 좋은 도구를 찾아냅니다. 끝이 없는 군비 경쟁입니다. 유출된 문제가 일부 피험자에게 불공정한 이득을 주고 모두의 점수를 덜 정확하게 만들기 때문에 벌이는 싸움입니다.</p>
 <p>이제 문제를 모두, 일부러, 미리 공개한 시험을 상상해 봅시다. 학생들은 모든 문제를 풀 수 있을 때까지 공부합니다. 시험 날에는 저마다 무작위로 뽑은 몇 문제를 받습니다. 모두에게 똑같이 공개했으니 누구도 유리하지 않고, 공개된 문제를 모두 익힌 사람은 그 과목을 익힌 것입니다. 유출이 교과서가 되었습니다.</p><figure class="art"><img src="../../../ep/104/figure-1.svg" alt="시험장에서 따로 떨어진 책상에 앉은 두 학생 사이에 문제 카드가 가득한 크고 투명한 그릇이 있다. 카드가 점선 호를 따라 그릇에서 책상으로 날아가고, 학생마다 이미 서로 다른 카드 네 장이 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>시험 날 학생들은 아주 큰 모음에서 무작위로 뽑은 몇 문제씩을 받으므로, 누구도 유리하지 않습니다.</figcaption></figure></section>
-<section><h2>무엇이 무엇에 해당하나</h2><ul><li>유출된 문제 = 노출된 문항</li><li>자물쇠와 자물쇠 따개의 군비 경쟁 = 갈수록 좋아지는 유출 기술에 맞서는 검사 보안</li><li>유출이 주는 불공정한 이득 = 노출이 공정성과 점수의 정확성을 위협하는 것</li><li>모든 문제를 미리 공개하기 = 문항 모형으로 만든 문항 전체를 공개하기</li><li>시험 날 무작위로 뽑은 몇 문제 = 아주 큰 문항 모음에서 무작위로 뽑은 학생마다의 검사</li><li>모든 문제를 풀 수 있을 때까지 공부하기 = 그 영역 자체를 배우기</li></ul><figure class="art"><img src="../../../ep/104/figure-2.svg" alt="두 칸. 왼쪽 &quot;노출된 문항: 위협&quot;에는 휴대전화로 사진을 찍히는 문항 카드와 경고 표지가 있다. 오른쪽 &quot;공개한 문항: 학습 자료&quot;에는 펼친 책 위에 문항 카드 두 장과 연필이 놓여 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>문항자동생성은 유출의 뜻을 뒤집습니다. 전통적인 검사에서 노출된 문항은 위협이지만, 아주 큰 모음에서 뽑는다면 공개한 문항은 학습 자료가 됩니다.<br><span class="words">그림 속 영어: exposed item: a threat 노출된 문항: 위협 · released item: a learning resource 공개한 문항: 학습 자료</span></figcaption></figure></section>
-<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/yGA4ol_raYM" title="문항자동생성에서 시험 유출은 학습을 돕는다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=yGA4ol_raYM">YouTube에서 보기</a></figcaption></figure></section>
+<section><h2>무엇이 무엇에 해당하나</h2><ul><li>유출된 문제 = 노출된 문항</li><li>자물쇠와 자물쇠 따개의 군비 경쟁 = 갈수록 좋아지는 유출 기술에 맞서는 검사 보안</li><li>유출이 주는 불공정한 이득 = 노출이 공정성과 점수의 정확성을 위협하는 것</li><li>모든 문제를 미리 공개하기 = 문항 모형으로 만든 문항 전체를 공개하기</li><li>시험 날 무작위로 뽑은 몇 문제 = 아주 큰 문항 모음에서 무작위로 뽑은 학생마다의 검사</li><li>모든 문제를 풀 수 있을 때까지 공부하기 = 그 영역 자체를 배우기</li></ul><figure class="art"><img src="../../../ep/104/figure-2.svg" alt="두 칸. 왼쪽 &quot;노출된 문항: 위협&quot;에는 휴대전화로 사진을 찍히는 문항 카드와 경고 표지가 있다. 오른쪽 &quot;공개한 문항: 학습 자료&quot;에는 펼친 책 위에 문항 카드 두 장과 연필이 놓여 있다." width="1200" height="800" loading="lazy" decoding="async"><figcaption>자동문항생성은 유출의 뜻을 뒤집습니다. 전통적인 검사에서 노출된 문항은 위협이지만, 아주 큰 모음에서 뽑는다면 공개한 문항은 학습 자료가 됩니다.<br><span class="words">그림 속 영어: exposed item: a threat 노출된 문항: 위협 · released item: a learning resource 공개한 문항: 학습 자료</span></figcaption></figure></section>
+<section><h2>영상</h2><figure class="video"><iframe src="https://www.youtube-nocookie.com/embed/yGA4ol_raYM" title="자동문항생성에서 시험 유출은 학습을 돕는다: 한국어 · 최프란의 비유 원래 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>한국어 · 최프란의 비유 원래 영상 · <a href="https://www.youtube.com/watch?v=yGA4ol_raYM">YouTube에서 보기</a></figcaption></figure></section>
 <aside class="book-note"><p>개념 설명, 비유의 한계, 확인 문제까지 담은 전체 카드는 영어로 쓴 책에 실립니다. <a href="../../book/">책 소개</a></p></aside>
-<nav class="prevnext"><a href="../124/">← 문항자동생성은 GoD이다</a> <a class="next" href="../105/">문항자동생성은 모의고사 제조기이다 →</a></nav>
+<nav class="prevnext"><a href="../124/">← 자동문항생성은 GoD이다</a> <a class="next" href="../105/">자동문항생성은 모의고사 제조기이다 →</a></nav>
 <aside class="backlink"><p>이 비유는 최재화의 <a href="../../book/">ChoiFran’s Analogy: Statistics and Assessment Engineering</a> 시리즈에서 나왔습니다.</p></aside>
 </main>
 <footer class="site">최프란의 비유: 통계 및 평가공학 · 최재화 (Jaehwa F. Choi) · <a href="../../book/">책 소개</a></footer>
