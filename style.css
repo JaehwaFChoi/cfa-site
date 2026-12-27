@@ -41,3 +41,8 @@ figure.photo figcaption { font: 13px/1.4 system-ui, sans-serif; color: var(--mut
 .buy h3 { font: 600 1em/1.4 system-ui, sans-serif; margin: 1.4em 0 0.5em; }
 .buy .formats { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; font: 600 15px system-ui, sans-serif; }
 .buy .formats a { padding: 9px 16px; border-radius: 6px; background: var(--accent); color: #fff; text-decoration: none; }
+.buy .volume { display: flex; align-items: center; gap: 24px; margin: 1.6em 0; }
+.buy .volume img { width: 150px; flex: none; border-radius: 0; }
+.buy .volume h3 { margin-top: 0; }
+@media (max-width: 480px) { .buy .volume { gap: 16px; } .buy .volume img { width: 104px; } }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
