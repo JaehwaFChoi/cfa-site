@@ -45,4 +45,3 @@ figure.photo figcaption { font: 13px/1.4 system-ui, sans-serif; color: var(--mut
 .buy .volume img { width: 150px; flex: none; border-radius: 0; }
 .buy .volume h3 { margin-top: 0; }
 @media (max-width: 480px) { .buy .volume { gap: 16px; } .buy .volume img { width: 104px; } }
-pre { white-space: pre-wrap; overflow-wrap: anywhere; }
